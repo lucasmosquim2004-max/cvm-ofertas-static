@@ -4,7 +4,7 @@
       "ano": 2019,
       "tipo_fundo": "Cotas de FIDC",
       "n": 445,
-      "volume": 49239554668.95003,
+      "volume": 49239554668.95002,
       "ativas": 0
     },
     {
@@ -109,7 +109,7 @@
       "ano": 2024,
       "tipo_fundo": "Cotas de FIDC",
       "n": 1400,
-      "volume": 109291670124.23,
+      "volume": 109291670124.22998,
       "ativas": 19
     },
     {
@@ -123,14 +123,14 @@
       "ano": 2024,
       "tipo_fundo": "Cotas de FIP",
       "n": 311,
-      "volume": 39064762087.380005,
+      "volume": 39064762087.38,
       "ativas": 10
     },
     {
       "ano": 2025,
       "tipo_fundo": "Cotas de FIDC",
       "n": 1713,
-      "volume": 131264554102.61012,
+      "volume": 131264554102.61009,
       "ativas": 92
     },
     {
@@ -150,35 +150,35 @@
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FIDC",
-      "n": 1450,
-      "volume": 140213506641.73007,
-      "ativas": 657
+      "n": 1463,
+      "volume": 140951770641.64005,
+      "ativas": 665
     },
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FII",
-      "n": 431,
-      "volume": 139009409063.18005,
-      "ativas": 136
+      "n": 435,
+      "volume": 141095969063.18005,
+      "ativas": 138
     },
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FIP",
-      "n": 211,
-      "volume": 37424309340.63999,
-      "ativas": 77
+      "n": 214,
+      "volume": 37736309340.63999,
+      "ativas": 80
     }
   ],
-  "data_base": "11/2026",
+  "data_base": "12/2026",
   "kpis": {
-    "total_ano": 2092,
-    "volume_ano": 316647225045.5502,
-    "ytd_atual_n": 2092,
-    "ytd_anterior_n": 2121,
-    "ytd_atual_vol": 316647225045.5498,
-    "ytd_anterior_vol": 238738440544.8701,
-    "ytd_yoy_n": -1.4,
-    "ytd_yoy_vol": 32.6,
-    "ativas_total": 1076
+    "total_ano": 2112,
+    "volume_ano": 319784049045.4601,
+    "ytd_atual_n": 2112,
+    "ytd_anterior_n": 2149,
+    "ytd_atual_vol": 319784049045.45984,
+    "ytd_anterior_vol": 241266233157.78,
+    "ytd_yoy_n": -1.7,
+    "ytd_yoy_vol": 32.5,
+    "ativas_total": 1089
   }
 }
