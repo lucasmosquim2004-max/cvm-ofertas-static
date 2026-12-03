@@ -1599,7 +1599,7 @@
     {
       "mes": "2026-10",
       "valor_mobiliario": "Certificados de Recebíveis Imobiliários",
-      "volume": 3896884000.0,
+      "volume": 4536884000.0,
       "n": 42
     },
     {
@@ -1689,13 +1689,13 @@
     {
       "mes": "2026-11",
       "valor_mobiliario": "Cotas de FIAGRO",
-      "volume": 2127500000.0,
+      "volume": 2197500000.0,
       "n": 12
     },
     {
       "mes": "2026-11",
       "valor_mobiliario": "Cotas de FIDC",
-      "volume": 6662182063.2699995,
+      "volume": 6832182063.2699995,
       "n": 102
     },
     {
@@ -1719,7 +1719,7 @@
     {
       "mes": "2026-11",
       "valor_mobiliario": "Cotas de Fundos de Infra",
-      "volume": 0.0,
+      "volume": 250000000.0,
       "n": 1
     },
     {
@@ -1731,7 +1731,7 @@
     {
       "mes": "2026-11",
       "valor_mobiliario": "Notas Comerciais",
-      "volume": 3757550000.0,
+      "volume": 3877550000.0,
       "n": 15
     },
     {
@@ -1749,32 +1749,50 @@
     {
       "mes": "2026-12",
       "valor_mobiliario": "Certificados de Recebíveis Imobiliários",
-      "volume": 63000000.0,
+      "volume": 83000000.0,
+      "n": 2
+    },
+    {
+      "mes": "2026-12",
+      "valor_mobiliario": "Certificados de Recebíveis do Agronegócio",
+      "volume": 100000000.0,
       "n": 1
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Cotas de FIDC",
-      "volume": 314065759.90999997,
-      "n": 9
+      "volume": 576065759.91,
+      "n": 13
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Cotas de FIF",
-      "volume": 421000000.0,
-      "n": 3
+      "volume": 538700000.0,
+      "n": 7
+    },
+    {
+      "mes": "2026-12",
+      "valor_mobiliario": "Cotas de FII",
+      "volume": 384218589.0,
+      "n": 1
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Cotas de FIP",
-      "volume": 110000000.0,
-      "n": 2
+      "volume": 130000000.0,
+      "n": 3
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Debêntures",
-      "volume": 0.0,
-      "n": 1
+      "volume": 77500000.0,
+      "n": 8
+    },
+    {
+      "mes": "2026-12",
+      "valor_mobiliario": "Outros títulos de securitização",
+      "volume": 79300000.0,
+      "n": 3
     }
   ]
 }
