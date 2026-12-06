@@ -1,35 +1,35 @@
 {
-  "novas_30d": 171,
-  "volume_30d": 16669212933.48,
-  "ativas_12m": 899,
+  "novas_30d": 166,
+  "volume_30d": 16480012933.48,
+  "ativas_12m": 898,
   "total_ano": 2131,
   "por_tipo": [
     {
       "tipo_fundo": "FIDC",
-      "n": 1431,
-      "volume": 145741540408.20004
+      "n": 1429,
+      "volume": 145378212408.20004
     },
     {
       "tipo_fundo": "FII",
-      "n": 486,
-      "volume": 158563290316.36005
+      "n": 485,
+      "volume": 158558290316.36005
     },
     {
       "tipo_fundo": "FIP",
-      "n": 244,
-      "volume": 42486940237.73999
+      "n": 241,
+      "volume": 42411940237.73999
     },
     {
       "tipo_fundo": "FIDC NP",
-      "n": 226,
-      "volume": 11083471964.98
+      "n": 224,
+      "volume": 11059471964.98
     }
   ],
   "por_mes": [
     {
       "mes": "2025-12",
-      "n": 256,
-      "volume": 36744975292.82
+      "n": 248,
+      "volume": 36277647292.82
     },
     {
       "mes": "2026-01",
@@ -95,13 +95,8 @@
   "por_tipo_60d": [
     {
       "tipo_ativo": "Cotas de FIDC",
-      "volume": 21804553531.79,
-      "n": 265
-    },
-    {
-      "tipo_ativo": "Debêntures",
-      "volume": 16241058661.0,
-      "n": 58
+      "volume": 21454053531.790005,
+      "n": 254
     },
     {
       "tipo_ativo": "Cotas de FII",
@@ -109,9 +104,14 @@
       "n": 67
     },
     {
+      "tipo_ativo": "Debêntures",
+      "volume": 15554159661.0,
+      "n": 55
+    },
+    {
       "tipo_ativo": "Cotas de FIF",
-      "volume": 8263579999.97,
-      "n": 37
+      "volume": 8251879999.97,
+      "n": 35
     },
     {
       "tipo_ativo": "Notas Comerciais",
@@ -120,8 +120,8 @@
     },
     {
       "tipo_ativo": "Certificados de Recebíveis Imobiliários",
-      "volume": 6543456216.33,
-      "n": 79
+      "volume": 6530456216.33,
+      "n": 78
     },
     {
       "tipo_ativo": "Cotas de FIP",
@@ -130,8 +130,8 @@
     },
     {
       "tipo_ativo": "Cotas de FIAGRO",
-      "volume": 5605480000.0,
-      "n": 26
+      "volume": 5570480000.0,
+      "n": 25
     },
     {
       "tipo_ativo": "Outros títulos de securitização",
@@ -147,11 +147,11 @@
   "por_status_12m": [
     {
       "status_cvm": "Oferta Encerrada",
-      "n": 2981
+      "n": 2957
     },
     {
       "status_cvm": "Registro Concedido",
-      "n": 1233
+      "n": 1229
     },
     {
       "status_cvm": "Aguardando Bookbuilding",
@@ -225,8 +225,8 @@
   "top_coordenadores": [
     {
       "coordenador": "XP INVESTIMENTOS CCTVM S.A.",
-      "volume": 58857774781.509995,
-      "n": 112
+      "volume": 58524446781.509995,
+      "n": 111
     },
     {
       "coordenador": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
@@ -260,8 +260,8 @@
     },
     {
       "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 12478897897.369999,
-      "n": 149
+      "volume": 12448897897.369999,
+      "n": 148
     },
     {
       "coordenador": "BANCO SANTANDER (BRASIL) S.A.",
