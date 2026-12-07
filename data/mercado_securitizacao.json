@@ -105,10 +105,10 @@
     {
       "ano": 2026,
       "tipo_ativo": "Debêntures",
-      "n_ofertadas": 414,
-      "n_encerradas": 385,
+      "n_ofertadas": 415,
+      "n_encerradas": 386,
       "vol_ofertado": 232077621166.36002,
-      "vol_encerrado": 228838532911.36002,
+      "vol_encerrado": 229238532911.36002,
       "taxa_encerramento": 93.0,
       "vol_distribuido_anbima": null,
       "n_distribuidas_anbima": null
@@ -116,11 +116,11 @@
     {
       "ano": 2026,
       "tipo_ativo": "FIDC",
-      "n_ofertadas": 1478,
-      "n_encerradas": 806,
-      "vol_ofertado": 141861770641.64005,
-      "vol_encerrado": 98757972548.76001,
-      "taxa_encerramento": 54.5,
+      "n_ofertadas": 1485,
+      "n_encerradas": 812,
+      "vol_ofertado": 141939770646.55005,
+      "vol_encerrado": 99127972548.76001,
+      "taxa_encerramento": 54.7,
       "vol_distribuido_anbima": null,
       "n_distribuidas_anbima": null
     },
@@ -128,10 +128,10 @@
       "ano": 2026,
       "tipo_ativo": "FII",
       "n_ofertadas": 436,
-      "n_encerradas": 303,
+      "n_encerradas": 307,
       "vol_ofertado": 141480187652.18005,
-      "vol_encerrado": 106314158297.96004,
-      "taxa_encerramento": 69.5,
+      "vol_encerrado": 108234158297.96004,
+      "taxa_encerramento": 70.4,
       "vol_distribuido_anbima": null,
       "n_distribuidas_anbima": null
     },
@@ -170,11 +170,11 @@
     },
     {
       "ano": 2026,
-      "n_ofertadas": 2545,
-      "n_encerradas": 1629,
-      "vol_ofertado": 553207888800.8198,
-      "vol_encerrado": 460012543255.30994,
-      "taxa_encerramento": 64.0,
+      "n_ofertadas": 2553,
+      "n_encerradas": 1640,
+      "vol_ofertado": 553285888805.7299,
+      "vol_encerrado": 462702543255.30994,
+      "taxa_encerramento": 64.2,
       "vol_distribuido_anbima": null,
       "n_distribuidas_anbima": null
     }
@@ -199,7 +199,7 @@
     {
       "ano": 2024,
       "tipo_ativo": "FIP",
-      "vol_ofertado_cvm": 68792412432.67,
+      "vol_ofertado_cvm": 68792412432.67001,
       "n_encerradas_cvm": 594,
       "vol_encerrado_anbima": null,
       "n_encerradas_anbima": null

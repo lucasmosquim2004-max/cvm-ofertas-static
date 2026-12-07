@@ -1,13 +1,13 @@
 {
-  "novas_30d": 166,
-  "volume_30d": 16480012933.48,
-  "ativas_12m": 898,
-  "total_ano": 2131,
+  "novas_30d": 160,
+  "volume_30d": 16222817213.07,
+  "ativas_12m": 895,
+  "total_ano": 2138,
   "por_tipo": [
     {
       "tipo_fundo": "FIDC",
-      "n": 1429,
-      "volume": 145378212408.20004
+      "n": 1435,
+      "volume": 145456212413.11005
     },
     {
       "tipo_fundo": "FII",
@@ -21,7 +21,7 @@
     },
     {
       "tipo_fundo": "FIDC NP",
-      "n": 224,
+      "n": 225,
       "volume": 11059471964.98
     }
   ],
@@ -88,40 +88,40 @@
     },
     {
       "mes": "2026-12",
-      "n": 30,
-      "volume": 1520284348.91
+      "n": 37,
+      "volume": 1598284353.8200002
     }
   ],
   "por_tipo_60d": [
     {
       "tipo_ativo": "Cotas de FIDC",
-      "volume": 21454053531.790005,
-      "n": 254
-    },
-    {
-      "tipo_ativo": "Cotas de FII",
-      "volume": 16080732352.71,
-      "n": 67
+      "volume": 20441853536.7,
+      "n": 252
     },
     {
       "tipo_ativo": "Debêntures",
       "volume": 15554159661.0,
-      "n": 55
+      "n": 56
+    },
+    {
+      "tipo_ativo": "Cotas de FII",
+      "volume": 14838339394.91,
+      "n": 65
     },
     {
       "tipo_ativo": "Cotas de FIF",
-      "volume": 8251879999.97,
-      "n": 35
+      "volume": 8209379999.97,
+      "n": 34
     },
     {
       "tipo_ativo": "Notas Comerciais",
-      "volume": 7917761000.0,
+      "volume": 7117761000.0,
       "n": 32
     },
     {
       "tipo_ativo": "Certificados de Recebíveis Imobiliários",
-      "volume": 6530456216.33,
-      "n": 78
+      "volume": 6397649216.33,
+      "n": 75
     },
     {
       "tipo_ativo": "Cotas de FIP",
@@ -129,14 +129,14 @@
       "n": 46
     },
     {
-      "tipo_ativo": "Cotas de FIAGRO",
-      "volume": 5570480000.0,
-      "n": 25
-    },
-    {
       "tipo_ativo": "Outros títulos de securitização",
       "volume": 4081584884.67,
       "n": 17
+    },
+    {
+      "tipo_ativo": "Cotas de FIAGRO",
+      "volume": 3899694000.0,
+      "n": 24
     },
     {
       "tipo_ativo": "Cotas de Fundos de Infra",
@@ -147,19 +147,19 @@
   "por_status_12m": [
     {
       "status_cvm": "Oferta Encerrada",
-      "n": 2957
+      "n": 2973
     },
     {
       "status_cvm": "Registro Concedido",
-      "n": 1229
+      "n": 1220
     },
     {
       "status_cvm": "Aguardando Bookbuilding",
-      "n": 30
+      "n": 33
     },
     {
       "status_cvm": "Registro Caducado",
-      "n": 25
+      "n": 26
     },
     {
       "status_cvm": "Oferta Revogada",
@@ -241,7 +241,7 @@
     {
       "coordenador": "BANCO BRADESCO BBI S.A.",
       "volume": 21195602609.4,
-      "n": 30
+      "n": 31
     },
     {
       "coordenador": "BTG PACTUAL INVESTMENT BANKING LTDA.",
@@ -260,8 +260,8 @@
     },
     {
       "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 12448897897.369999,
-      "n": 148
+      "volume": 12478897897.369999,
+      "n": 149
     },
     {
       "coordenador": "BANCO SANTANDER (BRASIL) S.A.",
