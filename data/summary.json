@@ -1,35 +1,35 @@
 {
-  "novas_30d": 166,
-  "volume_30d": 16475952663.09,
-  "ativas_12m": 890,
-  "total_ano": 2143,
+  "novas_30d": 174,
+  "volume_30d": 17166623544.98,
+  "ativas_12m": 889,
+  "total_ano": 2151,
   "por_tipo": [
     {
       "tipo_fundo": "FIDC",
       "n": 1439,
-      "volume": 145530347863.13007
+      "volume": 145790278391.86008
     },
     {
       "tipo_fundo": "FII",
-      "n": 486,
-      "volume": 158657290316.36005
+      "n": 487,
+      "volume": 158701950626.60004
     },
     {
       "tipo_fundo": "FIP",
-      "n": 241,
-      "volume": 42411940237.74
+      "n": 239,
+      "volume": 41967719474.82
     },
     {
       "tipo_fundo": "FIDC NP",
-      "n": 225,
-      "volume": 11059471964.98
+      "n": 223,
+      "volume": 11006077927.49
     }
   ],
   "por_mes": [
     {
       "mes": "2025-12",
-      "n": 248,
-      "volume": 36277647292.82
+      "n": 237,
+      "volume": 34953952449.490005
     },
     {
       "mes": "2026-01",
@@ -84,59 +84,59 @@
     {
       "mes": "2026-11",
       "n": 163,
-      "volume": 17771406130.3
+      "volume": 18211406130.299995
     },
     {
       "mes": "2026-12",
-      "n": 43,
-      "volume": 1851419803.8400002
+      "n": 51,
+      "volume": 2542090685.73
     }
   ],
   "por_tipo_60d": [
     {
-      "tipo_ativo": "Cotas de FIDC",
-      "volume": 20171738986.510002,
-      "n": 247
+      "tipo_ativo": "Debêntures",
+      "volume": 19675123661.0,
+      "n": 59
     },
     {
-      "tipo_ativo": "Debêntures",
-      "volume": 17025123661.0,
-      "n": 55
+      "tipo_ativo": "Cotas de FIDC",
+      "volume": 19568538987.210003,
+      "n": 241
     },
     {
       "tipo_ativo": "Cotas de FII",
-      "volume": 14887114386.91,
-      "n": 64
+      "volume": 14979985260.55,
+      "n": 66
     },
     {
       "tipo_ativo": "Cotas de FIF",
-      "volume": 8209379999.97,
-      "n": 34
+      "volume": 8209369999.97,
+      "n": 33
     },
     {
       "tipo_ativo": "Notas Comerciais",
-      "volume": 7051761000.0,
+      "volume": 6902761000.0,
       "n": 34
     },
     {
       "tipo_ativo": "Certificados de Recebíveis Imobiliários",
-      "volume": 6293647932.13,
+      "volume": 6304647932.13,
       "n": 74
     },
     {
+      "tipo_ativo": "Outros títulos de securitização",
+      "volume": 6081584884.67,
+      "n": 18
+    },
+    {
       "tipo_ativo": "Cotas de FIP",
-      "volume": 5713127304.5,
-      "n": 45
+      "volume": 5821127304.5,
+      "n": 43
     },
     {
       "tipo_ativo": "Cotas de FIAGRO",
-      "volume": 4579694000.0,
-      "n": 24
-    },
-    {
-      "tipo_ativo": "Outros títulos de securitização",
-      "volume": 4081584884.67,
-      "n": 18
+      "volume": 4679694000.0,
+      "n": 26
     },
     {
       "tipo_ativo": "Certificados de Recebíveis",
@@ -147,15 +147,15 @@
   "por_status_12m": [
     {
       "status_cvm": "Oferta Encerrada",
-      "n": 2990
+      "n": 2986
     },
     {
       "status_cvm": "Registro Concedido",
-      "n": 1218
+      "n": 1222
     },
     {
       "status_cvm": "Aguardando Bookbuilding",
-      "n": 33
+      "n": 34
     },
     {
       "status_cvm": "Registro Caducado",
@@ -235,12 +235,12 @@
     },
     {
       "coordenador": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-      "volume": 28275224187.290005,
-      "n": 152
+      "volume": 27914513616.340004,
+      "n": 150
     },
     {
       "coordenador": "BANCO BRADESCO BBI S.A.",
-      "volume": 21195602609.4,
+      "volume": 21635602609.4,
       "n": 31
     },
     {
@@ -250,8 +250,8 @@
     },
     {
       "coordenador": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "volume": 17147674409.869993,
-      "n": 307
+      "volume": 17167674410.569994,
+      "n": 309
     },
     {
       "coordenador": "BANCO DAYCOVAL S.A.",
@@ -260,8 +260,8 @@
     },
     {
       "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 12478897897.369999,
-      "n": 149
+      "volume": 12884268778.559998,
+      "n": 151
     },
     {
       "coordenador": "BANCO SANTANDER (BRASIL) S.A.",
