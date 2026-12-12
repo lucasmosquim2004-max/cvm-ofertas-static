@@ -22,28 +22,28 @@
     },
     {
       "ano": 2024,
+      "publico_alvo": "Público Geral",
+      "n": 44
+    },
+    {
+      "ano": 2024,
       "publico_alvo": "Profissional",
       "n": 1813
     },
     {
-      "ano": 2024,
-      "publico_alvo": "Público Geral",
-      "n": 44
-    },
-    {
       "ano": 2025,
       "publico_alvo": "Público Geral",
       "n": 44
-    },
-    {
-      "ano": 2025,
-      "publico_alvo": "Profissional",
-      "n": 2155
     },
     {
       "ano": 2025,
       "publico_alvo": "Qualificado",
       "n": 241
+    },
+    {
+      "ano": 2025,
+      "publico_alvo": "Profissional",
+      "n": 2155
     },
     {
       "ano": 2026,
@@ -52,13 +52,13 @@
     },
     {
       "ano": 2026,
-      "publico_alvo": "Profissional",
-      "n": 1903
+      "publico_alvo": "Qualificado",
+      "n": 193
     },
     {
       "ano": 2026,
-      "publico_alvo": "Qualificado",
-      "n": 193
+      "publico_alvo": "Profissional",
+      "n": 1911
     }
   ],
   "coordenadores_3y": [
@@ -85,7 +85,7 @@
     {
       "ano": 2026,
       "coordenador": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-      "volume": 58125953764.32
+      "volume": 58128753764.32
     },
     {
       "ano": 2025,
@@ -114,21 +114,6 @@
     },
     {
       "ano": 2026,
-      "coordenador": "BANCO BRADESCO BBI S.A.",
-      "volume": 21060602609.4
-    },
-    {
-      "ano": 2025,
-      "coordenador": "BANCO BRADESCO BBI S.A.",
-      "volume": 3611750000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "BANCO BRADESCO BBI S.A.",
-      "volume": 5403250000.0
-    },
-    {
-      "ano": 2026,
       "coordenador": "BR PARTNERS BANCO DE INVESTIMENTO S.A.",
       "volume": 5328859168.71
     },
@@ -141,6 +126,21 @@
       "ano": 2024,
       "coordenador": "BR PARTNERS BANCO DE INVESTIMENTO S.A.",
       "volume": 4625553234.360001
+    },
+    {
+      "ano": 2026,
+      "coordenador": "BANCO BRADESCO BBI S.A.",
+      "volume": 21060602609.4
+    },
+    {
+      "ano": 2025,
+      "coordenador": "BANCO BRADESCO BBI S.A.",
+      "volume": 3611750000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "BANCO BRADESCO BBI S.A.",
+      "volume": 5403250000.0
     },
     {
       "ano": 2026,
@@ -195,7 +195,7 @@
     {
       "ano": 2026,
       "coordenador": "BANCO DAYCOVAL S.A.",
-      "volume": 15639914726.570002
+      "volume": 15739914726.570002
     },
     {
       "ano": 2025,
@@ -210,7 +210,7 @@
     {
       "ano": 2026,
       "coordenador": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-      "volume": 23956057408.54
+      "volume": 23996043408.54
     },
     {
       "ano": 2025,
@@ -328,16 +328,6 @@
       "volume": 800000000.0
     },
     {
-      "ano": 2024,
-      "coordenador": "MASTER S/A CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS",
-      "volume": 686300000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "MASTER S/A CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS",
-      "volume": 557472200.0
-    },
-    {
       "ano": 2025,
       "coordenador": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
       "volume": 248412000.0
@@ -353,6 +343,16 @@
       "volume": 108100000.0
     },
     {
+      "ano": 2024,
+      "coordenador": "MASTER S/A CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS",
+      "volume": 686300000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "MASTER S/A CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS",
+      "volume": 557472200.0
+    },
+    {
       "ano": 2025,
       "coordenador": "SINGULARE CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
       "volume": 17295854210.569996
@@ -365,7 +365,7 @@
     {
       "ano": 2024,
       "coordenador": "SINGULARE CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 16824810886.67
+      "volume": 16824810886.670002
     },
     {
       "ano": 2025,
@@ -440,7 +440,7 @@
     {
       "ano": 2026,
       "coordenador": "HEMERA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-      "volume": 6122723688.899998
+      "volume": 6132723688.899998
     },
     {
       "ano": 2025,
@@ -505,7 +505,7 @@
     {
       "ano": 2026,
       "coordenador": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 2735381698.2799997
+      "volume": 2739131698.2799997
     },
     {
       "ano": 2024,
@@ -674,821 +674,6 @@
     },
     {
       "ano": 2026,
-      "coordenador": "BANCO VOTORANTIM S.A.",
-      "volume": 10238863000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "BANCO VOTORANTIM S.A.",
-      "volume": 3065600000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "BANCO VOTORANTIM S.A.",
-      "volume": 5275880000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 204900009.04
-    },
-    {
-      "ano": 2025,
-      "coordenador": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 1606600000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 300000000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "ACTUAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 851700493.61
-    },
-    {
-      "ano": 2025,
-      "coordenador": "ACTUAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 542100000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "ACTUAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 186200045.95
-    },
-    {
-      "ano": 2026,
-      "coordenador": "XP INVESTIMENTOS CCTVM S.A.",
-      "volume": 50523723780.09999
-    },
-    {
-      "ano": 2025,
-      "coordenador": "XP INVESTIMENTOS CCTVM S.A.",
-      "volume": 58156689111.80001
-    },
-    {
-      "ano": 2024,
-      "coordenador": "XP INVESTIMENTOS CCTVM S.A.",
-      "volume": 28181687675.2
-    },
-    {
-      "ano": 2026,
-      "coordenador": "OLIVEIRA TRUST DTVM S.A.",
-      "volume": 3727007272.9500003
-    },
-    {
-      "ano": 2025,
-      "coordenador": "OLIVEIRA TRUST DTVM S.A.",
-      "volume": 4097780888.73
-    },
-    {
-      "ano": 2024,
-      "coordenador": "OLIVEIRA TRUST DTVM S.A.",
-      "volume": 728763877.7
-    },
-    {
-      "ano": 2026,
-      "coordenador": "ABC BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "volume": 2351000000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "ABC BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "volume": 778055600.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "ABC BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "volume": 2677915000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "INTEGRAL INVESTIMENTOS LTDA.",
-      "volume": 415000000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "INTEGRAL INVESTIMENTOS LTDA.",
-      "volume": 521000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "INTEGRAL INVESTIMENTOS LTDA.",
-      "volume": 75445000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-      "volume": 3872623444.12
-    },
-    {
-      "ano": 2025,
-      "coordenador": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-      "volume": 3141949951.45
-    },
-    {
-      "ano": 2024,
-      "coordenador": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-      "volume": 1246297102.4
-    },
-    {
-      "ano": 2026,
-      "coordenador": "ID CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 1701001003.4799995
-    },
-    {
-      "ano": 2025,
-      "coordenador": "ID CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 3986618022.11
-    },
-    {
-      "ano": 2024,
-      "coordenador": "ID CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 1656508202.71
-    },
-    {
-      "ano": 2026,
-      "coordenador": "ATIVA INVESTIMENTOS S.A. C.T.C.V.",
-      "volume": 1504416547.29
-    },
-    {
-      "ano": 2025,
-      "coordenador": "ATIVA INVESTIMENTOS S.A. C.T.C.V.",
-      "volume": 1751217709.58
-    },
-    {
-      "ano": 2024,
-      "coordenador": "ATIVA INVESTIMENTOS S.A. C.T.C.V.",
-      "volume": 741200000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "PLANNER CORRETORA DE VALORES S.A.",
-      "volume": 1726704593.4099998
-    },
-    {
-      "ano": 2025,
-      "coordenador": "PLANNER CORRETORA DE VALORES S.A.",
-      "volume": 932051803.05
-    },
-    {
-      "ano": 2026,
-      "coordenador": "PLANNER CORRETORA DE VALORES S.A.",
-      "volume": 2091334732.29
-    },
-    {
-      "ano": 2024,
-      "coordenador": "AZUMI DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "volume": 389697000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "AZUMI DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "volume": 198697000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "AZUMI DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "volume": 79000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 4945739667.29
-    },
-    {
-      "ano": 2026,
-      "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 12374768778.559998
-    },
-    {
-      "ano": 2025,
-      "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 7546206727.16
-    },
-    {
-      "ano": 2024,
-      "coordenador": "INTRAG DTVM LTDA.",
-      "volume": 357500000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "GV ATACAMA CAPITAL LTDA.",
-      "volume": 170700000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "GV ATACAMA CAPITAL LTDA.",
-      "volume": 137600000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "GV ATACAMA CAPITAL LTDA.",
-      "volume": 75000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "CYPRESS ASSOCIATES GESTÃO E PARTICIPAÇÕES LTDA",
-      "volume": 30000000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "LIBERTAS ASSET S/A",
-      "volume": 742347000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "LIBERTAS ASSET S/A",
-      "volume": 147700000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "LIBERTAS ASSET S/A",
-      "volume": 36600000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 6223680338.03
-    },
-    {
-      "ano": 2026,
-      "coordenador": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 6632715906.380001
-    },
-    {
-      "ano": 2025,
-      "coordenador": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 8430329425.030001
-    },
-    {
-      "ano": 2024,
-      "coordenador": "TRUSTEE DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 3529069675.81
-    },
-    {
-      "ano": 2025,
-      "coordenador": "TRUSTEE DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 1032591459.07
-    },
-    {
-      "ano": 2026,
-      "coordenador": "TRUSTEE DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 5000000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "KANASTRA ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "volume": 245000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "KANASTRA ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "volume": 18125000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "VINCI CAPITAL GESTORA DE RECURSOS LTDA.",
-      "volume": 1501617661.8000002
-    },
-    {
-      "ano": 2025,
-      "coordenador": "VINCI CAPITAL GESTORA DE RECURSOS LTDA.",
-      "volume": 100000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "BURITI INVESTIMENTOS GESTORA DE RECURSOS LTDA",
-      "volume": 3000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "NORONHA TRUST LTDA.",
-      "volume": 79119587.9
-    },
-    {
-      "ano": 2025,
-      "coordenador": "NORONHA TRUST LTDA.",
-      "volume": 768150000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "NORONHA TRUST LTDA.",
-      "volume": 818416965.4499999
-    },
-    {
-      "ano": 2024,
-      "coordenador": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "volume": 50000000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "volume": 1837500000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "volume": 155000000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "QUARTZO INVEST LTDA.",
-      "volume": 2000000.52
-    },
-    {
-      "ano": 2024,
-      "coordenador": "QUARTZO INVEST LTDA.",
-      "volume": 3200000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "BRAVA GESTORA DE RECURSOS, CONSULTORIA E PARTICIPAÇÕES LTDA.",
-      "volume": 2699999.98
-    },
-    {
-      "ano": 2025,
-      "coordenador": "BRAVA GESTORA DE RECURSOS, CONSULTORIA E PARTICIPAÇÕES LTDA.",
-      "volume": 2697201.63
-    },
-    {
-      "ano": 2025,
-      "coordenador": "GLPG DTVM",
-      "volume": 2940449302.91
-    },
-    {
-      "ano": 2024,
-      "coordenador": "GLPG DTVM",
-      "volume": 672000000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "FINAXIS CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "volume": 1832500000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "FINAXIS CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "volume": 440500000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "FINAXIS CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "volume": 1732752000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "BFL ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "volume": 31877000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "BFL ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "volume": 510000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "BFL ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "volume": 1500000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "BEM - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 476508000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "BEM - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 704180000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "FIDD ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "volume": 619469197.8
-    },
-    {
-      "ano": 2024,
-      "coordenador": "FIDD ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "volume": 289160000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "EXES SERVICOS FINANCEIROS LTDA",
-      "volume": 509500189.5
-    },
-    {
-      "ano": 2025,
-      "coordenador": "EXES SERVICOS FINANCEIROS LTDA",
-      "volume": 355500011.74
-    },
-    {
-      "ano": 2025,
-      "coordenador": "BANVOX DISTRIBUIDORA DE TITULOS E VALORES MOBILI?RIOS LTDA",
-      "volume": 3320552082.169999
-    },
-    {
-      "ano": 2024,
-      "coordenador": "BANVOX DISTRIBUIDORA DE TITULOS E VALORES MOBILI?RIOS LTDA",
-      "volume": 1154799994.92
-    },
-    {
-      "ano": 2026,
-      "coordenador": "MAX CAPITAL MARKETS LTDA.",
-      "volume": 2496903059.4
-    },
-    {
-      "ano": 2025,
-      "coordenador": "MAX CAPITAL MARKETS LTDA.",
-      "volume": 191000107.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "MAX CAPITAL MARKETS LTDA.",
-      "volume": 152191740.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "volume": 878402717.6
-    },
-    {
-      "ano": 2026,
-      "coordenador": "HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "volume": 1784628601.76
-    },
-    {
-      "ano": 2025,
-      "coordenador": "HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "volume": 1430059355.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "MAF DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 407859503.1000001
-    },
-    {
-      "ano": 2025,
-      "coordenador": "MAF DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 701473328.6200001
-    },
-    {
-      "ano": 2024,
-      "coordenador": "MAF DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "volume": 1012624344.3399999
-    },
-    {
-      "ano": 2025,
-      "coordenador": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
-      "volume": 860617620.09
-    },
-    {
-      "ano": 2026,
-      "coordenador": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
-      "volume": 2233589196.79
-    },
-    {
-      "ano": 2024,
-      "coordenador": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
-      "volume": 355381155.68
-    },
-    {
-      "ano": 2026,
-      "coordenador": "BR-CAPITAL DTVM S.A.",
-      "volume": 1464556200.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "BR-CAPITAL DTVM S.A.",
-      "volume": 351310000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "BR-CAPITAL DTVM S.A.",
-      "volume": 483600000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "FIDD DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 1179160000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "FIDD DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 312500000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "FIDD DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 620240000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "WARREN CORRETORA DE VALORES MOBILIÁRIOS E CÂMBIO LTDA.",
-      "volume": 20820000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "WARREN CORRETORA DE VALORES MOBILIÁRIOS E CÂMBIO LTDA.",
-      "volume": 151104190.4
-    },
-    {
-      "ano": 2024,
-      "coordenador": "WARREN CORRETORA DE VALORES MOBILIÁRIOS E CÂMBIO LTDA.",
-      "volume": 335000000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "RIO BRAVO INVESTIMENTOS - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-      "volume": 655979422.89
-    },
-    {
-      "ano": 2025,
-      "coordenador": "RIO BRAVO INVESTIMENTOS - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-      "volume": 222941729.65
-    },
-    {
-      "ano": 2024,
-      "coordenador": "RIO BRAVO INVESTIMENTOS - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-      "volume": 769833592.9200001
-    },
-    {
-      "ano": 2024,
-      "coordenador": "SEFER INVESTIMENTOS DISTRIBUIDORA DE T-TULOS E VALORES MOBILI-RIOS LTDA.",
-      "volume": 1209250000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "SEFER INVESTIMENTOS DISTRIBUIDORA DE T-TULOS E VALORES MOBILI-RIOS LTDA.",
-      "volume": 116000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "EMPIRICA INVESTIMENTOS GESTAO DE RECURSOS LTDA",
-      "volume": 333100000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "EMPIRICA INVESTIMENTOS GESTAO DE RECURSOS LTDA",
-      "volume": 285000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "HIERON PATRIMÔNIO FAMILIAR E INVESTIMENTO LTDA",
-      "volume": 236775362.52
-    },
-    {
-      "ano": 2026,
-      "coordenador": "APEX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "volume": 25002024.72
-    },
-    {
-      "ano": 2026,
-      "coordenador": "PRADA ADMINISTRADORA DE RECURSOS LTDA.",
-      "volume": 974999.36
-    },
-    {
-      "ano": 2025,
-      "coordenador": "PRADA ADMINISTRADORA DE RECURSOS LTDA.",
-      "volume": 15000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "HEDGE INVESTMENTS REAL ESTATE GESTÃO DE RECURSOS LTDA.",
-      "volume": 18676804.48
-    },
-    {
-      "ano": 2026,
-      "coordenador": "BANCO BTG PACTUAL S/A",
-      "volume": 2000195211.96
-    },
-    {
-      "ano": 2024,
-      "coordenador": "ARAUJO FONTES CONSULTORIA E NEGÓCIOS IMOBILIÁRIOS LTDA",
-      "volume": 120000038.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "ARAUJO FONTES CONSULTORIA E NEGÓCIOS IMOBILIÁRIOS LTDA",
-      "volume": 130092638.8
-    },
-    {
-      "ano": 2025,
-      "coordenador": "ARAUJO FONTES CONSULTORIA E NEGÓCIOS IMOBILIÁRIOS LTDA",
-      "volume": 100000062.57
-    },
-    {
-      "ano": 2025,
-      "coordenador": "UTILITY GESTORA DE RECURSOS LTDA.",
-      "volume": 68000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "UTILITY GESTORA DE RECURSOS LTDA.",
-      "volume": 200000000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "SEVEN FUSOES E AQUISICOES LTDA",
-      "volume": 50000000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "SEVEN FUSOES E AQUISICOES LTDA",
-      "volume": 35000000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "CARMEL GESTORA DE ATIVOS LTDA",
-      "volume": 100000000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "CARMEL GESTORA DE ATIVOS LTDA",
-      "volume": 252000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "CARMEL GESTORA DE ATIVOS LTDA",
-      "volume": 400000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "BANCO BNP PARIBAS BRASIL S/A",
-      "volume": 635830000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "BANCO BNP PARIBAS BRASIL S/A",
-      "volume": 972000000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "SOLIS INVESTIMENTOS LTDA",
-      "volume": 400000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "SOLIS INVESTIMENTOS LTDA",
-      "volume": 770599939.92
-    },
-    {
-      "ano": 2024,
-      "coordenador": "PÁTRIA INVESTIMENTOS LTDA.",
-      "volume": 125641026.36
-    },
-    {
-      "ano": 2026,
-      "coordenador": "PÁTRIA INVESTIMENTOS LTDA.",
-      "volume": 425000033.84000003
-    },
-    {
-      "ano": 2025,
-      "coordenador": "PÁTRIA INVESTIMENTOS LTDA.",
-      "volume": 650000000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "volume": 7050628592.77
-    },
-    {
-      "ano": 2026,
-      "coordenador": "TRINUS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "volume": 272500000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "TRINUS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "volume": 60000000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "UBS BB Corretora de Câmbio, Títulos e Valores Mobiliários S.A.",
-      "volume": 2141000000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "UBS BB Corretora de Câmbio, Títulos e Valores Mobiliários S.A.",
-      "volume": 3149810000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
-      "volume": 3515623681.83
-    },
-    {
-      "ano": 2026,
-      "coordenador": "CAIXA ECONOMICA FEDERAL",
-      "volume": 1200000000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "CAIXA ECONOMICA FEDERAL",
-      "volume": 100000000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "QORE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "volume": 95200000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "QORE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "volume": 165170019.8
-    },
-    {
-      "ano": 2024,
-      "coordenador": "REAG ADMINISTRADORA DE RECURSOS LTDA.",
-      "volume": 643146000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "BR PARTNERS GESTÃO DE RECURSOS LTDA",
-      "volume": 100000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "ITAU UNIBANCO S.A.",
-      "volume": 250000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "ARENA CAPITAL ASSET ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "volume": 22000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "10B GESTORA DE RECURSOS LTDA.",
-      "volume": 12000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "BR PARTNERS MERCADOS DE CAPITAIS LTDA.",
-      "volume": 322775000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "TM3 CAPITAL S.A.",
-      "volume": 5200000.54
-    },
-    {
-      "ano": 2024,
-      "coordenador": "AGUILA CAPITAL ADMINISTRAÇÃO E GESTÃO DE CAPITAIS LTDA.",
-      "volume": 6600000.4399999995
-    },
-    {
-      "ano": 2026,
-      "coordenador": "BANCO BOCOM BBM S.A.",
-      "volume": 112700049.88
-    },
-    {
-      "ano": 2025,
-      "coordenador": "BANCO BOCOM BBM S.A.",
-      "volume": 35280000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "BANCO ANDBANK (BRASIL) S.A.",
-      "volume": 201709407.68
-    },
-    {
-      "ano": 2024,
-      "coordenador": "CM CAPITAL MARKETS DTVM LTDA",
-      "volume": 1448869262.53
-    },
-    {
-      "ano": 2026,
-      "coordenador": "M7 IB SOLUCOES FINANCEIRAS LTDA",
-      "volume": 160000000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "BLOXS COORDENAÇÃO LTDA",
-      "volume": 25000000.0
-    },
-    {
-      "ano": 2025,
-      "coordenador": "SEFER INVESTIMENTOS DISTRIBUIDORA DE T?TULOS E VALORES MOBILI?RIOS LTDA.",
-      "volume": 6000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "BLOXS CAPITAL PARTNERS LTDA.",
-      "volume": 200000006.22
-    },
-    {
-      "ano": 2026,
-      "coordenador": "INTRA INVESTIMENTOS DTVM LTDA",
-      "volume": 7000000.0
-    },
-    {
-      "ano": 2024,
-      "coordenador": "BAYCAP GESTÃO DE RECURSOS LTDA.",
-      "volume": 15000000.0
-    },
-    {
-      "ano": 2026,
       "coordenador": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
       "volume": 17177674410.609993
     },
@@ -1549,16 +734,6 @@
     },
     {
       "ano": 2025,
-      "coordenador": "Dome Administradora de Recursos Ltda.",
-      "volume": 15000000.0
-    },
-    {
-      "ano": 2026,
-      "coordenador": "Dome Administradora de Recursos Ltda.",
-      "volume": 40000000.0
-    },
-    {
-      "ano": 2025,
       "coordenador": "YARDS ASSET GESTORA DE RECURSOS LTDA.",
       "volume": 78781000.0
     },
@@ -1571,6 +746,16 @@
       "ano": 2025,
       "coordenador": "FENER CAPITAL LTDA.",
       "volume": 125000000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "Dome Administradora de Recursos Ltda.",
+      "volume": 15000000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "Dome Administradora de Recursos Ltda.",
+      "volume": 40000000.0
     },
     {
       "ano": 2025,
@@ -1661,23 +846,828 @@
       "ano": 2024,
       "coordenador": "INTEGRAL ACCESS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
       "volume": 80944000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "volume": 12393768778.559998
+    },
+    {
+      "ano": 2025,
+      "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "volume": 7546206727.16
+    },
+    {
+      "ano": 2024,
+      "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "volume": 4945739667.29
+    },
+    {
+      "ano": 2026,
+      "coordenador": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "volume": 7070628592.77
+    },
+    {
+      "ano": 2026,
+      "coordenador": "TRINUS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "volume": 272500000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "TRINUS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "volume": 60000000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "volume": 1837500000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "volume": 155000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "volume": 50000000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 6632715906.380001
+    },
+    {
+      "ano": 2025,
+      "coordenador": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 8430329425.030001
+    },
+    {
+      "ano": 2024,
+      "coordenador": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 6223680338.03
+    },
+    {
+      "ano": 2026,
+      "coordenador": "AZUMI DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "volume": 203697000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "AZUMI DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "volume": 79000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "AZUMI DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "volume": 389697000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "UBS BB Corretora de Câmbio, Títulos e Valores Mobiliários S.A.",
+      "volume": 2141000000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "UBS BB Corretora de Câmbio, Títulos e Valores Mobiliários S.A.",
+      "volume": 3149810000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
+      "volume": 4196302449.66
+    },
+    {
+      "ano": 2026,
+      "coordenador": "CAIXA ECONOMICA FEDERAL",
+      "volume": 1200000000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "CAIXA ECONOMICA FEDERAL",
+      "volume": 100000000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "QORE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "volume": 95200000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "QORE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "volume": 165170019.8
+    },
+    {
+      "ano": 2024,
+      "coordenador": "REAG ADMINISTRADORA DE RECURSOS LTDA.",
+      "volume": 643146000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "PLANNER CORRETORA DE VALORES S.A.",
+      "volume": 932051803.05
+    },
+    {
+      "ano": 2026,
+      "coordenador": "PLANNER CORRETORA DE VALORES S.A.",
+      "volume": 2091334732.29
+    },
+    {
+      "ano": 2024,
+      "coordenador": "PLANNER CORRETORA DE VALORES S.A.",
+      "volume": 1726704593.4099998
+    },
+    {
+      "ano": 2024,
+      "coordenador": "ID CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 1656508202.71
+    },
+    {
+      "ano": 2026,
+      "coordenador": "ID CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 1701001003.4799995
+    },
+    {
+      "ano": 2025,
+      "coordenador": "ID CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 3986618022.11
+    },
+    {
+      "ano": 2024,
+      "coordenador": "XP INVESTIMENTOS CCTVM S.A.",
+      "volume": 28181687675.2
+    },
+    {
+      "ano": 2026,
+      "coordenador": "XP INVESTIMENTOS CCTVM S.A.",
+      "volume": 50523723780.09999
+    },
+    {
+      "ano": 2025,
+      "coordenador": "XP INVESTIMENTOS CCTVM S.A.",
+      "volume": 58156689111.80001
+    },
+    {
+      "ano": 2024,
+      "coordenador": "BR PARTNERS GESTÃO DE RECURSOS LTDA",
+      "volume": 100000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "ITAU UNIBANCO S.A.",
+      "volume": 250000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "ARENA CAPITAL ASSET ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "volume": 22000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "FIDD ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "volume": 289160000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "FIDD ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "volume": 619469197.8
+    },
+    {
+      "ano": 2025,
+      "coordenador": "VINCI CAPITAL GESTORA DE RECURSOS LTDA.",
+      "volume": 100000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "VINCI CAPITAL GESTORA DE RECURSOS LTDA.",
+      "volume": 1501617661.8000002
+    },
+    {
+      "ano": 2025,
+      "coordenador": "NORONHA TRUST LTDA.",
+      "volume": 768150000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "NORONHA TRUST LTDA.",
+      "volume": 818416965.4499999
+    },
+    {
+      "ano": 2024,
+      "coordenador": "NORONHA TRUST LTDA.",
+      "volume": 79119587.9
+    },
+    {
+      "ano": 2024,
+      "coordenador": "GLPG DTVM",
+      "volume": 672000000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "GLPG DTVM",
+      "volume": 2940449302.91
+    },
+    {
+      "ano": 2025,
+      "coordenador": "TRUSTEE DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "volume": 1032591459.07
+    },
+    {
+      "ano": 2026,
+      "coordenador": "TRUSTEE DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "volume": 5000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "TRUSTEE DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "volume": 3529069675.81
+    },
+    {
+      "ano": 2024,
+      "coordenador": "10B GESTORA DE RECURSOS LTDA.",
+      "volume": 12000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "LIBERTAS ASSET S/A",
+      "volume": 36600000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "LIBERTAS ASSET S/A",
+      "volume": 742347000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "LIBERTAS ASSET S/A",
+      "volume": 147700000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "BR PARTNERS MERCADOS DE CAPITAIS LTDA.",
+      "volume": 322775000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "GV ATACAMA CAPITAL LTDA.",
+      "volume": 75000000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "GV ATACAMA CAPITAL LTDA.",
+      "volume": 170700000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "GV ATACAMA CAPITAL LTDA.",
+      "volume": 137600000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+      "volume": 1246297102.4
+    },
+    {
+      "ano": 2026,
+      "coordenador": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+      "volume": 3872623444.12
+    },
+    {
+      "ano": 2025,
+      "coordenador": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+      "volume": 3141949951.45
+    },
+    {
+      "ano": 2024,
+      "coordenador": "TM3 CAPITAL S.A.",
+      "volume": 5200000.54
+    },
+    {
+      "ano": 2024,
+      "coordenador": "AGUILA CAPITAL ADMINISTRAÇÃO E GESTÃO DE CAPITAIS LTDA.",
+      "volume": 6600000.4399999995
+    },
+    {
+      "ano": 2026,
+      "coordenador": "FIDD DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "volume": 312500000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "FIDD DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "volume": 620240000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "FIDD DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "volume": 1179160000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "BANCO BNP PARIBAS BRASIL S/A",
+      "volume": 972000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "BANCO BNP PARIBAS BRASIL S/A",
+      "volume": 635830000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "OLIVEIRA TRUST DTVM S.A.",
+      "volume": 728763877.7
+    },
+    {
+      "ano": 2026,
+      "coordenador": "OLIVEIRA TRUST DTVM S.A.",
+      "volume": 3727007272.9500003
+    },
+    {
+      "ano": 2025,
+      "coordenador": "OLIVEIRA TRUST DTVM S.A.",
+      "volume": 4097780888.73
+    },
+    {
+      "ano": 2026,
+      "coordenador": "HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "volume": 1784628601.76
+    },
+    {
+      "ano": 2025,
+      "coordenador": "HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "volume": 1430059355.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "volume": 878402717.6
+    },
+    {
+      "ano": 2024,
+      "coordenador": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
+      "volume": 355381155.68
+    },
+    {
+      "ano": 2025,
+      "coordenador": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
+      "volume": 860617620.09
+    },
+    {
+      "ano": 2026,
+      "coordenador": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
+      "volume": 2233589196.79
+    },
+    {
+      "ano": 2024,
+      "coordenador": "WARREN CORRETORA DE VALORES MOBILIÁRIOS E CÂMBIO LTDA.",
+      "volume": 335000000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "WARREN CORRETORA DE VALORES MOBILIÁRIOS E CÂMBIO LTDA.",
+      "volume": 20820000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "WARREN CORRETORA DE VALORES MOBILIÁRIOS E CÂMBIO LTDA.",
+      "volume": 151104190.4
+    },
+    {
+      "ano": 2026,
+      "coordenador": "ARAUJO FONTES CONSULTORIA E NEGÓCIOS IMOBILIÁRIOS LTDA",
+      "volume": 130092638.8
+    },
+    {
+      "ano": 2025,
+      "coordenador": "ARAUJO FONTES CONSULTORIA E NEGÓCIOS IMOBILIÁRIOS LTDA",
+      "volume": 100000062.57
+    },
+    {
+      "ano": 2024,
+      "coordenador": "ARAUJO FONTES CONSULTORIA E NEGÓCIOS IMOBILIÁRIOS LTDA",
+      "volume": 120000038.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "BANCO BOCOM BBM S.A.",
+      "volume": 112700049.88
+    },
+    {
+      "ano": 2025,
+      "coordenador": "BANCO BOCOM BBM S.A.",
+      "volume": 35280000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "BR-CAPITAL DTVM S.A.",
+      "volume": 483600000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "BR-CAPITAL DTVM S.A.",
+      "volume": 1464556200.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "BR-CAPITAL DTVM S.A.",
+      "volume": 351310000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "BANCO ANDBANK (BRASIL) S.A.",
+      "volume": 201709407.68
+    },
+    {
+      "ano": 2024,
+      "coordenador": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 300000000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 204900009.04
+    },
+    {
+      "ano": 2025,
+      "coordenador": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 1606600000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "MAF DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 1012624344.3399999
+    },
+    {
+      "ano": 2026,
+      "coordenador": "MAF DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 407859503.1000001
+    },
+    {
+      "ano": 2025,
+      "coordenador": "MAF DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 701473328.6200001
+    },
+    {
+      "ano": 2024,
+      "coordenador": "SOLIS INVESTIMENTOS LTDA",
+      "volume": 770599939.92
+    },
+    {
+      "ano": 2025,
+      "coordenador": "SOLIS INVESTIMENTOS LTDA",
+      "volume": 400000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "FINAXIS CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "volume": 1732752000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "FINAXIS CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "volume": 440500000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "FINAXIS CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "volume": 1832500000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "CM CAPITAL MARKETS DTVM LTDA",
+      "volume": 1448869262.53
+    },
+    {
+      "ano": 2024,
+      "coordenador": "MAX CAPITAL MARKETS LTDA.",
+      "volume": 152191740.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "MAX CAPITAL MARKETS LTDA.",
+      "volume": 2496903059.4
+    },
+    {
+      "ano": 2025,
+      "coordenador": "MAX CAPITAL MARKETS LTDA.",
+      "volume": 191000107.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "QUARTZO INVEST LTDA.",
+      "volume": 3200000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "QUARTZO INVEST LTDA.",
+      "volume": 2000000.52
+    },
+    {
+      "ano": 2026,
+      "coordenador": "M7 IB SOLUCOES FINANCEIRAS LTDA",
+      "volume": 160000000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "BLOXS COORDENAÇÃO LTDA",
+      "volume": 25000000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "SEFER INVESTIMENTOS DISTRIBUIDORA DE T?TULOS E VALORES MOBILI?RIOS LTDA.",
+      "volume": 6000000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "SEFER INVESTIMENTOS DISTRIBUIDORA DE T-TULOS E VALORES MOBILI-RIOS LTDA.",
+      "volume": 116000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "SEFER INVESTIMENTOS DISTRIBUIDORA DE T-TULOS E VALORES MOBILI-RIOS LTDA.",
+      "volume": 1209250000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "EMPIRICA INVESTIMENTOS GESTAO DE RECURSOS LTDA",
+      "volume": 285000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "EMPIRICA INVESTIMENTOS GESTAO DE RECURSOS LTDA",
+      "volume": 333100000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "RIO BRAVO INVESTIMENTOS - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+      "volume": 769833592.9200001
+    },
+    {
+      "ano": 2026,
+      "coordenador": "RIO BRAVO INVESTIMENTOS - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+      "volume": 655979422.89
+    },
+    {
+      "ano": 2025,
+      "coordenador": "RIO BRAVO INVESTIMENTOS - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+      "volume": 222941729.65
+    },
+    {
+      "ano": 2024,
+      "coordenador": "BANVOX DISTRIBUIDORA DE TITULOS E VALORES MOBILI?RIOS LTDA",
+      "volume": 1154799994.92
+    },
+    {
+      "ano": 2025,
+      "coordenador": "BANVOX DISTRIBUIDORA DE TITULOS E VALORES MOBILI?RIOS LTDA",
+      "volume": 3320552082.169999
+    },
+    {
+      "ano": 2024,
+      "coordenador": "BLOXS CAPITAL PARTNERS LTDA.",
+      "volume": 200000006.22
+    },
+    {
+      "ano": 2026,
+      "coordenador": "PÁTRIA INVESTIMENTOS LTDA.",
+      "volume": 425000033.84000003
+    },
+    {
+      "ano": 2025,
+      "coordenador": "PÁTRIA INVESTIMENTOS LTDA.",
+      "volume": 650000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "PÁTRIA INVESTIMENTOS LTDA.",
+      "volume": 125641026.36
+    },
+    {
+      "ano": 2024,
+      "coordenador": "ACTUAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 186200045.95
+    },
+    {
+      "ano": 2026,
+      "coordenador": "ACTUAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 851700493.61
+    },
+    {
+      "ano": 2025,
+      "coordenador": "ACTUAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "volume": 542100000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "BANCO VOTORANTIM S.A.",
+      "volume": 5275880000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "BANCO VOTORANTIM S.A.",
+      "volume": 10238863000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "BANCO VOTORANTIM S.A.",
+      "volume": 3065600000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "CARMEL GESTORA DE ATIVOS LTDA",
+      "volume": 400000000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "CARMEL GESTORA DE ATIVOS LTDA",
+      "volume": 100000000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "CARMEL GESTORA DE ATIVOS LTDA",
+      "volume": 252000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "ABC BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "volume": 2677915000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "ABC BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "volume": 2351000000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "ABC BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "volume": 778055600.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "INTRA INVESTIMENTOS DTVM LTDA",
+      "volume": 7000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "ATIVA INVESTIMENTOS S.A. C.T.C.V.",
+      "volume": 741200000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "ATIVA INVESTIMENTOS S.A. C.T.C.V.",
+      "volume": 1504416547.29
+    },
+    {
+      "ano": 2025,
+      "coordenador": "ATIVA INVESTIMENTOS S.A. C.T.C.V.",
+      "volume": 1751217709.58
+    },
+    {
+      "ano": 2024,
+      "coordenador": "UTILITY GESTORA DE RECURSOS LTDA.",
+      "volume": 200000000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "UTILITY GESTORA DE RECURSOS LTDA.",
+      "volume": 68000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "INTEGRAL INVESTIMENTOS LTDA.",
+      "volume": 75445000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "INTEGRAL INVESTIMENTOS LTDA.",
+      "volume": 415000000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "INTEGRAL INVESTIMENTOS LTDA.",
+      "volume": 521000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "BFL ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "volume": 1500000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "BFL ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "volume": 31877000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "BFL ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "volume": 510000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "BAYCAP GESTÃO DE RECURSOS LTDA.",
+      "volume": 15000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "KANASTRA ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "volume": 18125000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "KANASTRA ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "volume": 245000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "INTRAG DTVM LTDA.",
+      "volume": 357500000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "CYPRESS ASSOCIATES GESTÃO E PARTICIPAÇÕES LTDA",
+      "volume": 30000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "BURITI INVESTIMENTOS GESTORA DE RECURSOS LTDA",
+      "volume": 3000000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "BRAVA GESTORA DE RECURSOS, CONSULTORIA E PARTICIPAÇÕES LTDA.",
+      "volume": 2699999.98
+    },
+    {
+      "ano": 2025,
+      "coordenador": "BRAVA GESTORA DE RECURSOS, CONSULTORIA E PARTICIPAÇÕES LTDA.",
+      "volume": 2697201.63
+    },
+    {
+      "ano": 2026,
+      "coordenador": "BEM - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "volume": 476508000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "BEM - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "volume": 704180000.0
+    },
+    {
+      "ano": 2026,
+      "coordenador": "EXES SERVICOS FINANCEIROS LTDA",
+      "volume": 509500189.5
+    },
+    {
+      "ano": 2025,
+      "coordenador": "EXES SERVICOS FINANCEIROS LTDA",
+      "volume": 355500011.74
+    },
+    {
+      "ano": 2024,
+      "coordenador": "HIERON PATRIMÔNIO FAMILIAR E INVESTIMENTO LTDA",
+      "volume": 236775362.52
+    },
+    {
+      "ano": 2026,
+      "coordenador": "APEX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "volume": 25002024.72
+    },
+    {
+      "ano": 2026,
+      "coordenador": "PRADA ADMINISTRADORA DE RECURSOS LTDA.",
+      "volume": 974999.36
+    },
+    {
+      "ano": 2025,
+      "coordenador": "PRADA ADMINISTRADORA DE RECURSOS LTDA.",
+      "volume": 15000000.0
+    },
+    {
+      "ano": 2024,
+      "coordenador": "HEDGE INVESTMENTS REAL ESTATE GESTÃO DE RECURSOS LTDA.",
+      "volume": 18676804.48
+    },
+    {
+      "ano": 2026,
+      "coordenador": "BANCO BTG PACTUAL S/A",
+      "volume": 2000195211.96
+    },
+    {
+      "ano": 2026,
+      "coordenador": "SEVEN FUSOES E AQUISICOES LTDA",
+      "volume": 50000000.0
+    },
+    {
+      "ano": 2025,
+      "coordenador": "SEVEN FUSOES E AQUISICOES LTDA",
+      "volume": 35000000.0
     }
   ],
   "gestores_3y": [
     {
       "ano": 2026,
-      "gestor": "Somacred Asset Ltda.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "Somacred Asset Ltda.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
       "gestor": "SOLIS INVESTIMENTOS LTDA",
-      "n": 117
+      "n": 118
     },
     {
       "ano": 2025,
@@ -1705,19 +1695,24 @@
       "n": 19
     },
     {
-      "ano": 2025,
-      "gestor": "LIBERTAS ASSET S/A",
-      "n": 16
-    },
-    {
       "ano": 2024,
       "gestor": "LIBERTAS ASSET S/A",
       "n": 33
     },
     {
+      "ano": 2025,
+      "gestor": "LIBERTAS ASSET S/A",
+      "n": 16
+    },
+    {
       "ano": 2026,
-      "gestor": "IORQ GESTÃO DE RECURSOS LTDA.",
-      "n": 5
+      "gestor": "Somacred Asset Ltda.",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "Somacred Asset Ltda.",
+      "n": 1
     },
     {
       "ano": 2026,
@@ -1728,6 +1723,11 @@
       "ano": 2025,
       "gestor": "NOVA OCCAM BRASIL GESTÃO DE RECURSOS LTDA.",
       "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "IORQ GESTÃO DE RECURSOS LTDA.",
+      "n": 5
     },
     {
       "ano": 2026,
@@ -1812,7 +1812,7 @@
     {
       "ano": 2026,
       "gestor": "BRAVE GESTORA DE RECURSOS LTDA.",
-      "n": 7
+      "n": 8
     },
     {
       "ano": 2024,
@@ -1846,6 +1846,21 @@
     },
     {
       "ano": 2026,
+      "gestor": "Nova SRM Administração de Recursos e Finanças S/A",
+      "n": 3
+    },
+    {
+      "ano": 2024,
+      "gestor": "Nova SRM Administração de Recursos e Finanças S/A",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "Nova SRM Administração de Recursos e Finanças S/A",
+      "n": 2
+    },
+    {
+      "ano": 2026,
       "gestor": "G5 ADMINISTRADORA DE RECURSOS LTDA.",
       "n": 12
     },
@@ -1862,7 +1877,7 @@
     {
       "ano": 2026,
       "gestor": "GALAPAGOS CAPITAL INVESTIMENTOS E PARTICIPAÇÕES LTDA.",
-      "n": 58
+      "n": 59
     },
     {
       "ano": 2025,
@@ -1876,12 +1891,12 @@
     },
     {
       "ano": 2026,
-      "gestor": "OLIVEIRA TRUST SERVICER S.",
+      "gestor": "Gestora: RIZA SECURITIZAÇÃO E CARTEIRAS GESTORA DE RECURSOS LTDA.Cogestora: PINE GESTORA DE RECURSOS LTDA.",
       "n": 1
     },
     {
       "ano": 2026,
-      "gestor": "Gestora: RIZA SECURITIZAÇÃO E CARTEIRAS GESTORA DE RECURSOS LTDA.Cogestora: PINE GESTORA DE RECURSOS LTDA.",
+      "gestor": "OLIVEIRA TRUST SERVICER S.",
       "n": 1
     },
     {
@@ -1901,18 +1916,8 @@
     },
     {
       "ano": 2026,
-      "gestor": "Nova SRM Administração de Recursos e Finanças S/A",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "Nova SRM Administração de Recursos e Finanças S/A",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "Nova SRM Administração de Recursos e Finanças S/A",
-      "n": 2
+      "gestor": "NAVORA - GESTÃO DE RECURSOS S.A",
+      "n": 1
     },
     {
       "ano": 2026,
@@ -1920,14 +1925,14 @@
       "n": 8
     },
     {
-      "ano": 2025,
-      "gestor": "PATRIMONIAL GESTÃO DE RECURSOS LTDA.",
-      "n": 9
-    },
-    {
       "ano": 2024,
       "gestor": "PATRIMONIAL GESTÃO DE RECURSOS LTDA.",
       "n": 12
+    },
+    {
+      "ano": 2025,
+      "gestor": "PATRIMONIAL GESTÃO DE RECURSOS LTDA.",
+      "n": 9
     },
     {
       "ano": 2026,
@@ -1951,17 +1956,17 @@
     },
     {
       "ano": 2026,
-      "gestor": "Capitânia Alternatives S.A",
+      "gestor": "CAPITANIA ALTERNATIVES S.A.",
       "n": 9
     },
     {
       "ano": 2024,
-      "gestor": "Capitânia Alternatives S.A",
+      "gestor": "CAPITANIA ALTERNATIVES S.A.",
       "n": 2
     },
     {
       "ano": 2025,
-      "gestor": "Capitânia Alternatives S.A",
+      "gestor": "CAPITANIA ALTERNATIVES S.A.",
       "n": 5
     },
     {
@@ -1971,21 +1976,11 @@
     },
     {
       "ano": 2026,
-      "gestor": "QUARTZO INVEST LTDA",
+      "gestor": "REDASSET GESTÃO DE RECURSOS LTDA.",
       "n": 6
     },
     {
       "ano": 2025,
-      "gestor": "QUARTZO INVEST LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "QUARTZO INVEST LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2026,
       "gestor": "REDASSET GESTÃO DE RECURSOS LTDA.",
       "n": 6
     },
@@ -1995,9 +1990,19 @@
       "n": 7
     },
     {
-      "ano": 2025,
-      "gestor": "REDASSET GESTÃO DE RECURSOS LTDA.",
+      "ano": 2026,
+      "gestor": "QUARTZO INVEST LTDA",
       "n": 6
+    },
+    {
+      "ano": 2025,
+      "gestor": "QUARTZO INVEST LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "QUARTZO INVEST LTDA",
+      "n": 2
     },
     {
       "ano": 2026,
@@ -2050,6 +2055,11 @@
       "n": 17
     },
     {
+      "ano": 2025,
+      "gestor": "BRM CARBYNE GESTÃO DE RECURSOS S.A",
+      "n": 2
+    },
+    {
       "ano": 2024,
       "gestor": "BURITI INVESTIMENTOS GESTORA DE RECURSOS LTDA",
       "n": 35
@@ -2065,9 +2075,19 @@
       "n": 7
     },
     {
+      "ano": 2024,
+      "gestor": "TMF BRASIL SERVIÇOS DE ADMINISTRAÇÃO DE FUNDOS LTDA.",
+      "n": 9
+    },
+    {
+      "ano": 2026,
+      "gestor": "TMF BRASIL SERVIÇOS DE ADMINISTRAÇÃO DE FUNDOS LTDA.",
+      "n": 7
+    },
+    {
       "ano": 2025,
-      "gestor": "BRM CARBYNE GESTÃO DE RECURSOS S.A",
-      "n": 2
+      "gestor": "TMF BRASIL SERVIÇOS DE ADMINISTRAÇÃO DE FUNDOS LTDA.",
+      "n": 5
     },
     {
       "ano": 2024,
@@ -2096,13 +2116,13 @@
     },
     {
       "ano": 2024,
-      "gestor": "BR PARTNERS GESTÃO DE RECURSOS LTDA.",
-      "n": 1
+      "gestor": "Atmos Capital Gestão De Recursos Ltda",
+      "n": 2
     },
     {
       "ano": 2024,
-      "gestor": "Atmos Capital Gestão De Recursos Ltda",
-      "n": 2
+      "gestor": "BR PARTNERS GESTÃO DE RECURSOS LTDA.",
+      "n": 1
     },
     {
       "ano": 2024,
@@ -2113,21 +2133,6 @@
       "ano": 2025,
       "gestor": "PLANNER CORRETORA DE VALORES S.A.",
       "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "TMF BRASIL SERVIÇOS DE ADMINISTRAÇÃO DE FUNDOS LTDA.",
-      "n": 9
-    },
-    {
-      "ano": 2026,
-      "gestor": "TMF BRASIL SERVIÇOS DE ADMINISTRAÇÃO DE FUNDOS LTDA.",
-      "n": 7
-    },
-    {
-      "ano": 2025,
-      "gestor": "TMF BRASIL SERVIÇOS DE ADMINISTRAÇÃO DE FUNDOS LTDA.",
-      "n": 5
     },
     {
       "ano": 2024,
@@ -2185,16 +2190,6 @@
       "n": 2
     },
     {
-      "ano": 2025,
-      "gestor": "LATACHE GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "LATACHE GESTÃO DE RECURSOS LTDA.",
-      "n": 4
-    },
-    {
       "ano": 2024,
       "gestor": "PÁTRIA INVESTIMENTOS LTDA.",
       "n": 10
@@ -2213,6 +2208,16 @@
       "ano": 2024,
       "gestor": "BROADEN CAPITAL GESTÃO DE INVESTIMENTOS LTDA.",
       "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "LATACHE GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "LATACHE GESTÃO DE RECURSOS LTDA.",
+      "n": 4
     },
     {
       "ano": 2024,
@@ -2260,14 +2265,14 @@
       "n": 4
     },
     {
-      "ano": 2025,
-      "gestor": "SPE CONFRAPAR ADMINISTRAÇÃO E GESTÃO DE RECURSOS S.A.",
-      "n": 4
-    },
-    {
       "ano": 2026,
       "gestor": "SPE CONFRAPAR ADMINISTRAÇÃO E GESTÃO DE RECURSOS S.A.",
       "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "SPE CONFRAPAR ADMINISTRAÇÃO E GESTÃO DE RECURSOS S.A.",
+      "n": 4
     },
     {
       "ano": 2024,
@@ -2380,12 +2385,12 @@
       "n": 1
     },
     {
-      "ano": 2024,
+      "ano": 2025,
       "gestor": "FUTURUM CAPITAL GESTAO DE ATIVOS LTDA",
       "n": 1
     },
     {
-      "ano": 2025,
+      "ano": 2024,
       "gestor": "FUTURUM CAPITAL GESTAO DE ATIVOS LTDA",
       "n": 1
     },
@@ -2397,16 +2402,6 @@
     {
       "ano": 2025,
       "gestor": "BRAVA GESTORA DE RECURSOS, CONSULTORIA E PARTICIPACOES LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "Crescera Venture Ltda. e Triaxis Capital Ltda.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "Crescera Venture Ltda. e Triaxis Capital Ltda.",
       "n": 1
     },
     {
@@ -2426,13 +2421,18 @@
     },
     {
       "ano": 2025,
-      "gestor": "Astella Investimentos, Assessoria, Gestão e Participaçõe Ltda.",
+      "gestor": "Crescera Venture Ltda. e Triaxis Capital Ltda.",
       "n": 1
     },
     {
-      "ano": 2026,
-      "gestor": "ORIZ REAL ESTATE GESTÃO DE RECURSOS LTDA.",
-      "n": 4
+      "ano": 2024,
+      "gestor": "Crescera Venture Ltda. e Triaxis Capital Ltda.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "Astella Investimentos, Assessoria, Gestão e Participaçõe Ltda.",
+      "n": 1
     },
     {
       "ano": 2024,
@@ -2656,11 +2656,6 @@
     },
     {
       "ano": 2026,
-      "gestor": "EMET CAPITAL GESTORA DE RECURSOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2026,
       "gestor": "COPA GESTAO DE INVESTIMENTOS LTDA",
       "n": 1
     },
@@ -2733,6 +2728,11 @@
       "ano": 2024,
       "gestor": "PRAVALER S.A.",
       "n": 5
+    },
+    {
+      "ano": 2026,
+      "gestor": "EMET CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 3
     },
     {
       "ano": 2025,
@@ -2890,19 +2890,34 @@
       "n": 12
     },
     {
-      "ano": 2025,
-      "gestor": "VALORA IMOBILIÁRIO E INFRAESTRUTURA LTDA.",
-      "n": 10
-    },
-    {
       "ano": 2026,
-      "gestor": "VALORA IMOBILIÁRIO E INFRAESTRUTURA LTDA.",
-      "n": 11
+      "gestor": "RIZA ALLOCATION GESTORA DE RECURSOS LTDA.",
+      "n": 4
     },
     {
       "ano": 2024,
-      "gestor": "VALORA IMOBILIÁRIO E INFRAESTRUTURA LTDA.",
+      "gestor": "RIZA ALLOCATION GESTORA DE RECURSOS LTDA.",
+      "n": 7
+    },
+    {
+      "ano": 2025,
+      "gestor": "RIZA ALLOCATION GESTORA DE RECURSOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2025,
+      "gestor": "VALORA IMOBILIÁRIO E INFRAESTRUTURA LTDA",
+      "n": 10
+    },
+    {
+      "ano": 2024,
+      "gestor": "VALORA IMOBILIÁRIO E INFRAESTRUTURA LTDA",
       "n": 6
+    },
+    {
+      "ano": 2026,
+      "gestor": "VALORA IMOBILIÁRIO E INFRAESTRUTURA LTDA",
+      "n": 11
     },
     {
       "ano": 2026,
@@ -2946,38 +2961,23 @@
     },
     {
       "ano": 2026,
-      "gestor": "RIZA ALLOCATION GESTORA DE RECURSOS LTDA.",
-      "n": 4
-    },
-    {
-      "ano": 2024,
-      "gestor": "RIZA ALLOCATION GESTORA DE RECURSOS LTDA.",
-      "n": 7
-    },
-    {
-      "ano": 2025,
-      "gestor": "RIZA ALLOCATION GESTORA DE RECURSOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2026,
-      "gestor": "LAZULI PARTNERS ASSET MANAGEMENT LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "LAZULI PARTNERS ASSET MANAGEMENT LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "LAZULI PARTNERS ASSET MANAGEMENT LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
       "gestor": "HEDGE INVESTMENTS REAL ESTATE GESTÃO DE RECURSOS LTDA. e ARTON GESTÃO DE RECURSOS LTDA",
       "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "LAZULI PARTNERS ASSET MANAGEMENT LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "LAZULI PARTNERS ASSET MANAGEMENT LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "LAZULI PARTNERS ASSET MANAGEMENT LTDA",
+      "n": 1
     },
     {
       "ano": 2025,
@@ -3150,14 +3150,14 @@
       "n": 22
     },
     {
-      "ano": 2025,
-      "gestor": "GUARDIAN GESTORA LTDA.",
-      "n": 6
-    },
-    {
       "ano": 2026,
       "gestor": "GUARDIAN GESTORA LTDA.",
       "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "GUARDIAN GESTORA LTDA.",
+      "n": 6
     },
     {
       "ano": 2025,
@@ -3280,14 +3280,14 @@
       "n": 2
     },
     {
-      "ano": 2026,
-      "gestor": "REAL INVESTOR ASSET MANAGEMENT LTDA.",
-      "n": 1
-    },
-    {
       "ano": 2024,
       "gestor": "REAL INVESTOR ASSET MANAGEMENT LTDA.",
       "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "REAL INVESTOR ASSET MANAGEMENT LTDA.",
+      "n": 1
     },
     {
       "ano": 2025,
@@ -3325,14 +3325,14 @@
       "n": 4
     },
     {
-      "ano": 2024,
-      "gestor": "RB INVESTIMENTOS GESTÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
       "ano": 2026,
       "gestor": "RB INVESTIMENTOS GESTÃO DE RECURSOS LTDA",
       "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "RB INVESTIMENTOS GESTÃO DE RECURSOS LTDA",
+      "n": 1
     },
     {
       "ano": 2025,
@@ -3555,14 +3555,14 @@
       "n": 4
     },
     {
-      "ano": 2025,
-      "gestor": "CAPITÂNIA INVEST S.A.",
-      "n": 2
-    },
-    {
       "ano": 2024,
       "gestor": "CAPITÂNIA INVEST S.A.",
       "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "CAPITÂNIA INVEST S.A.",
+      "n": 2
     },
     {
       "ano": 2026,
@@ -3750,14 +3750,14 @@
       "n": 43
     },
     {
-      "ano": 2026,
-      "gestor": "M8 PARTNERS GESTORA DE RECURSOS LTDA.",
-      "n": 48
-    },
-    {
       "ano": 2025,
       "gestor": "M8 PARTNERS GESTORA DE RECURSOS LTDA.",
       "n": 55
+    },
+    {
+      "ano": 2026,
+      "gestor": "M8 PARTNERS GESTORA DE RECURSOS LTDA.",
+      "n": 48
     },
     {
       "ano": 2024,
@@ -3785,14 +3785,14 @@
       "n": 6
     },
     {
-      "ano": 2026,
-      "gestor": "RIZA GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
       "ano": 2025,
       "gestor": "RIZA GESTORA DE RECURSOS LTDA.",
       "n": 9
+    },
+    {
+      "ano": 2026,
+      "gestor": "RIZA GESTORA DE RECURSOS LTDA.",
+      "n": 1
     },
     {
       "ano": 2025,
@@ -3841,17 +3841,17 @@
     },
     {
       "ano": 2026,
-      "gestor": "CVPAR INVESTIMENTOS LTDA",
+      "gestor": "CVPAR INVESTIMENTOS LTDA.",
       "n": 11
     },
     {
       "ano": 2025,
-      "gestor": "CVPAR INVESTIMENTOS LTDA",
+      "gestor": "CVPAR INVESTIMENTOS LTDA.",
       "n": 10
     },
     {
       "ano": 2024,
-      "gestor": "CVPAR INVESTIMENTOS LTDA",
+      "gestor": "CVPAR INVESTIMENTOS LTDA.",
       "n": 3
     },
     {
@@ -4000,14 +4000,14 @@
       "n": 3
     },
     {
-      "ano": 2025,
-      "gestor": "BTG Pactual Gestora de Investimentos Alternativos Ltda.",
-      "n": 3
-    },
-    {
       "ano": 2024,
       "gestor": "BTG Pactual Gestora de Investimentos Alternativos Ltda.",
       "n": 5
+    },
+    {
+      "ano": 2025,
+      "gestor": "BTG Pactual Gestora de Investimentos Alternativos Ltda.",
+      "n": 3
     },
     {
       "ano": 2025,
@@ -4048,6 +4048,11 @@
       "ano": 2026,
       "gestor": "VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
       "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "ORIZ REAL ESTATE GESTÃO DE RECURSOS LTDA.",
+      "n": 4
     },
     {
       "ano": 2026,
@@ -4156,6 +4161,21 @@
     },
     {
       "ano": 2026,
+      "gestor": "AUGME CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 19
+    },
+    {
+      "ano": 2024,
+      "gestor": "AUGME CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2025,
+      "gestor": "AUGME CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 12
+    },
+    {
+      "ano": 2026,
       "gestor": "TERA INVESTIMENTOS LTDA",
       "n": 3
     },
@@ -4168,21 +4188,6 @@
       "ano": 2024,
       "gestor": "TERA INVESTIMENTOS LTDA",
       "n": 12
-    },
-    {
-      "ano": 2026,
-      "gestor": "AUGME CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 19
-    },
-    {
-      "ano": 2025,
-      "gestor": "AUGME CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 12
-    },
-    {
-      "ano": 2024,
-      "gestor": "AUGME CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 5
     },
     {
       "ano": 2025,
@@ -4198,6 +4203,16 @@
       "ano": 2026,
       "gestor": "Bside Wealth Management Gestão de Recursos Ltda.",
       "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "RÉGIA CAPITAL LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "RÉGIA CAPITAL LTDA",
+      "n": 3
     },
     {
       "ano": 2025,
@@ -4230,14 +4245,14 @@
       "n": 6
     },
     {
-      "ano": 2024,
-      "gestor": "LUMINA CAPITAL MANAGEMENT LTDA.",
-      "n": 8
-    },
-    {
       "ano": 2026,
       "gestor": "LUMINA CAPITAL MANAGEMENT LTDA.",
       "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "LUMINA CAPITAL MANAGEMENT LTDA.",
+      "n": 8
     },
     {
       "ano": 2024,
@@ -4380,14 +4395,9 @@
       "n": 8
     },
     {
-      "ano": 2025,
-      "gestor": "RÉGIA CAPITAL LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "RÉGIA CAPITAL LTDA",
-      "n": 3
+      "ano": 2026,
+      "gestor": "THERAS CAPITAL GESTAO DE INVESTIMENTOS LTDA",
+      "n": 5
     },
     {
       "ano": 2026,
@@ -4398,11 +4408,6 @@
       "ano": 2025,
       "gestor": "MENESTYS GESTORA DE RECURSOS LTDA",
       "n": 6
-    },
-    {
-      "ano": 2026,
-      "gestor": "THERAS CAPITAL GESTAO DE INVESTIMENTOS LTDA",
-      "n": 5
     },
     {
       "ano": 2025,
@@ -4425,21 +4430,6 @@
       "n": 6
     },
     {
-      "ano": 2024,
-      "gestor": "STRATA CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 11
-    },
-    {
-      "ano": 2026,
-      "gestor": "STRATA CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 13
-    },
-    {
-      "ano": 2025,
-      "gestor": "STRATA CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 8
-    },
-    {
       "ano": 2026,
       "gestor": "ASA ASSET MANAGEMENT LTDA.",
       "n": 5
@@ -4448,6 +4438,21 @@
       "ano": 2025,
       "gestor": "ASA ASSET MANAGEMENT LTDA.",
       "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "STRATA CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 11
+    },
+    {
+      "ano": 2025,
+      "gestor": "STRATA CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 8
+    },
+    {
+      "ano": 2026,
+      "gestor": "STRATA CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 13
     },
     {
       "ano": 2026,
@@ -4520,12 +4525,12 @@
       "n": 1
     },
     {
-      "ano": 2024,
+      "ano": 2026,
       "gestor": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
       "n": 1
     },
     {
-      "ano": 2026,
+      "ano": 2024,
       "gestor": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
       "n": 1
     },
@@ -4595,21 +4600,6 @@
       "n": 3
     },
     {
-      "ano": 2025,
-      "gestor": "ROOT CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "ROOT CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "ROOT CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 4
-    },
-    {
       "ano": 2024,
       "gestor": "SVN GESTORA DE RECURSOS LTDA",
       "n": 1
@@ -4623,6 +4613,21 @@
       "ano": 2025,
       "gestor": "SVN GESTORA DE RECURSOS LTDA",
       "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "ROOT CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "ROOT CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "ROOT CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 4
     },
     {
       "ano": 2024,
@@ -4661,11 +4666,6 @@
     },
     {
       "ano": 2026,
-      "gestor": "SPECIAL SITUATIONS NEO GESTÃO DE RECURSOS LTDA",
-      "n": 5
-    },
-    {
-      "ano": 2026,
       "gestor": "ERFOLG GESTORA DE RECURSOS S/A",
       "n": 2
     },
@@ -4688,6 +4688,11 @@
       "ano": 2026,
       "gestor": "HALTIN CAPITAL GESTAO DE RECURSOS LTDA",
       "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "SPECIAL SITUATIONS NEO GESTÃO DE RECURSOS LTDA",
+      "n": 5
     },
     {
       "ano": 2026,
@@ -4830,14 +4835,14 @@
       "n": 1
     },
     {
-      "ano": 2026,
-      "gestor": "MÖBIUS CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
       "ano": 2024,
       "gestor": "MÖBIUS CAPITAL GESTÃO DE RECURSOS LTDA.",
       "n": 4
+    },
+    {
+      "ano": 2026,
+      "gestor": "MÖBIUS CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 1
     },
     {
       "ano": 2026,
@@ -4847,7 +4852,7 @@
     {
       "ano": 2026,
       "gestor": "NETZ ASSET GESTÃO DE RECURSOS LTDA.",
-      "n": 9
+      "n": 10
     },
     {
       "ano": 2025,
@@ -4887,6 +4892,16 @@
     {
       "ano": 2026,
       "gestor": "M8 PARTNERS GESTORA DE RECURSOS LT",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "Libertas S A",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "Libertas S A",
       "n": 1
     },
     {
@@ -4945,14 +4960,14 @@
       "n": 2
     },
     {
-      "ano": 2026,
-      "gestor": "EXT CAPITAL LTDA.",
-      "n": 7
-    },
-    {
       "ano": 2025,
       "gestor": "EXT CAPITAL LTDA.",
       "n": 4
+    },
+    {
+      "ano": 2026,
+      "gestor": "EXT CAPITAL LTDA.",
+      "n": 7
     },
     {
       "ano": 2025,
@@ -5015,29 +5030,29 @@
       "n": 1
     },
     {
-      "ano": 2026,
-      "gestor": "FIELD GESTORA DE RECURSOS LTDA",
-      "n": 2
-    },
-    {
       "ano": 2024,
       "gestor": "FIELD GESTORA DE RECURSOS LTDA",
       "n": 1
     },
     {
+      "ano": 2026,
+      "gestor": "FIELD GESTORA DE RECURSOS LTDA",
+      "n": 2
+    },
+    {
       "ano": 2025,
-      "gestor": "CONTEA CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "gestor": "CONTEA CAPITAL GESTAO DE RECURSOS LTDA",
       "n": 19
     },
     {
-      "ano": 2026,
-      "gestor": "CONTEA CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 4
+      "ano": 2024,
+      "gestor": "CONTEA CAPITAL GESTAO DE RECURSOS LTDA",
+      "n": 23
     },
     {
-      "ano": 2024,
-      "gestor": "CONTEA CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 23
+      "ano": 2026,
+      "gestor": "CONTEA CAPITAL GESTAO DE RECURSOS LTDA",
+      "n": 4
     },
     {
       "ano": 2025,
@@ -5045,14 +5060,14 @@
       "n": 3
     },
     {
-      "ano": 2024,
-      "gestor": "TERRA GESTORA DE RECURSOS LTDA",
-      "n": 7
-    },
-    {
       "ano": 2026,
       "gestor": "TERRA GESTORA DE RECURSOS LTDA",
       "n": 4
+    },
+    {
+      "ano": 2024,
+      "gestor": "TERRA GESTORA DE RECURSOS LTDA",
+      "n": 7
     },
     {
       "ano": 2024,
@@ -5090,16 +5105,6 @@
       "n": 9
     },
     {
-      "ano": 2024,
-      "gestor": "Libertas S A",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "Libertas S A",
-      "n": 1
-    },
-    {
       "ano": 2026,
       "gestor": "Ello Asset",
       "n": 1
@@ -5132,7 +5137,7 @@
     {
       "ano": 2026,
       "gestor": "HARBOUR CAPITAL ADMINISTRADORA DE CARTEIRAS DE VALORES MOBILIÁRIOS LTDA.",
-      "n": 7
+      "n": 9
     },
     {
       "ano": 2025,
@@ -5180,6 +5185,16 @@
       "n": 2
     },
     {
+      "ano": 2024,
+      "gestor": "KOBOLD GESTORA DE FUNDOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "KOBOLD GESTORA DE FUNDOS LTDA.",
+      "n": 1
+    },
+    {
       "ano": 2026,
       "gestor": "CARMEL GESTORA DE ATIVOS LTDA.",
       "n": 2
@@ -5193,16 +5208,6 @@
       "ano": 2025,
       "gestor": "CARMEL GESTORA DE ATIVOS LTDA.",
       "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "KOBOLD GESTORA DE FUNDOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "KOBOLD GESTORA DE FUNDOS LTDA.",
-      "n": 1
     },
     {
       "ano": 2024,
@@ -5276,17 +5281,17 @@
     },
     {
       "ano": 2024,
-      "gestor": "ANGÁ ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "gestor": "ANGÁ ADMINISTRAÇÃO DE RECURSOS LTDA.",
       "n": 21
     },
     {
       "ano": 2026,
-      "gestor": "ANGÁ ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "gestor": "ANGÁ ADMINISTRAÇÃO DE RECURSOS LTDA.",
       "n": 14
     },
     {
       "ano": 2025,
-      "gestor": "ANGÁ ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "gestor": "ANGÁ ADMINISTRAÇÃO DE RECURSOS LTDA.",
       "n": 27
     },
     {
@@ -5308,6 +5313,11 @@
       "ano": 2025,
       "gestor": "REAG GESTÃO DE CRÉDITO LTDA.",
       "n": 10
+    },
+    {
+      "ano": 2025,
+      "gestor": "CPV Asset",
+      "n": 1
     },
     {
       "ano": 2024,
@@ -5332,11 +5342,6 @@
     {
       "ano": 2024,
       "gestor": "ARAZUL CAPITAL ASSET MANAGEMENT LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "CPV Asset",
       "n": 1
     },
     {
@@ -5375,48 +5380,48 @@
       "n": 7
     },
     {
+      "ano": 2025,
+      "gestor": "DAYCOVAL ASSET MANAGEMENT ADMINISTRAÇÃO DE RECURSOS LTDA.",
+      "n": 6
+    },
+    {
       "ano": 2026,
       "gestor": "DAYCOVAL ASSET MANAGEMENT ADMINISTRAÇÃO DE RECURSOS LTDA.",
       "n": 11
     },
     {
       "ano": 2025,
-      "gestor": "DAYCOVAL ASSET MANAGEMENT ADMINISTRAÇÃO DE RECURSOS LTDA.",
-      "n": 6
-    },
-    {
-      "ano": 2025,
-      "gestor": "VERT GESTORA DE RECURSOS FINANCEIROS LTDA",
+      "gestor": "VERT GESTORA DE RECURSOS FINANCEIROS LTDA.",
       "n": 30
     },
     {
       "ano": 2026,
-      "gestor": "VERT GESTORA DE RECURSOS FINANCEIROS LTDA",
+      "gestor": "VERT GESTORA DE RECURSOS FINANCEIROS LTDA.",
       "n": 31
     },
     {
       "ano": 2024,
-      "gestor": "VERT GESTORA DE RECURSOS FINANCEIROS LTDA",
+      "gestor": "VERT GESTORA DE RECURSOS FINANCEIROS LTDA.",
       "n": 10
     },
     {
       "ano": 2025,
-      "gestor": "10.405.423/0001-45",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "AVENTIS GESTÃO DE RECURSOS LTDA",
+      "gestor": "AVENTIS GESTÃO DE RECURSOS LTDA.",
       "n": 6
     },
     {
       "ano": 2026,
-      "gestor": "AVENTIS GESTÃO DE RECURSOS LTDA",
+      "gestor": "AVENTIS GESTÃO DE RECURSOS LTDA.",
       "n": 5
     },
     {
       "ano": 2024,
-      "gestor": "AVENTIS GESTÃO DE RECURSOS LTDA",
+      "gestor": "AVENTIS GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "10.405.423/0001-45",
       "n": 1
     },
     {
@@ -5630,12 +5635,12 @@
       "n": 2
     },
     {
-      "ano": 2025,
+      "ano": 2024,
       "gestor": "Lacan Investimentos e Participações Ltda.",
       "n": 2
     },
     {
-      "ano": 2024,
+      "ano": 2025,
       "gestor": "Lacan Investimentos e Participações Ltda.",
       "n": 2
     },
@@ -5725,509 +5730,29 @@
       "n": 5
     },
     {
+      "ano": 2026,
+      "gestor": "4i CAPITAL LTDA",
+      "n": 3
+    },
+    {
       "ano": 2025,
       "gestor": "4i CAPITAL LTDA",
       "n": 3
     },
     {
       "ano": 2026,
-      "gestor": "4i CAPITAL LTDA",
-      "n": 3
-    },
-    {
-      "ano": 2026,
-      "gestor": "CERES ASSET GESTÃO DE INVESTIMENTOS LTDA",
-      "n": 5
-    },
-    {
-      "ano": 2025,
-      "gestor": "CERES ASSET GESTÃO DE INVESTIMENTOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "CERES ASSET GESTÃO DE INVESTIMENTOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "GUARDIAN CRÉDITO LTDA.",
-      "n": 4
-    },
-    {
-      "ano": 2025,
-      "gestor": "GUARDIAN CRÉDITO LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "Guardian Crédito Ltda. (CNPJ 54.882.123/0001-22)",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "n": 4
-    },
-    {
-      "ano": 2026,
-      "gestor": "ANTHARUS GESTORA DE RECURSOS LTDA.",
-      "n": 11
-    },
-    {
-      "ano": 2025,
-      "gestor": "ANTHARUS GESTORA DE RECURSOS LTDA.",
-      "n": 4
-    },
-    {
-      "ano": 2026,
-      "gestor": "INDEX CORE INVESTMENTS ASSET MANAGEMENT LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "ITER GESTORA DE RECURSOS S.A.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "OUTFIELD VENTURES LTDA.",
-      "n": 6
-    },
-    {
-      "ano": 2024,
-      "gestor": "OUTFIELD VENTURES LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "OUTFIELD VENTURES LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "BOX ASSET MANAGEMENT GESTORA DE RECURSOS LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "EXA CAPITAL ASSET LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "EXA CAPITAL ASSET LTDA.",
-      "n": 4
-    },
-    {
-      "ano": 2026,
-      "gestor": "BBS ASSET MANAGEMENT - ADMINISTRADORA DE RECURSOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2026,
-      "gestor": "GRID GESTORA DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "JUS CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 4
-    },
-    {
-      "ano": 2025,
-      "gestor": "JUS CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 6
-    },
-    {
-      "ano": 2024,
-      "gestor": "JUS CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "DESBRAVA CAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "DESBRAVA CAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "XMS S/A",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "XMS S/A",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "XMS S/A",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "10b GESTORA DE RECURSOS LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "10b GESTORA DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "10b GESTORA DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "SPECTRA INVESTIMENTOS LTDA",
+      "gestor": "VÓRTX CAPITAL GESTÃO DE RECURSOS LTDA",
       "n": 12
     },
     {
       "ano": 2025,
-      "gestor": "SPECTRA INVESTIMENTOS LTDA",
-      "n": 5
-    },
-    {
-      "ano": 2026,
-      "gestor": "SPECTRA INVESTIMENTOS LTDA",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "ITAÚ DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A",
-      "n": 3
-    },
-    {
-      "ano": 2026,
-      "gestor": "BRL TRUST INVESTIMENTOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "BRL TRUST INVESTIMENTOS LTDA.",
-      "n": 8
-    },
-    {
-      "ano": 2024,
-      "gestor": "BRL TRUST INVESTIMENTOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "REAG ADMINISTRADORA DE RECURSOS LTDA",
-      "n": 19
-    },
-    {
-      "ano": 2025,
-      "gestor": "REAG TRUST ADMINISTRADORA DE RECURSOS LTDA.",
-      "n": 5
-    },
-    {
-      "ano": 2024,
-      "gestor": "REAG TRUST ADMINISTRADORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "KINEA PRIVATE EQUITY INVESTIMENTOS S.A. E KINEA INVESTIMENTOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "BLUEOAK INVESTMENTS ASSET LTDA.",
-      "n": 5
-    },
-    {
-      "ano": 2026,
-      "gestor": "BLUEOAK INVESTMENTS ASSET LTDA.",
-      "n": 5
-    },
-    {
-      "ano": 2024,
-      "gestor": "BLUEOAK INVESTMENTS ASSET LTDA.",
-      "n": 4
-    },
-    {
-      "ano": 2026,
-      "gestor": "Primus Ventures LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "AMERICA PE ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "MULTIPLICA CAPITAL ASSET MANAGEMENT LTDA.",
-      "n": 9
-    },
-    {
-      "ano": 2025,
-      "gestor": "MULTIPLICA CAPITAL ASSET MANAGEMENT LTDA.",
-      "n": 4
-    },
-    {
-      "ano": 2026,
-      "gestor": "MULTIPLICA CAPITAL ASSET MANAGEMENT LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "ITAÚNA CAPITAL LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "ITAÚNA CAPITAL LTDA.",
-      "n": 4
-    },
-    {
-      "ano": 2024,
-      "gestor": "ITAÚNA CAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "Domo Venture Capital Gestora De Ativos Financeiros E Valores Mobiliários Ltda.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "NAVI YIELD - ADMINISTRADORA E GESTORA DE RECURSOS FINANCEIROS LTDA.",
+      "gestor": "VÓRTX CAPITAL GESTÃO DE RECURSOS LTDA",
       "n": 1
     },
     {
       "ano": 2026,
-      "gestor": "H2 ASSET MANAGEMENT LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "Niche Partners Gestora de Recursos Ltda.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "REAG VENTURE CAPITAL & GROWTH EQUITIES LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "Noronha Trust Ltda.",
-      "n": 7
-    },
-    {
-      "ano": 2026,
-      "gestor": "Noronha Trust Ltda.",
-      "n": 9
-    },
-    {
-      "ano": 2024,
-      "gestor": "REAG GESTÃO DE FUNDOS IMOBILIARIOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "REAG GESTÃO DE FUNDOS IMOBILIARIOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "TRIUS CAPITAL GESTÃO DE INVESTIMENTOS E CONSULTORIA LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "MAM ASSET MANAGEMENT GESTORA DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "MAM ASSET MANAGEMENT GESTORA DE RECURSOS LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "ASSET BANK MANAGEMENT LTDA.",
-      "n": 5
-    },
-    {
-      "ano": 2026,
-      "gestor": "Rise Investment Management Ltda",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "Rise Investment Management Ltda",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "Rise Investment Management Ltda",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "4UM GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "4UM GESTÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "BRIDGE ONE CAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "BRIDGE ONE CAPITAL LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "BRIDGE ONE CAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "D3 CAPITAL GESTORA DE RECURSOS LTDA.",
-      "n": 5
-    },
-    {
-      "ano": 2025,
-      "gestor": "D3 CAPITAL GESTORA DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "KPTL Investimentos Ltda.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "KPTL Investimentos Ltda.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "R CAPITAL ASSET MANAGEMENT INVESTIMENTOS S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "CEDRO ASSET MANAGEMENT LTDA e KPTL INVESTIMENTOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "ASTELLA INVESTIMENTOS, ASSESSORIA, GESTÃO E PARTICIPAÇÕES LTDA",
-      "n": 5
-    },
-    {
-      "ano": 2025,
-      "gestor": "EAGLE CAPITAL GESTÃO DE INVESTIMENTOS LTDA",
-      "n": 3
-    },
-    {
-      "ano": 2026,
-      "gestor": "EAGLE CAPITAL GESTÃO DE INVESTIMENTOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "EAGLE CAPITAL GESTÃO DE INVESTIMENTOS LTDA",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "Ace Outlier Capital Ltda.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "Ace Outlier Capital Ltda.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "HIVENTURES GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "HIVENTURES GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "CASAFORTE INVESTIMENTOS S/A",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "MONT CAPITAL GESTÃO E ADMINISTRAÇÃO DE RECURSOS S.A.",
-      "n": 6
-    },
-    {
-      "ano": 2026,
-      "gestor": "SOLUM GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "54.112.373/0001-83",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "RBR Infra Gestora de Recursos Ltda",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "RBR Infra Gestora de Recursos Ltda",
-      "n": 3
-    },
-    {
-      "ano": 2026,
-      "gestor": "ITAÚ UNIBANCO S.A.",
-      "n": 15
-    },
-    {
-      "ano": 2025,
-      "gestor": "ITAÚ UNIBANCO S.A.",
-      "n": 10
-    },
-    {
-      "ano": 2024,
-      "gestor": "ITAÚ UNIBANCO S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
       "gestor": "ARTESANAL INVESTIMENTOS LTDA",
-      "n": 80
+      "n": 15
     },
     {
       "ano": 2025,
@@ -6235,1374 +5760,9 @@
       "n": 51
     },
     {
-      "ano": 2026,
+      "ano": 2024,
       "gestor": "ARTESANAL INVESTIMENTOS LTDA",
-      "n": 15
-    },
-    {
-      "ano": 2025,
-      "gestor": "MARIN GESTORA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "MARIN GESTORA",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "62.073.200/0001-21",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "ARBOR GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "ARBOR GESTÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "LUCAS ESPERANÇA NAPOLITANO",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "AUSTER CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "AUSTER CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "AUSTER CAPITAL GESTÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "VINCI INFRAESTRUTURA GESTORA DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "VINCI INFRAESTRUTURA GESTORA DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "MMZR Gestora de Recursos Ltda.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "MMZR Gestora de Recursos Ltda.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "GENIAL GESTÃO LTDA.  CNPJ 22.119.959/0001-83",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "POSITIVA INVESTIMENTOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2026,
-      "gestor": "POSITIVA INVESTIMENTOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "POSITIVA INVESTIMENTOS LTDA.",
-      "n": 12
-    },
-    {
-      "ano": 2025,
-      "gestor": "OSLO CAPITAL DTVM S.A",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "Mombak Gestora de Recursos Ltda",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "SÃO PEDRO CAPITAL INVESTIMENTOS S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "SÃO PEDRO CAPITAL INVESTIMENTOS S.A.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "Fors Capital Partners Ltda",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "RBR PRIVATE EQUITY GESTÃO DE RECURSOS LTDA.",
-      "n": 4
-    },
-    {
-      "ano": 2026,
-      "gestor": "RBR PRIVATE EQUITY GESTÃO DE RECURSOS LTDA.",
-      "n": 6
-    },
-    {
-      "ano": 2024,
-      "gestor": "RBR PRIVATE EQUITY GESTÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "Arena",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "VALETEC CAPITAL INVESTIMENTOS LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "SHIFT CAPITAL GESTÃO DE RECURSOS S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "HEDGE INVESTMENTS REAL ESTATE GESTÃO DE RECURSOS LTDA e VGR GESTÃO DE RECURSOS LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "Caravela Consultoria e Gesão de Investimentos Ltda.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "AZ QUEST MZK INVESTIMENTOS MACRO E CRÉDITO LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "ORIZ ASSET MANAGEMENT LTDA.",
-      "n": 15
-    },
-    {
-      "ano": 2025,
-      "gestor": "ORIZ ASSET MANAGEMENT LTDA.",
-      "n": 12
-    },
-    {
-      "ano": 2024,
-      "gestor": "ORIZ ASSET MANAGEMENT LTDA.",
-      "n": 5
-    },
-    {
-      "ano": 2026,
-      "gestor": "ORE INVESTMENTS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "BOLDT CAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "ZAVIT GESTÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "ZAVIT GESTÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "CY.CAPITAL GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "CY.CAPITAL GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "CY.CAPITAL GESTORA DE RECURSOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "BB GESTÃO DE RECURSOS - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "BB GESTÃO DE RECURSOS - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "AZ QUEST PANORAMA LTDA",
-      "n": 4
-    },
-    {
-      "ano": 2026,
-      "gestor": "AZ QUEST PANORAMA LTDA",
-      "n": 9
-    },
-    {
-      "ano": 2025,
-      "gestor": "AZ QUEST PANORAMA LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "LCP GESTORA DE RECURSOS LTDA",
-      "n": 8
-    },
-    {
-      "ano": 2024,
-      "gestor": "LCP GESTORA DE RECURSOS LTDA",
-      "n": 3
-    },
-    {
-      "ano": 2026,
-      "gestor": "LCP GESTORA DE RECURSOS LTDA",
-      "n": 4
-    },
-    {
-      "ano": 2024,
-      "gestor": "FIGTREE CAPITAL ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "FIGTREE CAPITAL ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "n": 4
-    },
-    {
-      "ano": 2025,
-      "gestor": "FIGTREE CAPITAL ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "IGUANA INVESTIMENTO LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "ICATU VANGUARDA GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "BR-CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "n": 4
-    },
-    {
-      "ano": 2026,
-      "gestor": "BR-CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "n": 4
-    },
-    {
-      "ano": 2025,
-      "gestor": "BR-CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "n": 4
-    },
-    {
-      "ano": 2024,
-      "gestor": "GENESIS CAPITAL GESTORA DE RECURSOS LTDA.",
-      "n": 7
-    },
-    {
-      "ano": 2025,
-      "gestor": "GENESIS CAPITAL GESTORA DE RECURSOS LTDA.",
-      "n": 12
-    },
-    {
-      "ano": 2026,
-      "gestor": "GENESIS CAPITAL GESTORA DE RECURSOS LTDA.",
-      "n": 5
-    },
-    {
-      "ano": 2025,
-      "gestor": "SPX REAL ESTATE GESTÃO DE RECURSOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2026,
-      "gestor": "SPX REAL ESTATE GESTÃO DE RECURSOS LTDA.",
-      "n": 5
-    },
-    {
-      "ano": 2025,
-      "gestor": "STRIVO GESTORA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "VERDE ASSET AGRO E IMOBILIÁRIO LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "VERDE ASSET AGRO E IMOBILIÁRIO LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "MONGERAL AEGON GESTÃO DE FUNDOS IMOBILIÁRIOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "MONGERAL AEGON GESTÃO DE FUNDOS IMOBILIÁRIOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "MONGERAL AEGON GESTÃO DE FUNDOS IMOBILIÁRIOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "SAFRA ASSET CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., CNPJ 65.913.436/0001-17",
-      "n": 7
-    },
-    {
-      "ano": 2025,
-      "gestor": "SAFRA ASSET CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., CNPJ 65.913.436/0001-17",
-      "n": 3
-    },
-    {
-      "ano": 2026,
-      "gestor": "BOCOM BBM CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS S.A.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "BOCOM BBM CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "OPEN CAPITAL GESTÃO DE ATIVOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "OPEN CAPITAL GESTÃO DE ATIVOS LTDA.",
-      "n": 7
-    },
-    {
-      "ano": 2025,
-      "gestor": "GIAA INVESTIMENTOS GESTORA DE RECURSOS LTDA.",
-      "n": 7
-    },
-    {
-      "ano": 2026,
-      "gestor": "GIAA INVESTIMENTOS GESTORA DE RECURSOS LTDA.",
-      "n": 7
-    },
-    {
-      "ano": 2025,
-      "gestor": "LEBLON EQUITIES GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "VINCI SPS GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "CIX CAPITAL GESTÃO DE ATIVOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "CIX CAPITAL GESTÃO DE ATIVOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "CIX CAPITAL GESTÃO DE ATIVOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "ASSET WEALTH MANAGEMENT LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "SUNO GESTORA DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "SUNO GESTORA DE RECURSOS LTDA.",
-      "n": 11
-    },
-    {
-      "ano": 2025,
-      "gestor": "SUNO GESTORA DE RECURSOS LTDA.",
-      "n": 5
-    },
-    {
-      "ano": 2024,
-      "gestor": "SPX SYN Gestão de Recursos LTDA.",
-      "n": 6
-    },
-    {
-      "ano": 2024,
-      "gestor": "BASÍLICA PARTNERS LATIN AMERICA PRIVATE EQUITY LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "BASÍLICA PARTNERS LATIN AMERICA PRIVATE EQUITY LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "BRESCO INVESTIMENTOS E GESTÃO LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "BRESCO INVESTIMENTOS E GESTÃO LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "BRESCO INVESTIMENTOS E GESTÃO LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "Vectis Ventures Gestão Ltda,",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "Vectis Ventures Gestão Ltda,",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "BANCO GENIAL S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "BANCO GENIAL S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "VINCI SPS GESTÃO DE RECURSOS LTDA. e CAPITANIA CAPITAL S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "KAMAROOPIN GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "KAMAROOPIN GESTORA DE RECURSOS LTDA.",
-      "n": 5
-    },
-    {
-      "ano": 2025,
-      "gestor": "REAG HIERON INVESTIMENTOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "PÁTRIA - VBI ASSET MANAGEMENT LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "PÁTRIA - VBI ASSET MANAGEMENT LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "BTG PACTUAL PACTUAL GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "AF INVEST REAL ESTATE ADMINISTRAÇÃO DE RECURSOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "AF INVEST REAL ESTATE ADMINISTRAÇÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "AF INVEST REAL ESTATE ADMINISTRAÇÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2026,
-      "gestor": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "HSI GESTORA DE FUNDOS IMOBILIÁRIOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "CAPITÂNIA HBC CONSULTORIA E GESTÃO S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "YGEIA CAPITAL GESTÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "VALORA AGRO LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "VINLAND CAPITAL MANAGEMENT CRÉDITO PRIVADO GESTORA DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "VÓRTX CAPITAL GESTÃO DE RECURSOS LTDA",
-      "n": 12
-    },
-    {
-      "ano": 2025,
-      "gestor": "VÓRTX CAPITAL GESTÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "BTG Pactual Serviços Financeiros S.A. Distribuidora de Títulos e Valores Mobiliários",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "BTG Pactual Serviços Financeiros S.A. Distribuidora de Títulos e Valores Mobiliários",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "REACH CAPITAL INVESTIMENTOS S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "FULWOOD CAPITAL PARTNERS GESTORA DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "HCAM LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "JIVE HIGH YIELD GESTÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "JIVE HIGH YIELD GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "JIVE HIGH YIELD GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "APUAMA CAPITAL GESTORA DE RECURSOS LTDA",
-      "n": 7
-    },
-    {
-      "ano": 2025,
-      "gestor": "APUAMA CAPITAL GESTORA DE RECURSOS LTDA",
-      "n": 14
-    },
-    {
-      "ano": 2024,
-      "gestor": "APUAMA CAPITAL GESTORA DE RECURSOS LTDA",
-      "n": 5
-    },
-    {
-      "ano": 2026,
-      "gestor": "HOPE ASSET GESTAO DE RECURSOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "HOPE ASSET GESTAO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "11.916.849/0001-26",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "BENAVENT ASSET LTDA",
-      "n": 9
-    },
-    {
-      "ano": 2025,
-      "gestor": "BENAVENT ASSET LTDA",
-      "n": 7
-    },
-    {
-      "ano": 2025,
-      "gestor": "VCM GESTÃO DE CAPITAL LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "VCM GESTÃO DE CAPITAL LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "VCM GESTÃO DE CAPITAL LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "NETZ SOLUTIONS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "VM Consultoria Empresarial Ltd",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "BANCO BTG PACTUAL S.A.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "HECTARE CAPITAL GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "HECTARE CAPITAL GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "UNION CAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "SINGULARE CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "OPEA GESTORA DE RECURSOS LTDA.",
-      "n": 8
-    },
-    {
-      "ano": 2026,
-      "gestor": "OPEA GESTORA DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "OPEA GESTORA DE RECURSOS LTDA.",
-      "n": 13
-    },
-    {
-      "ano": 2024,
-      "gestor": "KUARÁ CAPITAL GESTORA DE RECURSOS LTDA & ORIZ ASSET MANAGEMENT LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "NEXA FINANCE LTDA.",
-      "n": 6
-    },
-    {
-      "ano": 2025,
-      "gestor": "NEXA FINANCE LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "NEXA FINANCE LTDA.",
-      "n": 4
-    },
-    {
-      "ano": 2024,
-      "gestor": "VINCI GESTORA DE RECURSOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "VINCI GESTORA DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "QUATÁ GESTÃO DE RECURSOS LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "QUATÁ GESTÃO DE RECURSOS LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "QUATÁ GESTÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "MILÊNIO CAPITAL GESTÃO DE RECURSOS DE INVESTIMENTOS LTDA",
-      "n": 4
-    },
-    {
-      "ano": 2024,
-      "gestor": "ZEUS CAPITAL GESTÃO DE RECURSOS E INVESTIMENTOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "BLUE ASSET GESTÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "BLUE ASSET GESTÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "BLUE ASSET GESTÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "SQUALO CAPITAL GESTORA DE RECURSOS LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "SQUALO CAPITAL GESTORA DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "FIDD ADMINISTRAÇÃO DE RECURSOS DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "Mainu Investimentos LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "NOVA S.R.M. Administradora de Recursos e Finanças S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "MAUD CAPITAL GESTORA DE ATIVOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "FAR - FATOR ADMINISTRAÇÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "FAR - FATOR ADMINISTRAÇÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "FAR - FATOR ADMINISTRAÇÃO DE RECURSOS LTDA.",
-      "n": 5
-    },
-    {
-      "ano": 2026,
-      "gestor": "Polo Capital Gestão de Recursos Ltda",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "Polo Capital Gestão de Recursos Ltda",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "SONAR SERVIÇOS DE INVESTIMENTO LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "SONAR SERVIÇOS DE INVESTIMENTO LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "SONAR SERVIÇOS DE INVESTIMENTO LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "SPRINGS CAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "SPRINGS CAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "HORIZONTES ASSET LTDA",
-      "n": 7
-    },
-    {
-      "ano": 2026,
-      "gestor": "DOMUS CAPITAL GESTÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "BDR INVESTIMENTOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "MOKA GESTORA DE RECURSOS DE TERCEIROS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "MOKA GESTORA DE RECURSOS DE TERCEIROS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "MOKA GESTORA DE RECURSOS DE TERCEIROS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "SECURITIZAÇÃO E CARTEIRAS GESTORA DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "NEO CRÉDITO GESTÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "CRD CAPITAL ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "CRD CAPITAL ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "ROCHA OPÇÕES DE INVESTIMENTOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "Gustavo Henrique Fonseca de Oliveira",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "PIER GESTÃO DE RECURSOS FINANCEIROS LTDA (CNPJ 48.701.625/0001-07)",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "KIJANI GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "KIJANI GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "KIJANI GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "IGGY INVESTIMENTOS",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "ACURA GESTORA DE RECURSOS LTDA. e UTILITY GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "RIZA CRÉDITO ESTRUTURADO GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "RIZA CRÉDITO ESTRUTURADO GESTORA DE RECURSOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "RIZA CRÉDITO ESTRUTURADO GESTORA DE RECURSOS LTDA.",
-      "n": 4
-    },
-    {
-      "ano": 2024,
-      "gestor": "PORTO REAL INVESTIMENTOS LTDA,",
-      "n": 5
-    },
-    {
-      "ano": 2026,
-      "gestor": "Everest Capital Office LTDA",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "Everest Capital Office LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "NUMBER ASSET DO BRASIL LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "NUMBER ASSET DO BRASIL LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "FALCON FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "QUARTZO ASSET LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "NOVA SRM ADMINISTRAÇÃO DE RECURSOS DE TERCEIROS S/A",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "NOVA SRM ADMINISTRAÇÃO DE RECURSOS DE TERCEIROS S/A",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "ASA ASSET 2 GESTÃO DE RECURSOS LTDA.",
-      "n": 8
-    },
-    {
-      "ano": 2025,
-      "gestor": "ASA ASSET 2 GESTÃO DE RECURSOS LTDA.",
-      "n": 5
-    },
-    {
-      "ano": 2026,
-      "gestor": "ASA ASSET 2 GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "MENESTYS GESTORA  DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "OURO PRETO GESTORA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "LEEN CAPITAL LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "LEEN CAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "LEEN CAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "SCORE CAPITAL GESTÃO DE RECURSOS LTDA",
-      "n": 5
-    },
-    {
-      "ano": 2025,
-      "gestor": "SCORE CAPITAL GESTÃO DE RECURSOS LTDA",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "BSIDE INVESTIMENTOS",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "KP GESTÃO DE RECURSOS LTDA.",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "KP GESTÃO DE RECURSOS LTDA.",
-      "n": 7
-    },
-    {
-      "ano": 2026,
-      "gestor": "KP GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "GALAPAGOS CAPITAL INVESTIMENTOS E PARTICIPAÇÕES LTDA. / HYPERION ASSET MANAGEMENT LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "ACURA GESTÃO",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "INDIE CAPITAL INVESTIMENTOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "INDIE CAPITAL INVESTIMENTOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "INDIE CAPITAL INVESTIMENTOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "BRAM - BRADESCO ASSET MANAGEMENT S.A. - DTVM",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "DAYCOVAL ASSET MANAGEMENT ADMINISTRACAO DERECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "SIGA GESTORA DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "SIGA GESTORA DE RECURSOS LTDA.",
-      "n": 4
-    },
-    {
-      "ano": 2025,
-      "gestor": "ACURA CAPITAL",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "DEZESSEIS DEZOITO GESTÃO DE RECURSOS LIMITADA.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "DEZESSEIS DEZOITO GESTÃO DE RECURSOS LIMITADA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "SRM Empírica Gestão de Crédito LTDA",
-      "n": 5
-    },
-    {
-      "ano": 2025,
-      "gestor": "GRIF CAPITAL GESTORA DE RECURSOS",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "GRIF CAPITAL GESTORA DE RECURSOS",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "RJI GESTÃO & INVESTIMENTOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "RIO DAS PEDRAS ADMINISTRAÇÃO E PARTICIPAÇÕES LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "RIO DAS PEDRAS ADMINISTRAÇÃO E PARTICIPAÇÕES LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "RIO DAS PEDRAS ADMINISTRAÇÃO E PARTICIPAÇÕES LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "LITUS GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "LITUS GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "Galapagos capital e Empirica Investimentos",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "BANCO GENIAL S.A.BANCO GENIAL S.A.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "SOLIS INVESTIMENTOS LTDA, CNPJ 17.254.708/0001-71",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "BURITI INVESTIMENTOS GESTORA DE RECURSOS LTDA, CNPJ 44.696.473/0001-40",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "BURITI INVESTIMENTOS GESTORA DE RECURSOS LTDA, CNPJ 44.696.473/0001-40",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "VBR CAPITAL LTDA",
-      "n": 4
-    },
-    {
-      "ano": 2026,
-      "gestor": "VBR CAPITAL LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "4ICAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "URBANO ADMINISTRAÇÃO DE RECURSOS LTDA. e OURO PRETO GESTÃO DE RECURSOS S.A",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "QUASAR ASSET MANAGEMENT LTDA.,",
-      "n": 3
-    },
-    {
-      "ano": 2024,
-      "gestor": "EXT CAPITAL LTDA e BRAVE GESTORA DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "Jive Asset Gestão de Recursos Ltda",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "VALORA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "MDA e Fundos 21, B3 segmento CETIP",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "MDA e Fundos 21, B3 segmento CETIP",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "MDA e Fundos 21, B3 segmento CETIP",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "AUSTIN",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "OPI GOOROO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "LAKEWOOD GESTÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "LAKEWOOD GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "SQUALO GESTORA",
-      "n": 2
-    },
-    {
-      "ano": 2025,
-      "gestor": "MAUÁ CAPITAL INVESTIMENTOS ALTERNATIVOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "MAUÁ CAPITAL INVESTIMENTOS ALTERNATIVOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "AGBI ATIVOS REAIS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "STRUTTURA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "ARTESANAL AGRO LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2026,
-      "gestor": "Coinvalores Corretora de Câmbio e Valores Mobiliários Ltda.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "VALETEC CAPITAL DE INVESTIMENTOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "MULTIPLA GESTORA DE INVESTIMENTOS LTDA",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "BLUECAP GESTÃO DE RECURSOS LTDA.",
-      "n": 2
-    },
-    {
-      "ano": 2024,
-      "gestor": "EXA CAPITAL ASSET LTDA e XP VISTA ASSET MANAGEMENT LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2024,
-      "gestor": "TRAFALGAR GESTÃO DE RECURSOS LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "OUROPRETO GESTÃO DE RECURSOS S.A",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "VERONA GESTORA DE RECURSOS LTDA.",
-      "n": 1
+      "n": 80
     },
     {
       "ano": 2026,
@@ -7636,17 +5796,17 @@
     },
     {
       "ano": 2026,
-      "gestor": "ARZ Capital Gestora de Recursos Ltda.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
       "gestor": "DOT. INVESTIMENTOS LTDA.",
       "n": 2
     },
     {
       "ano": 2025,
       "gestor": "DOT. INVESTIMENTOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "ARZ Capital Gestora de Recursos Ltda.",
       "n": 1
     },
     {
@@ -7671,6 +5831,21 @@
     },
     {
       "ano": 2026,
+      "gestor": "MDA e Fundos 21, B3 segmento CETIP",
+      "n": 3
+    },
+    {
+      "ano": 2025,
+      "gestor": "MDA e Fundos 21, B3 segmento CETIP",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "MDA e Fundos 21, B3 segmento CETIP",
+      "n": 1
+    },
+    {
+      "ano": 2026,
       "gestor": "HIGH ASSET MANAGEMENT LTDA.",
       "n": 1
     },
@@ -7686,12 +5861,57 @@
     },
     {
       "ano": 2024,
+      "gestor": "SPECTRA INVESTIMENTOS LTDA",
+      "n": 12
+    },
+    {
+      "ano": 2026,
+      "gestor": "SPECTRA INVESTIMENTOS LTDA",
+      "n": 3
+    },
+    {
+      "ano": 2025,
+      "gestor": "SPECTRA INVESTIMENTOS LTDA",
+      "n": 5
+    },
+    {
+      "ano": 2026,
+      "gestor": "BRIDGE ONE CAPITAL LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2025,
+      "gestor": "BRIDGE ONE CAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "BRIDGE ONE CAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
       "gestor": "LIFETIME GESTORA DE RECURSOS LTDA",
       "n": 1
     },
     {
       "ano": 2026,
       "gestor": "ARAR CAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "POSITIVA INVESTIMENTOS LTDA.",
+      "n": 12
+    },
+    {
+      "ano": 2025,
+      "gestor": "POSITIVA INVESTIMENTOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2026,
+      "gestor": "POSITIVA INVESTIMENTOS LTDA.",
       "n": 1
     },
     {
@@ -7705,14 +5925,9 @@
       "n": 2
     },
     {
-      "ano": 2025,
-      "gestor": "Green Rock Gestão de Recursos Ltda.",
-      "n": 1
-    },
-    {
       "ano": 2024,
-      "gestor": "Green Rock Gestão de Recursos Ltda.",
-      "n": 1
+      "gestor": "ITAÚ DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "n": 3
     },
     {
       "ano": 2024,
@@ -7725,13 +5940,78 @@
       "n": 1
     },
     {
+      "ano": 2024,
+      "gestor": "AUSTER CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "AUSTER CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "AUSTER CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "RBR PRIVATE EQUITY GESTÃO DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "RBR PRIVATE EQUITY GESTÃO DE RECURSOS LTDA.",
+      "n": 4
+    },
+    {
+      "ano": 2026,
+      "gestor": "RBR PRIVATE EQUITY GESTÃO DE RECURSOS LTDA.",
+      "n": 6
+    },
+    {
+      "ano": 2024,
+      "gestor": "BLUEOAK INVESTMENTS ASSET LTDA.",
+      "n": 4
+    },
+    {
+      "ano": 2025,
+      "gestor": "BLUEOAK INVESTMENTS ASSET LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2026,
+      "gestor": "BLUEOAK INVESTMENTS ASSET LTDA.",
+      "n": 5
+    },
+    {
       "ano": 2025,
       "gestor": "DRÝS CAPITAL LTDA.",
       "n": 1
     },
     {
+      "ano": 2025,
+      "gestor": "Green Rock Gestão de Recursos Ltda.",
+      "n": 1
+    },
+    {
       "ano": 2024,
-      "gestor": "GALAPAGOS INVESTMENT SOLUTIONS LTDA",
+      "gestor": "Green Rock Gestão de Recursos Ltda.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "INDIE CAPITAL INVESTIMENTOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "INDIE CAPITAL INVESTIMENTOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "INDIE CAPITAL INVESTIMENTOS LTDA",
       "n": 1
     },
     {
@@ -7753,6 +6033,16 @@
       "ano": 2026,
       "gestor": "DNA Capital Consultoria Ltda.",
       "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "GALAPAGOS INVESTMENT SOLUTIONS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "BRAM - BRADESCO ASSET MANAGEMENT S.A DTVM",
+      "n": 3
     },
     {
       "ano": 2026,
@@ -7780,13 +6070,28 @@
       "n": 2
     },
     {
+      "ano": 2025,
+      "gestor": "BRL TRUST INVESTIMENTOS LTDA.",
+      "n": 8
+    },
+    {
       "ano": 2024,
-      "gestor": "AMERICA P.E. Administração Recursos Ltda.",
-      "n": 1
+      "gestor": "BRL TRUST INVESTIMENTOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2026,
+      "gestor": "BRL TRUST INVESTIMENTOS LTDA.",
+      "n": 3
     },
     {
       "ano": 2024,
       "gestor": "PERFIN ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "AMERICA P.E. Administração Recursos Ltda.",
       "n": 1
     },
     {
@@ -7797,6 +6102,21 @@
     {
       "ano": 2024,
       "gestor": "BARAÚNA GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "Rise Investment Management Ltda",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "Rise Investment Management Ltda",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "Rise Investment Management Ltda",
       "n": 1
     },
     {
@@ -7840,8 +6160,58 @@
       "n": 1
     },
     {
+      "ano": 2026,
+      "gestor": "ANTHARUS GESTORA DE RECURSOS LTDA",
+      "n": 11
+    },
+    {
+      "ano": 2025,
+      "gestor": "ANTHARUS GESTORA DE RECURSOS LTDA",
+      "n": 4
+    },
+    {
+      "ano": 2025,
+      "gestor": "KAMAROOPIN GESTORA DE RECURSOS LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2024,
+      "gestor": "KAMAROOPIN GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
       "ano": 2025,
       "gestor": "Siguler Guff Gestora de Investimentos (Asset Management) Brasil Ltda",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "RBR INFRA GESTORA DE RECURSOS LTDA",
+      "n": 3
+    },
+    {
+      "ano": 2026,
+      "gestor": "RBR INFRA GESTORA DE RECURSOS LTDA",
+      "n": 3
+    },
+    {
+      "ano": 2025,
+      "gestor": "YARDS ASSET GESTÃO DE RECURSOS",
+      "n": 3
+    },
+    {
+      "ano": 2025,
+      "gestor": "DESBRAVA CAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "DESBRAVA CAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "ALAOF DO BRASIL ADMINISTRADORA DE VALORES MOBILIÁRIOS E CONSULTORIA LTDA.",
       "n": 1
     },
     {
@@ -7856,7 +6226,32 @@
     },
     {
       "ano": 2025,
-      "gestor": "ALAOF DO BRASIL ADMINISTRADORA DE VALORES MOBILIÁRIOS E CONSULTORIA LTDA.",
+      "gestor": "FENER CAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "OUTFIELD VENTURES LTDA.",
+      "n": 6
+    },
+    {
+      "ano": 2025,
+      "gestor": "OUTFIELD VENTURES LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "OUTFIELD VENTURES LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "PRISMA PRIVATE EQUITY LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "PRISMA PRIVATE EQUITY LTDA.",
       "n": 1
     },
     {
@@ -7865,38 +6260,18 @@
       "n": 1
     },
     {
-      "ano": 2025,
-      "gestor": "YARDS ASSET GESTÃO DE RECURSOS",
-      "n": 3
-    },
-    {
-      "ano": 2025,
-      "gestor": "FENER CAPITAL LTDA.",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "PRISMA PRIVATE EQUITY LTDA.",
-      "n": 1
-    },
-    {
       "ano": 2026,
-      "gestor": "PRISMA PRIVATE EQUITY LTDA.",
+      "gestor": "OPUS GESTÃO DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "OPUS GESTÃO DE RECURSOS LTDA",
       "n": 1
     },
     {
       "ano": 2025,
       "gestor": "GEF Brasil Investimentos Ltda.",
-      "n": 1
-    },
-    {
-      "ano": 2026,
-      "gestor": "OPUS GESTÃO DE RECURSOS LTDA",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "OPUS GESTÃO DE RECURSOS LTDA",
       "n": 1
     },
     {
@@ -7935,6 +6310,76 @@
       "n": 1
     },
     {
+      "ano": 2026,
+      "gestor": "ITAÚ UNIBANCO S.A.",
+      "n": 15
+    },
+    {
+      "ano": 2025,
+      "gestor": "ITAÚ UNIBANCO S.A.",
+      "n": 10
+    },
+    {
+      "ano": 2024,
+      "gestor": "ITAÚ UNIBANCO S.A.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "SUNO GESTORA DE RECURSOS LTDA.",
+      "n": 11
+    },
+    {
+      "ano": 2025,
+      "gestor": "SUNO GESTORA DE RECURSOS LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2024,
+      "gestor": "SUNO GESTORA DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "AZ QUEST PANORAMA LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "AZ QUEST PANORAMA LTDA",
+      "n": 9
+    },
+    {
+      "ano": 2024,
+      "gestor": "AZ QUEST PANORAMA LTDA",
+      "n": 4
+    },
+    {
+      "ano": 2024,
+      "gestor": "FAR - FATOR ADMINISTRAÇÃO DE RECURSOS LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2026,
+      "gestor": "FAR - FATOR ADMINISTRAÇÃO DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "FAR - FATOR ADMINISTRAÇÃO DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "REAG TRUST ADMINISTRADORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "REAG TRUST ADMINISTRADORA DE RECURSOS LTDA.",
+      "n": 5
+    },
+    {
       "ano": 2024,
       "gestor": "AR Investimentos Asset Management Ltda.",
       "n": 1
@@ -7951,13 +6396,53 @@
     },
     {
       "ano": 2024,
+      "gestor": "OPEN CAPITAL GESTÃO DE ATIVOS LTDA.",
+      "n": 7
+    },
+    {
+      "ano": 2025,
+      "gestor": "OPEN CAPITAL GESTÃO DE ATIVOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
       "gestor": "EB CAPITAL GESTÃO DE RECURSOS LTDA. e JHSF CAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "KIJANI GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "KIJANI GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "KIJANI GESTORA DE RECURSOS LTDA.",
       "n": 1
     },
     {
       "ano": 2025,
       "gestor": "TAG OCEANUS - FUNDO DE INVESTIMENTO IMOBILIÁRIO,",
       "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "GENESIS CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 12
+    },
+    {
+      "ano": 2024,
+      "gestor": "GENESIS CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 7
+    },
+    {
+      "ano": 2026,
+      "gestor": "GENESIS CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 5
     },
     {
       "ano": 2024,
@@ -7973,6 +6458,21 @@
       "ano": 2025,
       "gestor": "Central Capital Gestão de Recursos S.A.",
       "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "AF INVEST REAL ESTATE ADMINISTRAÇÃO DE RECURSOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2024,
+      "gestor": "AF INVEST REAL ESTATE ADMINISTRAÇÃO DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "AF INVEST REAL ESTATE ADMINISTRAÇÃO DE RECURSOS LTDA.",
+      "n": 1
     },
     {
       "ano": 2025,
@@ -7993,6 +6493,16 @@
       "ano": 2026,
       "gestor": "RIZA DIRECT LENDING GESTORA DE RECURSOS LTDA",
       "n": 12
+    },
+    {
+      "ano": 2025,
+      "gestor": "PATRIA VBI ASSET MANAGEMENT LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "PATRIA VBI ASSET MANAGEMENT LTDA.",
+      "n": 1
     },
     {
       "ano": 2026,
@@ -8021,6 +6531,21 @@
     },
     {
       "ano": 2024,
+      "gestor": "CY.CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2026,
+      "gestor": "CY.CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "CY.CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
       "gestor": "REAG PORTIFOLIO SOLUTIONS LTDA.",
       "n": 2
     },
@@ -8035,6 +6560,101 @@
       "n": 1
     },
     {
+      "ano": 2024,
+      "gestor": "ZAVIT GESTÃO DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "ZAVIT GESTÃO DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "SPX SYN GESTÃO DE RECURSOS LTDA.",
+      "n": 6
+    },
+    {
+      "ano": 2024,
+      "gestor": "BR-CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "n": 4
+    },
+    {
+      "ano": 2026,
+      "gestor": "BR-CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "n": 4
+    },
+    {
+      "ano": 2025,
+      "gestor": "BR-CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "n": 4
+    },
+    {
+      "ano": 2024,
+      "gestor": "RIZA CRÉDITO ESTRUTURADO GESTORA DE RECURSOS LTDA.",
+      "n": 4
+    },
+    {
+      "ano": 2026,
+      "gestor": "RIZA CRÉDITO ESTRUTURADO GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "RIZA CRÉDITO ESTRUTURADO GESTORA DE RECURSOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2024,
+      "gestor": "MONGERAL AEGON GESTÃO DE FUNDOS IMOBILIÁRIOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "MONGERAL AEGON GESTÃO DE FUNDOS IMOBILIÁRIOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "MONGERAL AEGON GESTÃO DE FUNDOS IMOBILIÁRIOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2025,
+      "gestor": "BRESCO INVESTIMENTOS E GESTÃO LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "BRESCO INVESTIMENTOS E GESTÃO LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "BRESCO INVESTIMENTOS E GESTÃO LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "HIVENTURES GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "HIVENTURES GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "MARIN GESTORA",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "MARIN GESTORA",
+      "n": 1
+    },
+    {
       "ano": 2025,
       "gestor": "Pipo Capital Gestão de Investimentos Ltda",
       "n": 1
@@ -8045,9 +6665,69 @@
       "n": 2
     },
     {
+      "ano": 2026,
+      "gestor": "BANCO GENIAL S.A.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "BANCO GENIAL S.A.",
+      "n": 1
+    },
+    {
       "ano": 2024,
       "gestor": "GALOPPO GESTÃO DE RECURSOS LTDA. (denominação atual da BLUECAP GESTÃO DE RECURSOS LTDA.)",
       "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "CIX CAPITAL GESTÃO DE ATIVOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "CIX CAPITAL GESTÃO DE ATIVOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "CIX CAPITAL GESTÃO DE ATIVOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2024,
+      "gestor": "ORIZ ASSET MANAGEMENT LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2026,
+      "gestor": "ORIZ ASSET MANAGEMENT LTDA.",
+      "n": 15
+    },
+    {
+      "ano": 2025,
+      "gestor": "ORIZ ASSET MANAGEMENT LTDA.",
+      "n": 12
+    },
+    {
+      "ano": 2024,
+      "gestor": "LCP GESTORA DE RECURSOS LTDA",
+      "n": 3
+    },
+    {
+      "ano": 2025,
+      "gestor": "LCP GESTORA DE RECURSOS LTDA",
+      "n": 8
+    },
+    {
+      "ano": 2026,
+      "gestor": "LCP GESTORA DE RECURSOS LTDA",
+      "n": 4
+    },
+    {
+      "ano": 2024,
+      "gestor": "BLUECAP GESTAO DE RECURSOS LTDA.",
+      "n": 2
     },
     {
       "ano": 2025,
@@ -8060,6 +6740,16 @@
       "n": 1
     },
     {
+      "ano": 2025,
+      "gestor": "BASÍLICA PARTNERS LATIN AMERICA PRIVATE EQUITY LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "BASÍLICA PARTNERS LATIN AMERICA PRIVATE EQUITY LTDA.",
+      "n": 2
+    },
+    {
       "ano": 2024,
       "gestor": "Hieron Patrimônio Familiar e Investimento Ltda.",
       "n": 1
@@ -8070,8 +6760,28 @@
       "n": 2
     },
     {
+      "ano": 2025,
+      "gestor": "VINCI GESTORA DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "VINCI GESTORA DE RECURSOS LTDA.",
+      "n": 3
+    },
+    {
       "ano": 2024,
       "gestor": "NEWPORT REAL ESTATE GESTÃO IMOBILIÁRIA LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "HECTARE CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "HECTARE CAPITAL GESTORA DE RECURSOS LTDA.",
       "n": 1
     },
     {
@@ -8082,6 +6792,16 @@
     {
       "ano": 2026,
       "gestor": "BRM ASSET GESTÃO DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "MAM ASSET MANAGEMENT GESTORA DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "MAM ASSET MANAGEMENT GESTORA DE RECURSOS LTDA.",
       "n": 1
     },
     {
@@ -8106,6 +6826,21 @@
     },
     {
       "ano": 2026,
+      "gestor": "OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "n": 3
+    },
+    {
+      "ano": 2024,
+      "gestor": "OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "n": 4
+    },
+    {
+      "ano": 2025,
+      "gestor": "OLIVEIRA TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "n": 2
+    },
+    {
+      "ano": 2026,
       "gestor": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA. (CNPJ 39.526.263/0001-74)",
       "n": 1
     },
@@ -8122,6 +6857,16 @@
     {
       "ano": 2026,
       "gestor": "PHRONESIS INVESTIMENTOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "MAUÁ CAPITAL INVESTIMENTOS ALTERNATIVOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "MAUÁ CAPITAL INVESTIMENTOS ALTERNATIVOS LTDA",
       "n": 1
     },
     {
@@ -8148,6 +6893,21 @@
       "ano": 2026,
       "gestor": "CUPERTINO CAPITAL GESTÃO DE RECURSO LTDA.",
       "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "KP GESTÃO DE RECURSOS LTDA.",
+      "n": 7
+    },
+    {
+      "ano": 2026,
+      "gestor": "KP GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "KP GESTÃO DE RECURSOS LTDA.",
+      "n": 3
     },
     {
       "ano": 2026,
@@ -8191,8 +6951,38 @@
     },
     {
       "ano": 2024,
+      "gestor": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2026,
+      "gestor": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2024,
       "gestor": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.01/09/2020",
       "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "JUS CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 6
+    },
+    {
+      "ano": 2024,
+      "gestor": "JUS CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2026,
+      "gestor": "JUS CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 4
     },
     {
       "ano": 2026,
@@ -8206,6 +6996,31 @@
     },
     {
       "ano": 2025,
+      "gestor": "MULTIPLICA CAPITAL ASSET MANAGEMENT LTDA.",
+      "n": 4
+    },
+    {
+      "ano": 2024,
+      "gestor": "MULTIPLICA CAPITAL ASSET MANAGEMENT LTDA.",
+      "n": 9
+    },
+    {
+      "ano": 2026,
+      "gestor": "MULTIPLICA CAPITAL ASSET MANAGEMENT LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "Score Capital Gestão de Recursos Ltda",
+      "n": 3
+    },
+    {
+      "ano": 2024,
+      "gestor": "Score Capital Gestão de Recursos Ltda",
+      "n": 5
+    },
+    {
+      "ano": 2025,
       "gestor": "Ujay Capital Investimentos Ltda.",
       "n": 1
     },
@@ -8215,14 +7030,84 @@
       "n": 3
     },
     {
-      "ano": 2024,
-      "gestor": "ARTESANAL INVESTIMENTOS LTDA., CNPJ 03.084.098/0001-09",
+      "ano": 2025,
+      "gestor": "QUATÁ GESTÃO DE RECURSOS LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "QUATÁ GESTÃO DE RECURSOS LTDA",
       "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "QUATÁ GESTÃO DE RECURSOS LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "D3 CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "D3 CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2024,
+      "gestor": "OPEA GESTORA DE RECURSOS LTDA",
+      "n": 13
+    },
+    {
+      "ano": 2025,
+      "gestor": "OPEA GESTORA DE RECURSOS LTDA",
+      "n": 8
+    },
+    {
+      "ano": 2026,
+      "gestor": "OPEA GESTORA DE RECURSOS LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "VCM GESTÃO DE CAPITAL LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "VCM GESTÃO DE CAPITAL LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "VCM GESTÃO DE CAPITAL LTDA",
+      "n": 2
     },
     {
       "ano": 2025,
       "gestor": "ATF CREDIT GESTORA DE RECURSOS LTDA",
       "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "PORTO REAL INVESTIMENTOS LTDA",
+      "n": 5
+    },
+    {
+      "ano": 2024,
+      "gestor": "Itaúna Capital LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "Itaúna Capital LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "Itaúna Capital LTDA",
+      "n": 4
     },
     {
       "ano": 2024,
@@ -8250,6 +7135,21 @@
       "n": 1
     },
     {
+      "ano": 2026,
+      "gestor": "LEEN CAPITAL LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2024,
+      "gestor": "LEEN CAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "LEEN CAPITAL LTDA.",
+      "n": 1
+    },
+    {
       "ano": 2025,
       "gestor": "VESTRA GESTORA DE RECURSOS LTDA",
       "n": 1
@@ -8272,6 +7172,11 @@
     {
       "ano": 2026,
       "gestor": "HERITAGE CAPITAL PARTNERS GESTAO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "ARTESANAL INVESTIMENTOS LTDA., CNPJ 03.084.098/0001-09",
       "n": 1
     },
     {
@@ -8315,6 +7220,21 @@
       "n": 1
     },
     {
+      "ano": 2024,
+      "gestor": "SONAR SERVIÇOS DE INVESTIMENTO LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "SONAR SERVIÇOS DE INVESTIMENTO LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "SONAR SERVIÇOS DE INVESTIMENTO LTDA",
+      "n": 1
+    },
+    {
       "ano": 2025,
       "gestor": "VALORA RENDA FIXA ESTRUTURADOS LTDA. e EXT CAPITAL LTDA.",
       "n": 1
@@ -8325,9 +7245,79 @@
       "n": 2
     },
     {
+      "ano": 2025,
+      "gestor": "ASA ASSET 2 GESTÃO DE RECURSOS LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2026,
+      "gestor": "ASA ASSET 2 GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "ASA ASSET 2 GESTÃO DE RECURSOS LTDA.",
+      "n": 8
+    },
+    {
       "ano": 2024,
       "gestor": "REAG ADMINISTRADORA DE RECUSRSOS LTDA.",
       "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "APUAMA CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2026,
+      "gestor": "APUAMA CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 7
+    },
+    {
+      "ano": 2025,
+      "gestor": "APUAMA CAPITAL GESTORA DE RECURSOS LTDA.",
+      "n": 14
+    },
+    {
+      "ano": 2024,
+      "gestor": "NOVA SRM ADMINISTRAÇÃO DE RECURSOS DE TERCEIROS S/A",
+      "n": 3
+    },
+    {
+      "ano": 2025,
+      "gestor": "NOVA SRM ADMINISTRAÇÃO DE RECURSOS DE TERCEIROS S/A",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "EAGLE CAPITAL GESTÃO DE INVESTIMENTOS LTDA",
+      "n": 3
+    },
+    {
+      "ano": 2025,
+      "gestor": "EAGLE CAPITAL GESTÃO DE INVESTIMENTOS LTDA",
+      "n": 3
+    },
+    {
+      "ano": 2026,
+      "gestor": "EAGLE CAPITAL GESTÃO DE INVESTIMENTOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "NEXA FINANCE LTDA.",
+      "n": 4
+    },
+    {
+      "ano": 2026,
+      "gestor": "NEXA FINANCE LTDA.",
+      "n": 6
+    },
+    {
+      "ano": 2025,
+      "gestor": "NEXA FINANCE LTDA.",
+      "n": 3
     },
     {
       "ano": 2024,
@@ -8335,13 +7325,78 @@
       "n": 3
     },
     {
+      "ano": 2024,
+      "gestor": "JIVE HIGH YIELD GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "JIVE HIGH YIELD GESTÃO DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "JIVE HIGH YIELD GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
       "ano": 2026,
       "gestor": "EMERALD GESTÃO DE INVESTIMENTOS SOCIEDADE UNIPESSOAL LTDA. - CNPJ. 09.815.294/0001-84",
       "n": 1
     },
     {
+      "ano": 2024,
+      "gestor": "SIGA GESTORA DE RECURSOS LTDA.",
+      "n": 4
+    },
+    {
+      "ano": 2025,
+      "gestor": "SIGA GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "MOKA GESTORA DE RECURSOS DE TERCEIROS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "MOKA GESTORA DE RECURSOS DE TERCEIROS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "MOKA GESTORA DE RECURSOS DE TERCEIROS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "RIO DAS PEDRAS ADMINISTRAÇÃO E PARTICIPAÇÕES LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "RIO DAS PEDRAS ADMINISTRAÇÃO E PARTICIPAÇÕES LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "RIO DAS PEDRAS ADMINISTRAÇÃO E PARTICIPAÇÕES LTDA",
+      "n": 2
+    },
+    {
       "ano": 2025,
       "gestor": "OURO PRETO GESTÃO DE RECURSOS S.A e OURO PRETO GESTÃO DE RECURSOS S.A",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "LITUS GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "LITUS GESTÃO DE RECURSOS LTDA.",
       "n": 1
     },
     {
@@ -8371,6 +7426,31 @@
     },
     {
       "ano": 2024,
+      "gestor": "Reag Administradora de Recursos LTDA.",
+      "n": 19
+    },
+    {
+      "ano": 2025,
+      "gestor": "BURITI INVESTIMENTOS GESTORA DE RECURSOS LTDA, CNPJ 44.696.473/0001-40",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "BURITI INVESTIMENTOS GESTORA DE RECURSOS LTDA, CNPJ 44.696.473/0001-40",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "VBR CAPITAL LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "VBR CAPITAL LTDA",
+      "n": 4
+    },
+    {
+      "ano": 2024,
       "gestor": "DIRETA CAPITAL LTDA.",
       "n": 1
     },
@@ -8383,6 +7463,16 @@
       "ano": 2025,
       "gestor": "XP VISTA ASSET MANAGMENT LTDA",
       "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "SQUALO CAPITAL GESTORA DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "SQUALO CAPITAL GESTORA DE RECURSOS LTDA",
+      "n": 2
     },
     {
       "ano": 2025,
@@ -8402,6 +7492,16 @@
     {
       "ano": 2024,
       "gestor": "VILA RICA CAPITAL GESTORA DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "GRIF CAPITAL GESTORA DE RECURSOS",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "GRIF CAPITAL GESTORA DE RECURSOS",
       "n": 1
     },
     {
@@ -8437,6 +7537,26 @@
     {
       "ano": 2024,
       "gestor": "SOLIS INVESTIMENTOS LTDA./ EXT CAPITAL LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "CERES ASSET GESTÃO DE INVESTIMENTOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "CERES ASSET GESTÃO DE INVESTIMENTOS LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2025,
+      "gestor": "CERES ASSET GESTÃO DE INVESTIMENTOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "ARTESANAL AGRO LTDA",
       "n": 2
     },
     {
@@ -8500,19 +7620,34 @@
       "n": 6
     },
     {
+      "ano": 2026,
+      "gestor": "FIGTREE CAPITAL ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "n": 4
+    },
+    {
+      "ano": 2025,
+      "gestor": "FIGTREE CAPITAL ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "FIGTREE CAPITAL ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
       "ano": 2024,
       "gestor": "CLOUD 9 CAPITAL LTDA",
       "n": 1
     },
     {
       "ano": 2024,
-      "gestor": "ARENA CAPITAL ASSET ADMINISTRAÇÃO DE RECURSOS LTDA",
-      "n": 1
+      "gestor": "CYPRESS ASSOCIATES GESTÃO E PARTICIPAÇÃO LTDA",
+      "n": 3
     },
     {
       "ano": 2024,
-      "gestor": "CYPRESS ASSOCIATES GESTÃO E PARTICIPAÇÃO LTDA",
-      "n": 3
+      "gestor": "ARENA CAPITAL ASSET ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "n": 1
     },
     {
       "ano": 2024,
@@ -8528,6 +7663,26 @@
       "ano": 2024,
       "gestor": "HENKAN PE INVESTIMENTOS LTDA.",
       "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "Vinci Infraestrutura Gestora de Recursos Ltda.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "Vinci Infraestrutura Gestora de Recursos Ltda.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "Noronha Trust Ltda.",
+      "n": 7
+    },
+    {
+      "ano": 2026,
+      "gestor": "Noronha Trust Ltda.",
+      "n": 9
     },
     {
       "ano": 2024,
@@ -8561,8 +7716,28 @@
     },
     {
       "ano": 2024,
+      "gestor": "ASTELLA INVESTIMENTOS, ASSESSORIA, GESTÃO E PARTICIPAÇÕES LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2026,
+      "gestor": "MMZR Gestora de Recursos Ltda.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "MMZR Gestora de Recursos Ltda.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
       "gestor": "SOLUM GESTORA DE RECUSOS LTDA.",
       "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "Iggy Investimentos Ltda",
+      "n": 3
     },
     {
       "ano": 2026,
@@ -8580,8 +7755,38 @@
       "n": 1
     },
     {
+      "ano": 2026,
+      "gestor": "HOPE ASSET GESTAO DE RECURSOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2025,
+      "gestor": "HOPE ASSET GESTAO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
       "ano": 2025,
       "gestor": "EXA CAPITALASSET LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "VECTIS VENTURES GESTÃO LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "VECTIS VENTURES GESTÃO LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "SÃO PEDRO CAPITAL INVESTIMENTOS S.A.",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "SÃO PEDRO CAPITAL INVESTIMENTOS S.A.",
       "n": 1
     },
     {
@@ -8600,6 +7805,21 @@
       "n": 1
     },
     {
+      "ano": 2025,
+      "gestor": "10b GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "10b GESTORA DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "10b GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
       "ano": 2026,
       "gestor": "KINEA PRIVATE EQUITY INVESTIMENTOS S.A.",
       "n": 1
@@ -8612,6 +7832,36 @@
     {
       "ano": 2025,
       "gestor": "Charles River Administração de Recursos Financeiros Ltda.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "KPTL Investimentos LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "KPTL Investimentos LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "Lakewood Gestão de Recursos Ltda.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "Lakewood Gestão de Recursos Ltda.",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "BB Gestão de Recursos Distribuidora de títulos e valores mobiliários S.A",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "BB Gestão de Recursos Distribuidora de títulos e valores mobiliários S.A",
       "n": 1
     },
     {
@@ -8685,9 +7935,34 @@
       "n": 2
     },
     {
+      "ano": 2026,
+      "gestor": "GIAA INVESTIMENTOS GESTORA DE RECURSOS LTDA",
+      "n": 7
+    },
+    {
+      "ano": 2025,
+      "gestor": "GIAA INVESTIMENTOS GESTORA DE RECURSOS LTDA",
+      "n": 7
+    },
+    {
       "ano": 2025,
       "gestor": "OSLO CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIO S.A",
       "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "Arbor Gestão de Recursos Ltda",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "Arbor Gestão de Recursos Ltda",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "VALETEC CAPITAL INVESTIMENTOS LTDA.",
+      "n": 2
     },
     {
       "ano": 2026,
@@ -8776,17 +8051,32 @@
     },
     {
       "ano": 2025,
+      "gestor": "BENAVENT ASSET LTDA.",
+      "n": 7
+    },
+    {
+      "ano": 2026,
+      "gestor": "BENAVENT ASSET LTDA.",
+      "n": 9
+    },
+    {
+      "ano": 2026,
+      "gestor": "4UM GESTÃO DE RECURSOS LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "4UM GESTÃO DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
       "gestor": "BRAM",
       "n": 1
     },
     {
       "ano": 2025,
       "gestor": "Não há",
-      "n": 1
-    },
-    {
-      "ano": 2025,
-      "gestor": "Exa Capital",
       "n": 1
     },
     {
@@ -8830,6 +8120,21 @@
       "n": 1
     },
     {
+      "ano": 2024,
+      "gestor": "W CAPITAL PARTNERS GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "CRD CAPITAL ADMINISTRAÇÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "CRD CAPITAL ADMINISTRAÇÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
       "ano": 2025,
       "gestor": "SIMPLIX ASSET MANAGEMENT LTDA.",
       "n": 1
@@ -8840,13 +8145,13 @@
       "n": 2
     },
     {
-      "ano": 2024,
-      "gestor": "STRATEGI CAPITAL GESTÃO DE RECURSOS LTDA",
+      "ano": 2025,
+      "gestor": "ARTESANAL INVESTIMENTO LTDA.",
       "n": 1
     },
     {
-      "ano": 2025,
-      "gestor": "ARTESANAL INVESTIMENTO LTDA.",
+      "ano": 2024,
+      "gestor": "STRATEGI CAPITAL GESTÃO DE RECURSOS LTDA",
       "n": 1
     },
     {
@@ -8863,6 +8168,16 @@
       "ano": 2025,
       "gestor": "GUARDIAN CRÉDITO LTDA., inscrita no CNPJ sob o nº 54.882.123/0001-22.",
       "n": 3
+    },
+    {
+      "ano": 2026,
+      "gestor": "Everest Capital Office LTDA",
+      "n": 3
+    },
+    {
+      "ano": 2025,
+      "gestor": "Everest Capital Office LTDA",
+      "n": 1
     },
     {
       "ano": 2026,
@@ -8883,6 +8198,16 @@
       "ano": 2026,
       "gestor": "SOMA ASSET GESTÃO DE INVESIMENTOS LTDA.,",
       "n": 3
+    },
+    {
+      "ano": 2026,
+      "gestor": "NUMBER ASSET DO BRASIL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "NUMBER ASSET DO BRASIL LTDA.",
+      "n": 1
     },
     {
       "ano": 2026,
@@ -8916,12 +8241,17 @@
     },
     {
       "ano": 2024,
-      "gestor": "W CAPITAL PARTNERS GESTORA DE RECURSOS LTDA.",
-      "n": 1
+      "gestor": "BANCO BTG PACTUAL S/A",
+      "n": 2
     },
     {
       "ano": 2025,
       "gestor": "GALAPAGOS CAPITAL INVESTIMENTOS E PARTICIPAÇÕES LTDA.OUTFIELD VENTURES LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "Exa Capital",
       "n": 1
     },
     {
@@ -8975,6 +8305,11 @@
       "n": 1
     },
     {
+      "ano": 2026,
+      "gestor": "SRM EMPÍRICA GESTÃO DE CRÉDITO LTDA",
+      "n": 5
+    },
+    {
       "ano": 2024,
       "gestor": "OURO PRETO GESTÃO",
       "n": 2
@@ -8990,13 +8325,13 @@
       "n": 1
     },
     {
-      "ano": 2024,
-      "gestor": "REAG GESTÃO DE FUNDOS ESTRUTURADOS LTDA.",
+      "ano": 2026,
+      "gestor": "A gestão do Fundo será realizada pela Gestora Ext e Gestora Brave.",
       "n": 1
     },
     {
-      "ano": 2026,
-      "gestor": "A gestão do Fundo será realizada pela Gestora Ext e Gestora Brave.",
+      "ano": 2024,
+      "gestor": "REAG GESTÃO DE FUNDOS ESTRUTURADOS LTDA.",
       "n": 1
     },
     {
@@ -9011,7 +8346,12 @@
     },
     {
       "ano": 2024,
-      "gestor": "SQUALO GESTÃO",
+      "gestor": "POLO CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "POLO CAPITAL GESTÃO DE RECURSOS LTDA.",
       "n": 1
     },
     {
@@ -9023,6 +8363,11 @@
       "ano": 2024,
       "gestor": "TERCON INVESTIMENTO",
       "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "QUASAR ASSET MANAGEMENT LTDA.",
+      "n": 3
     },
     {
       "ano": 2025,
@@ -9042,6 +8387,11 @@
     {
       "ano": 2024,
       "gestor": "Valora Gestão de Investimento Ltda",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "SQUALO GESTÃO",
       "n": 1
     },
     {
@@ -9066,8 +8416,18 @@
     },
     {
       "ano": 2024,
+      "gestor": "DOMO VENTURE CAPITAL, GESTORA DE ATIVOS FINANCEIROS E VALORES MOBILIÁRIOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
       "gestor": "EMPÍRICA GESTÃO DE INVESTIMENTOS",
       "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "MULTIPLA GESTORA DE INVESTIMENTOS LTDA.",
+      "n": 2
     },
     {
       "ano": 2026,
@@ -9078,16 +8438,661 @@
       "ano": 2025,
       "gestor": "Siguler Guff Gestora de Investimentos (Asset Management) Brasil Ltda e Lass Capital Gestão de Recursos Ltda",
       "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "Guardian Crédito Ltda. (CNPJ 54.882.123/0001-22)",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "GUARDIAN CRÉDITO LTDA.",
+      "n": 4
+    },
+    {
+      "ano": 2025,
+      "gestor": "GUARDIAN CRÉDITO LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "INDEX CORE INVESTMENTS ASSET MANAGEMENT LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "ITER GESTORA DE RECURSOS S.A.",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "BOX ASSET MANAGEMENT GESTORA DE RECURSOS LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "EXA CAPITAL ASSET LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "EXA CAPITAL ASSET LTDA.",
+      "n": 4
+    },
+    {
+      "ano": 2026,
+      "gestor": "BBS ASSET MANAGEMENT - ADMINISTRADORA DE RECURSOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2026,
+      "gestor": "GRID GESTORA DE RECURSOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2024,
+      "gestor": "XMS S/A",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "XMS S/A",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "XMS S/A",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "KINEA PRIVATE EQUITY INVESTIMENTOS S.A. E KINEA INVESTIMENTOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "Primus Ventures LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "AMERICA PE ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "NAVI YIELD - ADMINISTRADORA E GESTORA DE RECURSOS FINANCEIROS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "H2 ASSET MANAGEMENT LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "Niche Partners Gestora de Recursos Ltda.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "REAG VENTURE CAPITAL & GROWTH EQUITIES LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "REAG GESTÃO DE FUNDOS IMOBILIARIOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "REAG GESTÃO DE FUNDOS IMOBILIARIOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "TRIUS CAPITAL GESTÃO DE INVESTIMENTOS E CONSULTORIA LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "ASSET BANK MANAGEMENT LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2024,
+      "gestor": "R CAPITAL ASSET MANAGEMENT INVESTIMENTOS S.A.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "CEDRO ASSET MANAGEMENT LTDA e KPTL INVESTIMENTOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "Ace Outlier Capital Ltda.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "Ace Outlier Capital Ltda.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "CASAFORTE INVESTIMENTOS S/A",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "MONT CAPITAL GESTÃO E ADMINISTRAÇÃO DE RECURSOS S.A.",
+      "n": 6
+    },
+    {
+      "ano": 2026,
+      "gestor": "SOLUM GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "54.112.373/0001-83",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "62.073.200/0001-21",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "LUCAS ESPERANÇA NAPOLITANO",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "GENIAL GESTÃO LTDA.  CNPJ 22.119.959/0001-83",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "Mombak Gestora de Recursos Ltda",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "OSLO CAPITAL DTVM S.A",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "Fors Capital Partners Ltda",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "Arena",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "SHIFT CAPITAL GESTÃO DE RECURSOS S.A.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "HEDGE INVESTMENTS REAL ESTATE GESTÃO DE RECURSOS LTDA e VGR GESTÃO DE RECURSOS LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "Caravela Consultoria e Gesão de Investimentos Ltda.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "AZ QUEST MZK INVESTIMENTOS MACRO E CRÉDITO LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "ORE INVESTMENTS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "BOLDT CAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "IGUANA INVESTIMENTO LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "ICATU VANGUARDA GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "SPX REAL ESTATE GESTÃO DE RECURSOS LTDA.",
+      "n": 3
+    },
+    {
+      "ano": 2026,
+      "gestor": "SPX REAL ESTATE GESTÃO DE RECURSOS LTDA.",
+      "n": 5
+    },
+    {
+      "ano": 2025,
+      "gestor": "STRIVO GESTORA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "VERDE ASSET AGRO E IMOBILIÁRIO LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "VERDE ASSET AGRO E IMOBILIÁRIO LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "SAFRA ASSET CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., CNPJ 65.913.436/0001-17",
+      "n": 7
+    },
+    {
+      "ano": 2025,
+      "gestor": "SAFRA ASSET CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., CNPJ 65.913.436/0001-17",
+      "n": 3
+    },
+    {
+      "ano": 2026,
+      "gestor": "BOCOM BBM CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS S.A.",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "BOCOM BBM CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS S.A.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "LEBLON EQUITIES GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "VINCI SPS GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "ASSET WEALTH MANAGEMENT LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "VINCI SPS GESTÃO DE RECURSOS LTDA. e CAPITANIA CAPITAL S.A.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "REAG HIERON INVESTIMENTOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "BTG PACTUAL PACTUAL GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "HSI GESTORA DE FUNDOS IMOBILIÁRIOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "CAPITÂNIA HBC CONSULTORIA E GESTÃO S.A.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "YGEIA CAPITAL GESTÃO DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "VALORA AGRO LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "VINLAND CAPITAL MANAGEMENT CRÉDITO PRIVADO GESTORA DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "BTG Pactual Serviços Financeiros S.A. Distribuidora de Títulos e Valores Mobiliários",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "BTG Pactual Serviços Financeiros S.A. Distribuidora de Títulos e Valores Mobiliários",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "REACH CAPITAL INVESTIMENTOS S.A.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "FULWOOD CAPITAL PARTNERS GESTORA DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "HCAM LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "11.916.849/0001-26",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "NETZ SOLUTIONS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "VM Consultoria Empresarial Ltd",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "UNION CAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "SINGULARE CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "KUARÁ CAPITAL GESTORA DE RECURSOS LTDA & ORIZ ASSET MANAGEMENT LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "MILÊNIO CAPITAL GESTÃO DE RECURSOS DE INVESTIMENTOS LTDA",
+      "n": 4
+    },
+    {
+      "ano": 2024,
+      "gestor": "ZEUS CAPITAL GESTÃO DE RECURSOS E INVESTIMENTOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "BLUE ASSET GESTÃO DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "BLUE ASSET GESTÃO DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "BLUE ASSET GESTÃO DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "Mainu Investimentos LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "FIDD ADMINISTRAÇÃO DE RECURSOS DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "NOVA S.R.M. Administradora de Recursos e Finanças S.A.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "MAUD CAPITAL GESTORA DE ATIVOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "SPRINGS CAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "SPRINGS CAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "HORIZONTES ASSET LTDA",
+      "n": 7
+    },
+    {
+      "ano": 2026,
+      "gestor": "DOMUS CAPITAL GESTÃO DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "BDR INVESTIMENTOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "SECURITIZAÇÃO E CARTEIRAS GESTORA DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "NEO CRÉDITO GESTÃO DE RECURSOS LTDA.",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "ROCHA OPÇÕES DE INVESTIMENTOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "Gustavo Henrique Fonseca de Oliveira",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "PIER GESTÃO DE RECURSOS FINANCEIROS LTDA (CNPJ 48.701.625/0001-07)",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "ACURA GESTORA DE RECURSOS LTDA. e UTILITY GESTORA DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "QUARTZO ASSET LTDA",
+      "n": 2
+    },
+    {
+      "ano": 2026,
+      "gestor": "FALCON FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "MENESTYS GESTORA  DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "OURO PRETO GESTORA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "BSIDE INVESTIMENTOS",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "GALAPAGOS CAPITAL INVESTIMENTOS E PARTICIPAÇÕES LTDA. / HYPERION ASSET MANAGEMENT LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "ACURA GESTÃO",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "DAYCOVAL ASSET MANAGEMENT ADMINISTRACAO DERECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "ACURA CAPITAL",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "DEZESSEIS DEZOITO GESTÃO DE RECURSOS LIMITADA.",
+      "n": 2
+    },
+    {
+      "ano": 2024,
+      "gestor": "DEZESSEIS DEZOITO GESTÃO DE RECURSOS LIMITADA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "RJI GESTÃO & INVESTIMENTOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "Galapagos capital e Empirica Investimentos",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "BANCO GENIAL S.A.BANCO GENIAL S.A.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "SOLIS INVESTIMENTOS LTDA, CNPJ 17.254.708/0001-71",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "4ICAPITAL LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "URBANO ADMINISTRAÇÃO DE RECURSOS LTDA. e OURO PRETO GESTÃO DE RECURSOS S.A",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "EXT CAPITAL LTDA e BRAVE GESTORA DE RECURSOS LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "Jive Asset Gestão de Recursos Ltda",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "VALORA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "AUSTIN",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "OPI GOOROO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "SQUALO GESTORA",
+      "n": 2
+    },
+    {
+      "ano": 2025,
+      "gestor": "AGBI ATIVOS REAIS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "STRUTTURA",
+      "n": 1
+    },
+    {
+      "ano": 2026,
+      "gestor": "Coinvalores Corretora de Câmbio e Valores Mobiliários Ltda.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "VALETEC CAPITAL DE INVESTIMENTOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "EXA CAPITAL ASSET LTDA e XP VISTA ASSET MANAGEMENT LTDA",
+      "n": 1
+    },
+    {
+      "ano": 2024,
+      "gestor": "TRAFALGAR GESTÃO DE RECURSOS LTDA.",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "OUROPRETO GESTÃO DE RECURSOS S.A",
+      "n": 1
+    },
+    {
+      "ano": 2025,
+      "gestor": "VERONA GESTORA DE RECURSOS LTDA.",
+      "n": 1
     }
   ],
   "lastro": [
     {
       "tipo_lastro": "Pulverizado",
-      "n": 5710
+      "n": 5719
     },
     {
       "tipo_lastro": "Concentrado",
-      "n": 2783
+      "n": 2788
     }
   ],
   "anos": [

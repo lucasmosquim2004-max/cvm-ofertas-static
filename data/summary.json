@@ -1,35 +1,35 @@
 {
-  "novas_30d": 162,
-  "volume_30d": 19570416101.019997,
-  "ativas_12m": 887,
-  "total_ano": 2159,
+  "novas_30d": 165,
+  "volume_30d": 20158853476.869995,
+  "ativas_12m": 891,
+  "total_ano": 2167,
   "por_tipo": [
     {
       "tipo_fundo": "FIDC",
-      "n": 1430,
-      "volume": 146138850391.64005
+      "n": 1424,
+      "volume": 142762028962.5
     },
     {
       "tipo_fundo": "FII",
-      "n": 485,
-      "volume": 155451950626.60007
+      "n": 482,
+      "volume": 154611736626.60007
     },
     {
       "tipo_fundo": "FIP",
       "n": 236,
-      "volume": 39742719474.82
+      "volume": 40286198242.65
     },
     {
       "tipo_fundo": "FIDC NP",
-      "n": 220,
-      "volume": 10708577927.49
+      "n": 219,
+      "volume": 10591577927.49
     }
   ],
   "por_mes": [
     {
       "mes": "2025-12",
-      "n": 212,
-      "volume": 24596652449.230007
+      "n": 194,
+      "volume": 19924881020.090004
     },
     {
       "mes": "2026-01",
@@ -39,7 +39,7 @@
     {
       "mes": "2026-02",
       "n": 180,
-      "volume": 27007910654.6
+      "volume": 27011660654.6
     },
     {
       "mes": "2026-03",
@@ -74,34 +74,34 @@
     {
       "mes": "2026-09",
       "n": 203,
-      "volume": 36500303284.52
+      "volume": 36540289284.52
     },
     {
       "mes": "2026-10",
-      "n": 215,
-      "volume": 27594118659.789997
+      "n": 216,
+      "volume": 27674118659.789997
     },
     {
       "mes": "2026-11",
       "n": 163,
-      "volume": 18557906130.299995
+      "volume": 18560706130.299995
     },
     {
       "mes": "2026-12",
-      "n": 59,
-      "volume": 7128962685.77
+      "n": 66,
+      "volume": 7883641453.6
     }
   ],
   "por_tipo_60d": [
     {
       "tipo_ativo": "Cotas de FIDC",
-      "volume": 21466910987.250004,
-      "n": 248
+      "volume": 21620910987.250004,
+      "n": 254
     },
     {
       "tipo_ativo": "Debêntures",
-      "volume": 19775123661.0,
-      "n": 61
+      "volume": 21600123661.0,
+      "n": 62
     },
     {
       "tipo_ativo": "Cotas de FII",
@@ -120,23 +120,23 @@
     },
     {
       "tipo_ativo": "Notas Comerciais",
-      "volume": 6902761000.0,
-      "n": 34
+      "volume": 7030761000.0,
+      "n": 37
     },
     {
       "tipo_ativo": "Certificados de Recebíveis Imobiliários",
-      "volume": 6367587932.13,
-      "n": 77
+      "volume": 6861655932.13,
+      "n": 83
     },
     {
       "tipo_ativo": "Cotas de FIP",
-      "volume": 5821127304.5,
-      "n": 43
+      "volume": 6504606072.33,
+      "n": 45
     },
     {
       "tipo_ativo": "Cotas de FIAGRO",
-      "volume": 4809756500.0,
-      "n": 27
+      "volume": 4815756500.0,
+      "n": 29
     },
     {
       "tipo_ativo": "Certificados de Recebíveis",
@@ -147,15 +147,15 @@
   "por_status_12m": [
     {
       "status_cvm": "Oferta Encerrada",
-      "n": 2963
+      "n": 2938
     },
     {
       "status_cvm": "Registro Concedido",
-      "n": 1219
+      "n": 1234
     },
     {
       "status_cvm": "Aguardando Bookbuilding",
-      "n": 33
+      "n": 31
     },
     {
       "status_cvm": "Registro Caducado",
@@ -225,18 +225,18 @@
   "top_coordenadores": [
     {
       "coordenador": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-      "volume": 58962873764.32,
-      "n": 100
+      "volume": 58765673764.32,
+      "n": 98
     },
     {
       "coordenador": "XP INVESTIMENTOS CCTVM S.A.",
-      "volume": 55324446781.51,
-      "n": 110
+      "volume": 55284446781.51,
+      "n": 109
     },
     {
       "coordenador": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-      "volume": 26039513616.340004,
-      "n": 149
+      "volume": 25989499616.340004,
+      "n": 148
     },
     {
       "coordenador": "BANCO BRADESCO BBI S.A.",
@@ -255,23 +255,23 @@
     },
     {
       "coordenador": "BANCO DAYCOVAL S.A.",
-      "volume": 16684913271.869999,
-      "n": 167
+      "volume": 16784913271.869999,
+      "n": 168
     },
     {
       "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 12621768778.559998,
-      "n": 147
-    },
-    {
-      "coordenador": "BANCO SANTANDER (BRASIL) S.A.",
-      "volume": 11115000000.0,
-      "n": 7
+      "volume": 12640768778.559998,
+      "n": 149
     },
     {
       "coordenador": "BANCO VOTORANTIM S.A.",
       "volume": 10531363000.0,
       "n": 20
+    },
+    {
+      "coordenador": "BANCO SANTANDER (BRASIL) S.A.",
+      "volume": 8115000000.0,
+      "n": 6
     }
   ]
 }
