@@ -1,13 +1,13 @@
 {
-  "novas_30d": 165,
-  "volume_30d": 20158853476.869995,
-  "ativas_12m": 891,
+  "novas_30d": 163,
+  "volume_30d": 20038538476.869995,
+  "ativas_12m": 890,
   "total_ano": 2167,
   "por_tipo": [
     {
       "tipo_fundo": "FIDC",
-      "n": 1424,
-      "volume": 142762028962.5
+      "n": 1410,
+      "volume": 142243056102.30002
     },
     {
       "tipo_fundo": "FII",
@@ -21,15 +21,15 @@
     },
     {
       "tipo_fundo": "FIDC NP",
-      "n": 219,
-      "volume": 10591577927.49
+      "n": 218,
+      "volume": 10543577927.49
     }
   ],
   "por_mes": [
     {
       "mes": "2025-12",
-      "n": 194,
-      "volume": 19924881020.090004
+      "n": 179,
+      "volume": 19357908159.890003
     },
     {
       "mes": "2026-01",
@@ -95,23 +95,23 @@
   "por_tipo_60d": [
     {
       "tipo_ativo": "Cotas de FIDC",
-      "volume": 21620910987.250004,
-      "n": 254
+      "volume": 21330910987.250004,
+      "n": 249
     },
     {
       "tipo_ativo": "Debêntures",
-      "volume": 21600123661.0,
-      "n": 62
+      "volume": 20938313661.0,
+      "n": 59
     },
     {
       "tipo_ativo": "Cotas de FII",
-      "volume": 18014985260.55,
-      "n": 67
+      "volume": 17945889260.55,
+      "n": 66
     },
     {
       "tipo_ativo": "Cotas de FIF",
-      "volume": 8209369999.97,
-      "n": 33
+      "volume": 7876869999.97,
+      "n": 31
     },
     {
       "tipo_ativo": "Outros títulos de securitização",
@@ -120,8 +120,8 @@
     },
     {
       "tipo_ativo": "Notas Comerciais",
-      "volume": 7030761000.0,
-      "n": 37
+      "volume": 6980761000.0,
+      "n": 36
     },
     {
       "tipo_ativo": "Certificados de Recebíveis Imobiliários",
@@ -130,13 +130,13 @@
     },
     {
       "tipo_ativo": "Cotas de FIP",
-      "volume": 6504606072.33,
-      "n": 45
+      "volume": 6445106072.33,
+      "n": 42
     },
     {
       "tipo_ativo": "Cotas de FIAGRO",
-      "volume": 4815756500.0,
-      "n": 29
+      "volume": 4705756500.0,
+      "n": 27
     },
     {
       "tipo_ativo": "Certificados de Recebíveis",
@@ -147,11 +147,11 @@
   "por_status_12m": [
     {
       "status_cvm": "Oferta Encerrada",
-      "n": 2938
+      "n": 2909
     },
     {
       "status_cvm": "Registro Concedido",
-      "n": 1234
+      "n": 1233
     },
     {
       "status_cvm": "Aguardando Bookbuilding",
