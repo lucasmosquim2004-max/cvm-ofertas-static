@@ -1,6 +1,6 @@
 {
-  "novas_30d": 163,
-  "volume_30d": 20038538476.869995,
+  "novas_30d": 157,
+  "volume_30d": 19632063477.509995,
   "ativas_12m": 890,
   "total_ano": 2167,
   "por_tipo": [
@@ -94,14 +94,14 @@
   ],
   "por_tipo_60d": [
     {
-      "tipo_ativo": "Cotas de FIDC",
-      "volume": 21330910987.250004,
-      "n": 249
+      "tipo_ativo": "Debêntures",
+      "volume": 19938313661.0,
+      "n": 57
     },
     {
-      "tipo_ativo": "Debêntures",
-      "volume": 20938313661.0,
-      "n": 59
+      "tipo_ativo": "Cotas de FIDC",
+      "volume": 19755134986.680004,
+      "n": 241
     },
     {
       "tipo_ativo": "Cotas de FII",
@@ -110,8 +110,8 @@
     },
     {
       "tipo_ativo": "Cotas de FIF",
-      "volume": 7876869999.97,
-      "n": 31
+      "volume": 7726869999.97,
+      "n": 30
     },
     {
       "tipo_ativo": "Outros títulos de securitização",
@@ -135,8 +135,8 @@
     },
     {
       "tipo_ativo": "Cotas de FIAGRO",
-      "volume": 4705756500.0,
-      "n": 27
+      "volume": 4605756500.0,
+      "n": 26
     },
     {
       "tipo_ativo": "Certificados de Recebíveis",
@@ -182,14 +182,14 @@
       "n": 3
     },
     {
-      "emissor_nome": "SELLER 3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO DE RESP LIMITADA",
-      "volume": 5500000000.0,
-      "n": 2
-    },
-    {
       "emissor_nome": "CLOUDWALK BELA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO",
       "volume": 5500000000.0,
       "n": 1
+    },
+    {
+      "emissor_nome": "SELLER 3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO DE RESP LIMITADA",
+      "volume": 5500000000.0,
+      "n": 2
     },
     {
       "emissor_nome": "FIDC SANTANDER  AUTO LOANS II SEGMENTO FINANCEIRO RESPONSABILIDADE LIMITADA",
