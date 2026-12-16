@@ -1,55 +1,55 @@
 {
-  "novas_30d": 168,
-  "volume_30d": 21238157635.59,
-  "ativas_12m": 894,
-  "total_ano": 2178,
+  "novas_30d": 177,
+  "volume_30d": 23128157635.589996,
+  "ativas_12m": 889,
+  "total_ano": 2187,
   "por_tipo": [
     {
       "tipo_fundo": "FIDC",
-      "n": 1415,
-      "volume": 142365556255.3
+      "n": 1411,
+      "volume": 142630742214.39
     },
     {
       "tipo_fundo": "FII",
-      "n": 487,
-      "volume": 155482736631.68002
+      "n": 482,
+      "volume": 152906716631.68002
     },
     {
       "tipo_fundo": "FIP",
-      "n": 236,
-      "volume": 40337398242.65
+      "n": 238,
+      "volume": 40547398242.65
     },
     {
       "tipo_fundo": "FIDC NP",
       "n": 219,
-      "volume": 11104971927.489998
+      "volume": 11109971927.490002
     }
   ],
   "por_mes": [
     {
       "mes": "2025-12",
-      "n": 179,
-      "volume": 19357908159.889996
+      "n": 163,
+      "volume": 15372074118.98
     },
     {
       "mes": "2026-01",
       "n": 143,
-      "volume": 17591418577.859997
+      "volume": 17591418577.86
     },
     {
       "mes": "2026-02",
       "n": 180,
-      "volume": 27011660654.600006
+      "volume": 27011660654.6
     },
     {
       "mes": "2026-03",
       "n": 216,
-      "volume": 27324132032.769993
+      "volume": 27324132032.77
     },
     {
       "mes": "2026-04",
       "n": 185,
-      "volume": 23229340145.609997
+      "volume": 23229340145.610004
     },
     {
       "mes": "2026-05",
@@ -64,79 +64,79 @@
     {
       "mes": "2026-07",
       "n": 201,
-      "volume": 29725325723.9
+      "volume": 29725325723.900005
     },
     {
       "mes": "2026-08",
       "n": 171,
-      "volume": 51084481457.820015
+      "volume": 51084481457.82
     },
     {
       "mes": "2026-09",
       "n": 203,
-      "volume": 36540289284.520004
+      "volume": 36540289284.52
     },
     {
       "mes": "2026-10",
       "n": 216,
-      "volume": 27674118659.79
+      "volume": 27674118659.789997
     },
     {
       "mes": "2026-11",
       "n": 163,
-      "volume": 18611906130.300003
+      "volume": 18611906130.299995
     },
     {
       "mes": "2026-12",
-      "n": 77,
-      "volume": 9438535611.68
+      "n": 86,
+      "volume": 11328535611.68
     }
   ],
   "por_tipo_60d": [
     {
       "tipo_ativo": "Cotas de FIDC",
-      "volume": 20249029139.680004,
-      "n": 245
+      "volume": 21187529139.680004,
+      "n": 239
     },
     {
       "tipo_ativo": "Debêntures",
-      "volume": 19180267661.0,
-      "n": 56
+      "volume": 20443267661.0,
+      "n": 62
     },
     {
       "tipo_ativo": "Cotas de FII",
-      "volume": 18816889265.63,
+      "volume": 18316889265.63,
       "n": 71
     },
     {
       "tipo_ativo": "Cotas de FIF",
-      "volume": 7765269999.97,
+      "volume": 7591369999.97,
       "n": 31
     },
     {
       "tipo_ativo": "Outros títulos de securitização",
       "volume": 7456584884.67,
-      "n": 19
+      "n": 20
     },
     {
       "tipo_ativo": "Notas Comerciais",
-      "volume": 7050761000.0,
-      "n": 40
-    },
-    {
-      "tipo_ativo": "Certificados de Recebíveis Imobiliários",
-      "volume": 6638899932.13,
-      "n": 86
+      "volume": 7216061000.0,
+      "n": 43
     },
     {
       "tipo_ativo": "Cotas de FIP",
-      "volume": 6478305890.379999,
+      "volume": 6481861390.379999,
       "n": 41
     },
     {
+      "tipo_ativo": "Certificados de Recebíveis Imobiliários",
+      "volume": 6033059932.13,
+      "n": 87
+    },
+    {
       "tipo_ativo": "Cotas de FIAGRO",
-      "volume": 4605756500.0,
-      "n": 27
+      "volume": 4725756500.0,
+      "n": 29
     },
     {
       "tipo_ativo": "Certificados de Recebíveis",
@@ -147,19 +147,19 @@
   "por_status_12m": [
     {
       "status_cvm": "Oferta Encerrada",
-      "n": 2923
+      "n": 2908
     },
     {
       "status_cvm": "Registro Concedido",
-      "n": 1238
+      "n": 1241
     },
     {
       "status_cvm": "Aguardando Bookbuilding",
-      "n": 35
+      "n": 37
     },
     {
       "status_cvm": "Registro Caducado",
-      "n": 25
+      "n": 24
     },
     {
       "status_cvm": "Oferta Revogada",
@@ -187,18 +187,18 @@
       "n": 1
     },
     {
-      "emissor_nome": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS  SANTANDER AUTO LOANS II SEGMENTO FINANCEIRO - RL",
+      "emissor_nome": "SELLER 3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO DE RESP LIMITADA",
+      "volume": 5500000000.0,
+      "n": 2
+    },
+    {
+      "emissor_nome": "FIDC SANTANDER  AUTO LOANS II SEGMENTO FINANCEIRO RESPONSABILIDADE LIMITADA",
       "volume": 5000000000.0,
       "n": 1
     },
     {
       "emissor_nome": "PATRIA CRÉDITO IMOBILIÁRIO ÍNDICE DE PREÇOS FII - RESPONSABILIDADE LIMITADA",
       "volume": 4001730701.19,
-      "n": 1
-    },
-    {
-      "emissor_nome": "SELLER 3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO DE RESP LIMITADA",
-      "volume": 4000000000.0,
       "n": 1
     },
     {
@@ -225,22 +225,22 @@
   "top_coordenadores": [
     {
       "coordenador": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-      "volume": 58816873764.32,
-      "n": 98
+      "volume": 58876873764.32,
+      "n": 99
     },
     {
       "coordenador": "XP INVESTIMENTOS CCTVM S.A.",
-      "volume": 55284446781.51,
-      "n": 109
+      "volume": 52213723780.1,
+      "n": 105
     },
     {
       "coordenador": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-      "volume": 25994499616.340004,
-      "n": 149
+      "volume": 25984499616.340004,
+      "n": 148
     },
     {
       "coordenador": "BANCO BRADESCO BBI S.A.",
-      "volume": 21285602609.4,
+      "volume": 22265602609.4,
       "n": 30
     },
     {
@@ -250,17 +250,17 @@
     },
     {
       "coordenador": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "volume": 17217674410.61,
-      "n": 311
+      "volume": 17262674410.609993,
+      "n": 313
     },
     {
       "coordenador": "BANCO DAYCOVAL S.A.",
-      "volume": 16784913271.87,
-      "n": 168
+      "volume": 16824913271.869999,
+      "n": 169
     },
     {
       "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 12698268931.56,
+      "volume": 13178268931.559998,
       "n": 151
     },
     {

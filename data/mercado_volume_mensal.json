@@ -1749,8 +1749,8 @@
     {
       "mes": "2026-12",
       "valor_mobiliario": "Certificados de Recebíveis Imobiliários",
-      "volume": 1074192715.8,
-      "n": 24
+      "volume": 1195622715.8,
+      "n": 27
     },
     {
       "mes": "2026-12",
@@ -1761,32 +1761,32 @@
     {
       "mes": "2026-12",
       "valor_mobiliario": "Cotas de FIAGRO",
-      "volume": 936062500.0,
-      "n": 7
-    },
-    {
-      "mes": "2026-12",
-      "valor_mobiliario": "Cotas de FIDC",
-      "volume": 3541267368.58,
-      "n": 58
-    },
-    {
-      "mes": "2026-12",
-      "valor_mobiliario": "Cotas de FIF",
-      "volume": 702100000.0,
+      "volume": 1056062500.0,
       "n": 9
     },
     {
       "mes": "2026-12",
+      "valor_mobiliario": "Cotas de FIDC",
+      "volume": 5171267368.58,
+      "n": 64
+    },
+    {
+      "mes": "2026-12",
+      "valor_mobiliario": "Cotas de FIF",
+      "volume": 1038200000.0,
+      "n": 10
+    },
+    {
+      "mes": "2026-12",
       "valor_mobiliario": "Cotas de FII",
-      "volume": 4794589475.27,
-      "n": 11
+      "volume": 4844589475.27,
+      "n": 12
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Cotas de FIP",
-      "volume": 1102678767.83,
-      "n": 8
+      "volume": 1312678767.83,
+      "n": 10
     },
     {
       "mes": "2026-12",
@@ -1797,20 +1797,20 @@
     {
       "mes": "2026-12",
       "valor_mobiliario": "Debêntures",
-      "volume": 4695418000.0,
-      "n": 20
+      "volume": 5958418000.0,
+      "n": 26
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Notas Comerciais",
-      "volume": 199000000.0,
-      "n": 13
+      "volume": 414300000.0,
+      "n": 17
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Outros títulos de securitização",
       "volume": 2254300000.0,
-      "n": 6
+      "n": 7
     }
   ]
 }
