@@ -1,28 +1,28 @@
 {
-  "novas_30d": 177,
-  "volume_30d": 23128157635.589996,
-  "ativas_12m": 889,
-  "total_ano": 2187,
+  "novas_30d": 185,
+  "volume_30d": 24703837641.199997,
+  "ativas_12m": 882,
+  "total_ano": 2195,
   "por_tipo": [
     {
       "tipo_fundo": "FIDC",
-      "n": 1411,
-      "volume": 142630742214.39
+      "n": 1412,
+      "volume": 143630742214.39
     },
     {
       "tipo_fundo": "FII",
-      "n": 482,
-      "volume": 152906716631.68002
+      "n": 488,
+      "volume": 153478896637.29004
     },
     {
       "tipo_fundo": "FIP",
       "n": 238,
-      "volume": 40547398242.65
+      "volume": 40547398242.649994
     },
     {
       "tipo_fundo": "FIDC NP",
-      "n": 219,
-      "volume": 11109971927.490002
+      "n": 220,
+      "volume": 11113471927.490002
     }
   ],
   "por_mes": [
@@ -88,40 +88,40 @@
     },
     {
       "mes": "2026-12",
-      "n": 86,
-      "volume": 11328535611.68
+      "n": 94,
+      "volume": 12904215617.289997
     }
   ],
   "por_tipo_60d": [
     {
-      "tipo_ativo": "Cotas de FIDC",
-      "volume": 21187529139.680004,
-      "n": 239
+      "tipo_ativo": "Debêntures",
+      "volume": 33367434661.0,
+      "n": 67
     },
     {
-      "tipo_ativo": "Debêntures",
-      "volume": 20443267661.0,
-      "n": 62
+      "tipo_ativo": "Cotas de FIDC",
+      "volume": 22191029139.680004,
+      "n": 241
     },
     {
       "tipo_ativo": "Cotas de FII",
-      "volume": 18316889265.63,
-      "n": 71
+      "volume": 18889069271.24,
+      "n": 77
     },
     {
       "tipo_ativo": "Cotas de FIF",
-      "volume": 7591369999.97,
-      "n": 31
+      "volume": 7611369999.97,
+      "n": 32
     },
     {
       "tipo_ativo": "Outros títulos de securitização",
-      "volume": 7456584884.67,
-      "n": 20
+      "volume": 7480584884.67,
+      "n": 22
     },
     {
       "tipo_ativo": "Notas Comerciais",
-      "volume": 7216061000.0,
-      "n": 43
+      "volume": 7395961000.0,
+      "n": 44
     },
     {
       "tipo_ativo": "Cotas de FIP",
@@ -130,32 +130,32 @@
     },
     {
       "tipo_ativo": "Certificados de Recebíveis Imobiliários",
-      "volume": 6033059932.13,
-      "n": 87
+      "volume": 6440119932.13,
+      "n": 90
     },
     {
       "tipo_ativo": "Cotas de FIAGRO",
-      "volume": 4725756500.0,
-      "n": 29
+      "volume": 4775756500.0,
+      "n": 30
     },
     {
-      "tipo_ativo": "Certificados de Recebíveis",
-      "volume": 842000000.0,
-      "n": 4
+      "tipo_ativo": "Certificados de Recebíveis do Agronegócio",
+      "volume": 2429600000.0,
+      "n": 17
     }
   ],
   "por_status_12m": [
     {
       "status_cvm": "Oferta Encerrada",
-      "n": 2908
+      "n": 2932
     },
     {
       "status_cvm": "Registro Concedido",
-      "n": 1241
+      "n": 1239
     },
     {
       "status_cvm": "Aguardando Bookbuilding",
-      "n": 37
+      "n": 41
     },
     {
       "status_cvm": "Registro Caducado",
@@ -230,8 +230,8 @@
     },
     {
       "coordenador": "XP INVESTIMENTOS CCTVM S.A.",
-      "volume": 52213723780.1,
-      "n": 105
+      "volume": 53213723780.09999,
+      "n": 106
     },
     {
       "coordenador": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
@@ -255,8 +255,8 @@
     },
     {
       "coordenador": "BANCO DAYCOVAL S.A.",
-      "volume": 16824913271.869999,
-      "n": 169
+      "volume": 17124913271.869999,
+      "n": 170
     },
     {
       "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
