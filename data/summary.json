@@ -1,35 +1,35 @@
 {
-  "novas_30d": 185,
-  "volume_30d": 24703837641.199997,
-  "ativas_12m": 882,
-  "total_ano": 2195,
+  "novas_30d": 184,
+  "volume_30d": 23814606213.54,
+  "ativas_12m": 885,
+  "total_ano": 2201,
   "por_tipo": [
     {
       "tipo_fundo": "FIDC",
-      "n": 1412,
-      "volume": 143630742214.39
+      "n": 1413,
+      "volume": 143386745881.91
     },
     {
       "tipo_fundo": "FII",
-      "n": 488,
-      "volume": 153478896637.29004
+      "n": 486,
+      "volume": 152950460697.29004
     },
     {
       "tipo_fundo": "FIP",
-      "n": 238,
-      "volume": 40547398242.649994
+      "n": 236,
+      "volume": 40467398242.65
     },
     {
       "tipo_fundo": "FIDC NP",
-      "n": 220,
-      "volume": 11113471927.490002
+      "n": 219,
+      "volume": 11103471927.420002
     }
   ],
   "por_mes": [
     {
       "mes": "2025-12",
-      "n": 163,
-      "volume": 15372074118.98
+      "n": 153,
+      "volume": 14380138173.21
     },
     {
       "mes": "2026-01",
@@ -88,25 +88,30 @@
     },
     {
       "mes": "2026-12",
-      "n": 94,
-      "volume": 12904215617.289997
+      "n": 100,
+      "volume": 13033719290.509996
     }
   ],
   "por_tipo_60d": [
     {
       "tipo_ativo": "Debêntures",
-      "volume": 33367434661.0,
-      "n": 67
+      "volume": 33487434661.0,
+      "n": 69
     },
     {
       "tipo_ativo": "Cotas de FIDC",
-      "volume": 22191029139.680004,
-      "n": 241
+      "volume": 22318532812.900005,
+      "n": 246
     },
     {
       "tipo_ativo": "Cotas de FII",
-      "volume": 18889069271.24,
-      "n": 77
+      "volume": 18891069271.24,
+      "n": 78
+    },
+    {
+      "tipo_ativo": "Notas Comerciais",
+      "volume": 8485799000.0,
+      "n": 47
     },
     {
       "tipo_ativo": "Cotas de FIF",
@@ -116,12 +121,12 @@
     {
       "tipo_ativo": "Outros títulos de securitização",
       "volume": 7480584884.67,
-      "n": 22
+      "n": 23
     },
     {
-      "tipo_ativo": "Notas Comerciais",
-      "volume": 7395961000.0,
-      "n": 44
+      "tipo_ativo": "Certificados de Recebíveis Imobiliários",
+      "volume": 6552929932.13,
+      "n": 94
     },
     {
       "tipo_ativo": "Cotas de FIP",
@@ -129,14 +134,9 @@
       "n": 41
     },
     {
-      "tipo_ativo": "Certificados de Recebíveis Imobiliários",
-      "volume": 6440119932.13,
-      "n": 90
-    },
-    {
       "tipo_ativo": "Cotas de FIAGRO",
-      "volume": 4775756500.0,
-      "n": 30
+      "volume": 4862756500.0,
+      "n": 34
     },
     {
       "tipo_ativo": "Certificados de Recebíveis do Agronegócio",
@@ -147,15 +147,15 @@
   "por_status_12m": [
     {
       "status_cvm": "Oferta Encerrada",
-      "n": 2932
+      "n": 2921
     },
     {
       "status_cvm": "Registro Concedido",
-      "n": 1239
+      "n": 1247
     },
     {
       "status_cvm": "Aguardando Bookbuilding",
-      "n": 41
+      "n": 44
     },
     {
       "status_cvm": "Registro Caducado",
@@ -182,14 +182,14 @@
       "n": 3
     },
     {
-      "emissor_nome": "CLOUDWALK BELA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO",
-      "volume": 5500000000.0,
-      "n": 1
-    },
-    {
       "emissor_nome": "SELLER 3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO DE RESP LIMITADA",
       "volume": 5500000000.0,
       "n": 2
+    },
+    {
+      "emissor_nome": "CLOUDWALK BELA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO",
+      "volume": 5500000000.0,
+      "n": 1
     },
     {
       "emissor_nome": "FIDC SANTANDER  AUTO LOANS II SEGMENTO FINANCEIRO RESPONSABILIDADE LIMITADA",
@@ -225,18 +225,18 @@
   "top_coordenadores": [
     {
       "coordenador": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-      "volume": 58876873764.32,
+      "volume": 58826873764.32,
       "n": 99
     },
     {
       "coordenador": "XP INVESTIMENTOS CCTVM S.A.",
-      "volume": 53213723780.09999,
-      "n": 106
+      "volume": 52913723780.09999,
+      "n": 105
     },
     {
       "coordenador": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-      "volume": 25984499616.340004,
-      "n": 148
+      "volume": 25754063676.340004,
+      "n": 146
     },
     {
       "coordenador": "BANCO BRADESCO BBI S.A.",

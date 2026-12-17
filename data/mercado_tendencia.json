@@ -4,7 +4,7 @@
       "ano": 2019,
       "tipo_fundo": "Cotas de FIDC",
       "n": 445,
-      "volume": 49239554668.95002,
+      "volume": 49239554668.95003,
       "ativas": 0
     },
     {
@@ -32,14 +32,14 @@
       "ano": 2020,
       "tipo_fundo": "Cotas de FII",
       "n": 249,
-      "volume": 25378991778.65001,
+      "volume": 25378991778.650013,
       "ativas": 0
     },
     {
       "ano": 2020,
       "tipo_fundo": "Cotas de FIP",
       "n": 342,
-      "volume": 45597259642.970024,
+      "volume": 45597259642.97002,
       "ativas": 0
     },
     {
@@ -67,21 +67,21 @@
       "ano": 2022,
       "tipo_fundo": "Cotas de FIDC",
       "n": 1193,
-      "volume": 72751943967.06999,
+      "volume": 72751943967.06996,
       "ativas": 0
     },
     {
       "ano": 2022,
       "tipo_fundo": "Cotas de FII",
       "n": 325,
-      "volume": 24386961737.72001,
+      "volume": 24386961737.720005,
       "ativas": 0
     },
     {
       "ano": 2022,
       "tipo_fundo": "Cotas de FIP",
       "n": 614,
-      "volume": 67289052917.279976,
+      "volume": 67289052917.27998,
       "ativas": 0
     },
     {
@@ -109,7 +109,7 @@
       "ano": 2024,
       "tipo_fundo": "Cotas de FIDC",
       "n": 1400,
-      "volume": 109291670124.22998,
+      "volume": 109291670124.23,
       "ativas": 0
     },
     {
@@ -130,7 +130,7 @@
       "ano": 2025,
       "tipo_fundo": "Cotas de FIDC",
       "n": 1713,
-      "volume": 131264554102.6101,
+      "volume": 131264554102.61009,
       "ativas": 0
     },
     {
@@ -150,15 +150,15 @@
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FIDC",
-      "n": 1520,
-      "volume": 147852722250.30997,
+      "n": 1525,
+      "volume": 147980225923.52997,
       "ativas": 0
     },
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FII",
-      "n": 453,
-      "volume": 146552724544.06006,
+      "n": 454,
+      "volume": 146554724544.06006,
       "ativas": 0
     },
     {
@@ -173,20 +173,20 @@
     {
       "mes": "2025-12",
       "tipo_fundo": "Cotas de FIDC",
-      "n": 112,
-      "volume": 6891491891.57
+      "n": 107,
+      "volume": 6509991885.8
     },
     {
       "mes": "2025-12",
       "tipo_fundo": "Cotas de FII",
-      "n": 35,
-      "volume": 6926172093.23
+      "n": 32,
+      "volume": 6395736153.23
     },
     {
       "mes": "2025-12",
       "tipo_fundo": "Cotas de FIP",
-      "n": 16,
-      "volume": 1554410134.18
+      "n": 14,
+      "volume": 1474410134.18
     },
     {
       "mes": "2026-01",
@@ -258,13 +258,13 @@
       "mes": "2026-04",
       "tipo_fundo": "Cotas de FIP",
       "n": 23,
-      "volume": 3114369255.7799997
+      "volume": 3114369255.78
     },
     {
       "mes": "2026-05",
       "tipo_fundo": "Cotas de FIDC",
       "n": 150,
-      "volume": 9438973516.87
+      "volume": 9438973516.870003
     },
     {
       "mes": "2026-05",
@@ -342,7 +342,7 @@
       "mes": "2026-09",
       "tipo_fundo": "Cotas de FII",
       "n": 51,
-      "volume": 17459282717.47
+      "volume": 17459282717.469997
     },
     {
       "mes": "2026-09",
@@ -389,14 +389,14 @@
     {
       "mes": "2026-12",
       "tipo_fundo": "Cotas de FIDC",
-      "n": 66,
-      "volume": 6174767368.58
+      "n": 71,
+      "volume": 6302271041.799999
     },
     {
       "mes": "2026-12",
       "tipo_fundo": "Cotas de FII",
-      "n": 18,
-      "volume": 5416769480.88
+      "n": 19,
+      "volume": 5418769480.88
     },
     {
       "mes": "2026-12",
@@ -535,14 +535,14 @@
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FIDC",
-      "ticket_medio": 97.59,
-      "n": 1515
+      "ticket_medio": 97.42,
+      "n": 1519
     },
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FII",
-      "ticket_medio": 324.23,
-      "n": 452
+      "ticket_medio": 323.52,
+      "n": 453
     },
     {
       "ano": 2026,

@@ -4,7 +4,7 @@
       "ano": 2019,
       "tipo_fundo": "Cotas de FIDC",
       "n": 445,
-      "volume": 49239554668.95002,
+      "volume": 49239554668.95003,
       "ativas": 0
     },
     {
@@ -32,14 +32,14 @@
       "ano": 2020,
       "tipo_fundo": "Cotas de FII",
       "n": 249,
-      "volume": 25378991778.65001,
+      "volume": 25378991778.650013,
       "ativas": 0
     },
     {
       "ano": 2020,
       "tipo_fundo": "Cotas de FIP",
       "n": 342,
-      "volume": 45597259642.970024,
+      "volume": 45597259642.97002,
       "ativas": 0
     },
     {
@@ -67,21 +67,21 @@
       "ano": 2022,
       "tipo_fundo": "Cotas de FIDC",
       "n": 1193,
-      "volume": 72751943967.06999,
+      "volume": 72751943967.06996,
       "ativas": 0
     },
     {
       "ano": 2022,
       "tipo_fundo": "Cotas de FII",
       "n": 325,
-      "volume": 24386961737.72001,
+      "volume": 24386961737.720005,
       "ativas": 0
     },
     {
       "ano": 2022,
       "tipo_fundo": "Cotas de FIP",
       "n": 614,
-      "volume": 67289052917.279976,
+      "volume": 67289052917.27998,
       "ativas": 0
     },
     {
@@ -109,7 +109,7 @@
       "ano": 2024,
       "tipo_fundo": "Cotas de FIDC",
       "n": 1400,
-      "volume": 109291670124.22998,
+      "volume": 109291670124.23,
       "ativas": 19
     },
     {
@@ -130,7 +130,7 @@
       "ano": 2025,
       "tipo_fundo": "Cotas de FIDC",
       "n": 1713,
-      "volume": 131264554102.6101,
+      "volume": 131264554102.61009,
       "ativas": 92
     },
     {
@@ -150,15 +150,15 @@
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FIDC",
-      "n": 1520,
-      "volume": 147852722250.30997,
-      "ativas": 653
+      "n": 1525,
+      "volume": 147980225923.52997,
+      "ativas": 657
     },
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FII",
-      "n": 453,
-      "volume": 146552724544.06006,
+      "n": 454,
+      "volume": 146554724544.06006,
       "ativas": 136
     },
     {
@@ -166,19 +166,19 @@
       "tipo_fundo": "Cotas de FIP",
       "n": 222,
       "volume": 38992988108.46999,
-      "ativas": 84
+      "ativas": 83
     }
   ],
   "data_base": "12/2026",
   "kpis": {
-    "total_ano": 2195,
-    "volume_ano": 333398434902.83997,
-    "ytd_atual_n": 2195,
-    "ytd_anterior_n": 2287,
-    "ytd_atual_vol": 333398434902.8399,
-    "ytd_anterior_vol": 267883550110.61,
-    "ytd_yoy_n": -4.0,
-    "ytd_yoy_vol": 24.5,
-    "ativas_total": 1078
+    "total_ano": 2201,
+    "volume_ano": 333527938576.06,
+    "ytd_atual_n": 2201,
+    "ytd_anterior_n": 2302,
+    "ytd_atual_vol": 333527938576.05994,
+    "ytd_anterior_vol": 269908028676.60992,
+    "ytd_yoy_n": -4.4,
+    "ytd_yoy_vol": 23.6,
+    "ativas_total": 1081
   }
 }
