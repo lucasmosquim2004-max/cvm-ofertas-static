@@ -25,7 +25,7 @@
       "ano": 2020,
       "tipo_fundo": "Cotas de FIDC",
       "n": 621,
-      "volume": 47640156194.62,
+      "volume": 47640156194.62001,
       "ativas": 0
     },
     {
@@ -53,7 +53,7 @@
       "ano": 2021,
       "tipo_fundo": "Cotas de FII",
       "n": 319,
-      "volume": 31531954371.880005,
+      "volume": 31531954371.88001,
       "ativas": 0
     },
     {
@@ -150,35 +150,35 @@
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FIDC",
-      "n": 1525,
-      "volume": 147980225923.52997,
-      "ativas": 657
+      "n": 1536,
+      "volume": 150045201217.53,
+      "ativas": 660
     },
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FII",
-      "n": 454,
-      "volume": 146554724544.06006,
-      "ativas": 136
+      "n": 461,
+      "volume": 148272278544.06006,
+      "ativas": 143
     },
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FIP",
-      "n": 222,
-      "volume": 38992988108.46999,
+      "n": 223,
+      "volume": 39092988108.46999,
       "ativas": 83
     }
   ],
   "data_base": "12/2026",
   "kpis": {
-    "total_ano": 2201,
-    "volume_ano": 333527938576.06,
-    "ytd_atual_n": 2201,
-    "ytd_anterior_n": 2302,
-    "ytd_atual_vol": 333527938576.05994,
-    "ytd_anterior_vol": 269908028676.60992,
-    "ytd_yoy_n": -4.4,
-    "ytd_yoy_vol": 23.6,
-    "ativas_total": 1081
+    "total_ano": 2220,
+    "volume_ano": 337410467870.06006,
+    "ytd_atual_n": 2220,
+    "ytd_anterior_n": 2317,
+    "ytd_atual_vol": 337410467870.06,
+    "ytd_anterior_vol": 270667346217.58994,
+    "ytd_yoy_n": -4.2,
+    "ytd_yoy_vol": 24.7,
+    "ativas_total": 1091
   }
 }

@@ -1725,7 +1725,7 @@
     {
       "mes": "2026-11",
       "valor_mobiliario": "Debêntures",
-      "volume": 8415353161.0,
+      "volume": 9615353161.0,
       "n": 25
     },
     {
@@ -1755,8 +1755,8 @@
     {
       "mes": "2026-12",
       "valor_mobiliario": "Certificados de Recebíveis Imobiliários",
-      "volume": 1715492715.8,
-      "n": 34
+      "volume": 2262924706.8,
+      "n": 40
     },
     {
       "mes": "2026-12",
@@ -1767,56 +1767,56 @@
     {
       "mes": "2026-12",
       "valor_mobiliario": "Cotas de FIAGRO",
-      "volume": 1193062500.0,
-      "n": 14
+      "volume": 1238062500.0,
+      "n": 16
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Cotas de FIDC",
-      "volume": 6302271041.799999,
-      "n": 71
+      "volume": 8367246335.799999,
+      "n": 82
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Cotas de FIF",
-      "volume": 1058200000.0,
-      "n": 11
+      "volume": 1408200000.0,
+      "n": 12
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Cotas de FII",
-      "volume": 5418769480.88,
-      "n": 19
+      "volume": 7136323480.88,
+      "n": 26
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Cotas de FIP",
-      "volume": 1312678767.83,
-      "n": 10
+      "volume": 1412678767.83,
+      "n": 11
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Cédula de Produto Rural Financeira",
       "volume": 0.0,
-      "n": 1
+      "n": 2
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Debêntures",
-      "volume": 18552585000.0,
-      "n": 33
+      "volume": 18955585000.0,
+      "n": 37
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Notas Comerciais",
-      "volume": 1684038000.0,
-      "n": 21
+      "volume": 1796038000.0,
+      "n": 22
     },
     {
       "mes": "2026-12",
       "valor_mobiliario": "Outros títulos de securitização",
-      "volume": 2278300000.0,
-      "n": 10
+      "volume": 2438300000.0,
+      "n": 11
     }
   ]
 }
