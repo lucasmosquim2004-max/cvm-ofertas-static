@@ -1,35 +1,35 @@
 {
-  "novas_30d": 194,
-  "volume_30d": 25309619507.48,
+  "novas_30d": 187,
+  "volume_30d": 24931619507.460003,
   "ativas_12m": 895,
   "total_ano": 2220,
   "por_tipo": [
     {
       "tipo_fundo": "FIDC",
-      "n": 1413,
-      "volume": 144147842209.91
+      "n": 1404,
+      "volume": 143894092064.77
     },
     {
       "tipo_fundo": "FII",
-      "n": 489,
-      "volume": 153947415097.29004
+      "n": 486,
+      "volume": 153714847701.45004
     },
     {
       "tipo_fundo": "FIP",
-      "n": 237,
-      "volume": 40567398242.65
+      "n": 235,
+      "volume": 40314398242.65
     },
     {
       "tipo_fundo": "FIDC NP",
-      "n": 219,
-      "volume": 11103471927.420002
+      "n": 218,
+      "volume": 11083471927.420002
     }
   ],
   "por_mes": [
     {
       "mes": "2025-12",
-      "n": 138,
-      "volume": 12355659607.21
+      "n": 123,
+      "volume": 11596342066.23
     },
     {
       "mes": "2026-01",
@@ -95,23 +95,23 @@
   "por_tipo_60d": [
     {
       "tipo_ativo": "Debêntures",
-      "volume": 35090434661.0,
-      "n": 73
+      "volume": 34090434661.0,
+      "n": 72
     },
     {
       "tipo_ativo": "Cotas de FIDC",
-      "volume": 24383508106.900005,
-      "n": 257
+      "volume": 23605508106.870007,
+      "n": 244
     },
     {
       "tipo_ativo": "Cotas de FII",
-      "volume": 20608623271.24,
-      "n": 85
+      "volume": 19408623271.240005,
+      "n": 83
     },
     {
       "tipo_ativo": "Notas Comerciais",
-      "volume": 8597799000.0,
-      "n": 48
+      "volume": 8569588000.0,
+      "n": 47
     },
     {
       "tipo_ativo": "Cotas de FIF",
@@ -125,8 +125,8 @@
     },
     {
       "tipo_ativo": "Certificados de Recebíveis Imobiliários",
-      "volume": 7100361923.13,
-      "n": 100
+      "volume": 7068361923.13,
+      "n": 99
     },
     {
       "tipo_ativo": "Cotas de FIP",
@@ -147,7 +147,7 @@
   "por_status_12m": [
     {
       "status_cvm": "Oferta Encerrada",
-      "n": 2908
+      "n": 2868
     },
     {
       "status_cvm": "Registro Concedido",
@@ -182,14 +182,14 @@
       "n": 3
     },
     {
-      "emissor_nome": "CLOUDWALK BELA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO",
-      "volume": 5500000000.0,
-      "n": 1
-    },
-    {
       "emissor_nome": "SELLER 3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO DE RESP LIMITADA",
       "volume": 5500000000.0,
       "n": 2
+    },
+    {
+      "emissor_nome": "CLOUDWALK BELA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO",
+      "volume": 5500000000.0,
+      "n": 1
     },
     {
       "emissor_nome": "FIDC SANTANDER  AUTO LOANS II SEGMENTO FINANCEIRO RESPONSABILIDADE LIMITADA",
@@ -235,8 +235,8 @@
     },
     {
       "coordenador": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-      "volume": 26442463676.340004,
-      "n": 146
+      "volume": 26432963676.340004,
+      "n": 145
     },
     {
       "coordenador": "BANCO BRADESCO BBI S.A.",
