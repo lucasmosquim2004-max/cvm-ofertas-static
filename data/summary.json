@@ -1,35 +1,35 @@
 {
-  "novas_30d": 194,
-  "volume_30d": 23973419288.610004,
-  "ativas_12m": 900,
-  "total_ano": 2243,
+  "novas_30d": 201,
+  "volume_30d": 25091919288.610004,
+  "ativas_12m": 892,
+  "total_ano": 2250,
   "por_tipo": [
     {
       "tipo_fundo": "FIDC",
-      "n": 1404,
-      "volume": 144054738731.77
+      "n": 1395,
+      "volume": 144478930214.63998
     },
     {
       "tipo_fundo": "FII",
-      "n": 487,
-      "volume": 152921966706.27002
+      "n": 479,
+      "volume": 151154131057.07007
     },
     {
       "tipo_fundo": "FIP",
       "n": 237,
-      "volume": 40333898243.810005
+      "volume": 40375398243.810005
     },
     {
       "tipo_fundo": "FIDC NP",
-      "n": 218,
-      "volume": 11083471927.360003
+      "n": 215,
+      "volume": 10965471927.360003
     }
   ],
   "por_mes": [
     {
       "mes": "2025-12",
-      "n": 103,
-      "volume": 8323900457.98
+      "n": 76,
+      "volume": 5785256291.65
     },
     {
       "mes": "2026-01",
@@ -84,29 +84,29 @@
     {
       "mes": "2026-11",
       "n": 163,
-      "volume": 18611906130.299995
+      "volume": 18911906130.299995
     },
     {
       "mes": "2026-12",
-      "n": 142,
-      "volume": 19575955865.68
+      "n": 149,
+      "volume": 20394455865.680004
     }
   ],
   "por_tipo_60d": [
     {
       "tipo_ativo": "Debêntures",
-      "volume": 37017554359.0,
+      "volume": 44310554359.0,
       "n": 75
     },
     {
       "tipo_ativo": "Cotas de FIDC",
-      "volume": 20121452474.31,
-      "n": 235
+      "volume": 21101952474.22,
+      "n": 237
     },
     {
       "tipo_ativo": "Cotas de FII",
-      "volume": 17158802884.250002,
-      "n": 83
+      "volume": 17060193283.37,
+      "n": 82
     },
     {
       "tipo_ativo": "Outros títulos de securitização",
@@ -114,14 +114,9 @@
       "n": 26
     },
     {
-      "tipo_ativo": "Notas Comerciais",
-      "volume": 8948588000.0,
-      "n": 47
-    },
-    {
       "tipo_ativo": "Certificados de Recebíveis Imobiliários",
-      "volume": 8048904919.129999,
-      "n": 110
+      "volume": 8751375919.13,
+      "n": 117
     },
     {
       "tipo_ativo": "Cotas de FIF",
@@ -129,33 +124,38 @@
       "n": 33
     },
     {
+      "tipo_ativo": "Notas Comerciais",
+      "volume": 7493588000.0,
+      "n": 45
+    },
+    {
       "tipo_ativo": "Cotas de FIP",
-      "volume": 6299361846.539999,
+      "volume": 6349361846.539999,
       "n": 42
     },
     {
-      "tipo_ativo": "Cotas de FIAGRO",
-      "volume": 5943756504.73,
-      "n": 38
+      "tipo_ativo": "Certificados de Recebíveis do Agronegócio",
+      "volume": 5606100000.0,
+      "n": 23
     },
     {
-      "tipo_ativo": "Certificados de Recebíveis do Agronegócio",
-      "volume": 4682100000.0,
-      "n": 22
+      "tipo_ativo": "Cotas de FIAGRO",
+      "volume": 5346562504.73,
+      "n": 37
     }
   ],
   "por_status_12m": [
     {
       "status_cvm": "Oferta Encerrada",
-      "n": 2875
+      "n": 2860
     },
     {
       "status_cvm": "Registro Concedido",
-      "n": 1291
+      "n": 1284
     },
     {
       "status_cvm": "Aguardando Bookbuilding",
-      "n": 41
+      "n": 35
     },
     {
       "status_cvm": "Registro Caducado",
@@ -163,7 +163,7 @@
     },
     {
       "status_cvm": "Oferta Revogada",
-      "n": 23
+      "n": 22
     },
     {
       "status_cvm": "Requerimento Expirado",
@@ -182,14 +182,14 @@
       "n": 3
     },
     {
-      "emissor_nome": "SELLER 3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO DE RESP LIMITADA",
-      "volume": 5500000000.0,
-      "n": 2
-    },
-    {
       "emissor_nome": "CLOUDWALK BELA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO",
       "volume": 5500000000.0,
       "n": 1
+    },
+    {
+      "emissor_nome": "SELLER 3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO DE RESP LIMITADA",
+      "volume": 5500000000.0,
+      "n": 2
     },
     {
       "emissor_nome": "FIDC SANTANDER  AUTO LOANS II SEGMENTO FINANCEIRO RESPONSABILIDADE LIMITADA",
@@ -226,22 +226,22 @@
     {
       "coordenador": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
       "volume": 61238595725.31999,
-      "n": 107
+      "n": 108
     },
     {
       "coordenador": "XP INVESTIMENTOS CCTVM S.A.",
-      "volume": 53393723780.09999,
-      "n": 106
+      "volume": 52598723780.09999,
+      "n": 105
     },
     {
       "coordenador": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-      "volume": 26431963676.340004,
-      "n": 144
+      "volume": 26400741729.540005,
+      "n": 143
     },
     {
       "coordenador": "BANCO BRADESCO BBI S.A.",
-      "volume": 22040602609.4,
-      "n": 29
+      "volume": 22340602609.4,
+      "n": 30
     },
     {
       "coordenador": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
@@ -250,8 +250,8 @@
     },
     {
       "coordenador": "BANCO DAYCOVAL S.A.",
-      "volume": 17150413271.869999,
-      "n": 171
+      "volume": 17002414726.570002,
+      "n": 168
     },
     {
       "coordenador": "BTG PACTUAL INVESTMENT BANKING LTDA.",
@@ -260,8 +260,8 @@
     },
     {
       "coordenador": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "volume": 13056268931.559998,
-      "n": 149
+      "volume": 12996268931.559998,
+      "n": 147
     },
     {
       "coordenador": "BANCO VOTORANTIM S.A.",
