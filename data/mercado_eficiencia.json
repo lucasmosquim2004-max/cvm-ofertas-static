@@ -20,17 +20,17 @@
       "tipo_fundo": "Cotas de FIDC",
       "rito": "Automático",
       "ano": 2025,
-      "total": 1712,
-      "encerradas": 1620,
+      "total": 1713,
+      "encerradas": 1621,
       "dias_medio_captacao": 142.1
     },
     {
       "tipo_fundo": "Cotas de FIDC",
       "rito": "Automático",
       "ano": 2026,
-      "total": 1554,
-      "encerradas": 895,
-      "dias_medio_captacao": 119.8
+      "total": 1569,
+      "encerradas": 907,
+      "dias_medio_captacao": 120.2
     },
     {
       "tipo_fundo": "Cotas de FIDC",
@@ -172,9 +172,9 @@
       "tipo_fundo": "Cotas de FII",
       "rito": "Automático",
       "ano": 2026,
-      "total": 470,
-      "encerradas": 321,
-      "dias_medio_captacao": 77.8
+      "total": 472,
+      "encerradas": 326,
+      "dias_medio_captacao": 77.9
     },
     {
       "tipo_fundo": "Cotas de FII",
@@ -284,9 +284,9 @@
       "tipo_fundo": "Cotas de FIP",
       "rito": "Automático",
       "ano": 2026,
-      "total": 226,
-      "encerradas": 145,
-      "dias_medio_captacao": 99.4
+      "total": 228,
+      "encerradas": 146,
+      "dias_medio_captacao": 98.8
     },
     {
       "tipo_fundo": "Cotas de FIP",
@@ -404,18 +404,18 @@
   "ticket_atual": [
     {
       "tipo_fundo": "Cotas de FII",
-      "ticket_medio": 319.61,
-      "n": 466
+      "ticket_medio": 319.94,
+      "n": 470
     },
     {
       "tipo_fundo": "Cotas de FIP",
-      "ticket_medio": 173.33,
-      "n": 226
+      "ticket_medio": 172.75,
+      "n": 228
     },
     {
       "tipo_fundo": "Cotas de FIDC",
-      "ticket_medio": 99.14,
-      "n": 1544
+      "ticket_medio": 98.67,
+      "n": 1558
     }
   ]
 }

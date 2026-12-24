@@ -32,7 +32,7 @@
       "ano": 2020,
       "tipo_fundo": "Cotas de FII",
       "n": 249,
-      "volume": 25378991778.650013,
+      "volume": 25378991778.65001,
       "ativas": 0
     },
     {
@@ -53,14 +53,14 @@
       "ano": 2021,
       "tipo_fundo": "Cotas de FII",
       "n": 319,
-      "volume": 31531954371.88001,
+      "volume": 31531954371.880005,
       "ativas": 0
     },
     {
       "ano": 2021,
       "tipo_fundo": "Cotas de FIP",
       "n": 538,
-      "volume": 91475796089.43999,
+      "volume": 91475796089.43997,
       "ativas": 0
     },
     {
@@ -74,7 +74,7 @@
       "ano": 2022,
       "tipo_fundo": "Cotas de FII",
       "n": 325,
-      "volume": 24386961737.720005,
+      "volume": 24386961737.72001,
       "ativas": 0
     },
     {
@@ -129,8 +129,8 @@
     {
       "ano": 2025,
       "tipo_fundo": "Cotas de FIDC",
-      "n": 1712,
-      "volume": 130764554102.61009,
+      "n": 1713,
+      "volume": 131477054102.61009,
       "ativas": 92
     },
     {
@@ -150,35 +150,35 @@
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FIDC",
-      "n": 1554,
-      "volume": 153079767884.52994,
-      "ativas": 659
+      "n": 1569,
+      "volume": 153734768421.72992,
+      "ativas": 662
     },
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FII",
-      "n": 470,
-      "volume": 148936419157.07007,
-      "ativas": 149
+      "n": 472,
+      "volume": 150373419157.07004,
+      "ativas": 146
     },
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FIP",
-      "n": 226,
-      "volume": 39172488109.63,
-      "ativas": 81
+      "n": 228,
+      "volume": 39387488109.659996,
+      "ativas": 82
     }
   ],
   "data_base": "12/2026",
   "kpis": {
-    "total_ano": 2250,
-    "volume_ano": 341188675151.23,
-    "ytd_atual_n": 2250,
-    "ytd_anterior_n": 2389,
-    "ytd_atual_vol": 341188675151.23,
-    "ytd_anterior_vol": 279514053126.35,
-    "ytd_yoy_n": -5.8,
-    "ytd_yoy_vol": 22.1,
-    "ativas_total": 1094
+    "total_ano": 2269,
+    "volume_ano": 343495675688.4599,
+    "ytd_atual_n": 2269,
+    "ytd_anterior_n": 2397,
+    "ytd_atual_vol": 343495675688.45996,
+    "ytd_anterior_vol": 279894052039.71,
+    "ytd_yoy_n": -5.3,
+    "ytd_yoy_vol": 22.7,
+    "ativas_total": 1095
   }
 }
