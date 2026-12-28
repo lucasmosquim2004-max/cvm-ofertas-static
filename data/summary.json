@@ -1,7 +1,7 @@
 {
-  "novas_30d": 189,
-  "volume_30d": 24602954642.860004,
-  "ativas_12m": 887,
+  "novas_30d": 182,
+  "volume_30d": 24196954642.910004,
+  "ativas_12m": 886,
   "total_ano": 2274,
   "por_tipo": [
     {
@@ -100,13 +100,13 @@
     },
     {
       "tipo_ativo": "Cotas de FIDC",
-      "volume": 21568392864.100002,
-      "n": 243
+      "volume": 21217363901.65,
+      "n": 236
     },
     {
       "tipo_ativo": "Cotas de FII",
-      "volume": 18496393283.370003,
-      "n": 83
+      "volume": 16216393283.369999,
+      "n": 81
     },
     {
       "tipo_ativo": "Outros títulos de securitização",
@@ -115,28 +115,28 @@
     },
     {
       "tipo_ativo": "Certificados de Recebíveis Imobiliários",
-      "volume": 11332837927.13,
-      "n": 138
+      "volume": 11082107927.13,
+      "n": 134
     },
     {
       "tipo_ativo": "Cotas de FIF",
-      "volume": 8416151999.97,
-      "n": 36
+      "volume": 8341151999.97,
+      "n": 34
     },
     {
       "tipo_ativo": "Notas Comerciais",
-      "volume": 7498588000.0,
-      "n": 43
-    },
-    {
-      "tipo_ativo": "Cotas de FIP",
-      "volume": 6416361846.569999,
+      "volume": 7418588000.0,
       "n": 42
     },
     {
+      "tipo_ativo": "Cotas de FIP",
+      "volume": 6311361846.569999,
+      "n": 40
+    },
+    {
       "tipo_ativo": "Certificados de Recebíveis do Agronegócio",
-      "volume": 5678100000.0,
-      "n": 22
+      "volume": 5618100000.0,
+      "n": 21
     },
     {
       "tipo_ativo": "Cotas de FIAGRO",
@@ -151,7 +151,7 @@
     },
     {
       "status_cvm": "Registro Concedido",
-      "n": 1305
+      "n": 1304
     },
     {
       "status_cvm": "Oferta Revogada",
@@ -159,7 +159,7 @@
     },
     {
       "status_cvm": "Registro Caducado",
-      "n": 21
+      "n": 22
     },
     {
       "status_cvm": "Aguardando Bookbuilding",
