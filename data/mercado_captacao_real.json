@@ -1,6 +1,6 @@
 {
   "disponivel": true,
-  "total_cvm": 15176,
+  "total_cvm": 15188,
   "total_processadas": 0,
   "cobertura_anbima": 0,
   "status_breakdown": [],
@@ -64,23 +64,23 @@
     {
       "ano": 2026,
       "tipo_fundo": "Consolidado",
-      "n_ofertadas": 2274,
-      "n_encerradas": 1389,
-      "taxa_sucesso": 61.1
+      "n_ofertadas": 2283,
+      "n_encerradas": 1401,
+      "taxa_sucesso": 61.4
     },
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FIDC",
-      "n_ofertadas": 1572,
-      "n_encerradas": 915,
-      "taxa_sucesso": 58.2
+      "n_ofertadas": 1576,
+      "n_encerradas": 926,
+      "taxa_sucesso": 58.8
     },
     {
       "ano": 2026,
       "tipo_fundo": "Cotas de FII",
-      "n_ofertadas": 474,
-      "n_encerradas": 327,
-      "taxa_sucesso": 69.0
+      "n_ofertadas": 479,
+      "n_encerradas": 328,
+      "taxa_sucesso": 68.5
     },
     {
       "ano": 2026,
@@ -93,11 +93,11 @@
   "por_classe": [
     {
       "tipo_fundo": "Cotas de FIDC",
-      "n_ofertas": 9564,
-      "n_encerradas": 8775,
-      "n_ativas": 789,
+      "n_ofertas": 9568,
+      "n_encerradas": 8786,
+      "n_ativas": 782,
       "n_com_anbima": 0,
-      "total_ofertado": 770406340318.529,
+      "total_ofertado": 771293340318.639,
       "total_captado": 0.0,
       "taxa_media": 0.0,
       "taxa_mediana": 0.0
@@ -115,11 +115,11 @@
     },
     {
       "tipo_fundo": "Cotas de FII",
-      "n_ofertas": 2868,
-      "n_encerradas": 2685,
-      "n_ativas": 183,
+      "n_ofertas": 2873,
+      "n_encerradas": 2686,
+      "n_ativas": 187,
       "n_com_anbima": 0,
-      "total_ofertado": 503612353574.2999,
+      "total_ofertado": 505373275411.9199,
       "total_captado": 0.0,
       "taxa_media": 0.0,
       "taxa_mediana": 0.0
@@ -128,20 +128,20 @@
   "mensal": [
     {
       "mes": "2024-12",
-      "tipo_fundo": "Cotas de FIDC",
-      "ofertado": 857881590.0,
-      "captado": 0.0
-    },
-    {
-      "mes": "2024-12",
       "tipo_fundo": "Cotas de FIP",
-      "ofertado": 17182500.0,
+      "ofertado": 15982500.0,
       "captado": 0.0
     },
     {
       "mes": "2024-12",
       "tipo_fundo": "Cotas de FII",
       "ofertado": 227819000.0,
+      "captado": 0.0
+    },
+    {
+      "mes": "2024-12",
+      "tipo_fundo": "Cotas de FIDC",
+      "ofertado": 857881590.0,
       "captado": 0.0
     },
     {
@@ -152,26 +152,14 @@
     },
     {
       "mes": "2025-01",
-      "tipo_fundo": "Cotas de FII",
-      "ofertado": 4302721020.51,
-      "captado": 0.0
-    },
-    {
-      "mes": "2025-01",
       "tipo_fundo": "Cotas de FIP",
       "ofertado": 3608257405.16,
       "captado": 0.0
     },
     {
-      "mes": "2025-02",
+      "mes": "2025-01",
       "tipo_fundo": "Cotas de FII",
-      "ofertado": 2300403358.0099998,
-      "captado": 0.0
-    },
-    {
-      "mes": "2025-02",
-      "tipo_fundo": "Cotas de FIDC",
-      "ofertado": 8605724392.840002,
+      "ofertado": 4302721020.51,
       "captado": 0.0
     },
     {
@@ -181,9 +169,15 @@
       "captado": 0.0
     },
     {
-      "mes": "2025-03",
+      "mes": "2025-02",
       "tipo_fundo": "Cotas de FIDC",
-      "ofertado": 8680706172.939999,
+      "ofertado": 8605724392.840004,
+      "captado": 0.0
+    },
+    {
+      "mes": "2025-02",
+      "tipo_fundo": "Cotas de FII",
+      "ofertado": 2300403358.0099998,
       "captado": 0.0
     },
     {
@@ -199,9 +193,15 @@
       "captado": 0.0
     },
     {
+      "mes": "2025-03",
+      "tipo_fundo": "Cotas de FIDC",
+      "ofertado": 8680706172.939999,
+      "captado": 0.0
+    },
+    {
       "mes": "2025-04",
-      "tipo_fundo": "Cotas de FII",
-      "ofertado": 8120298646.969999,
+      "tipo_fundo": "Cotas de FIP",
+      "ofertado": 2331897297.23,
       "captado": 0.0
     },
     {
@@ -212,20 +212,20 @@
     },
     {
       "mes": "2025-04",
-      "tipo_fundo": "Cotas de FIP",
-      "ofertado": 2331897297.23,
-      "captado": 0.0
-    },
-    {
-      "mes": "2025-05",
       "tipo_fundo": "Cotas de FII",
-      "ofertado": 2893690216.29,
+      "ofertado": 8120298646.969999,
       "captado": 0.0
     },
     {
       "mes": "2025-05",
       "tipo_fundo": "Cotas de FIP",
       "ofertado": 3800337250.0,
+      "captado": 0.0
+    },
+    {
+      "mes": "2025-05",
+      "tipo_fundo": "Cotas de FII",
+      "ofertado": 2893690216.29,
       "captado": 0.0
     },
     {
@@ -254,6 +254,12 @@
     },
     {
       "mes": "2025-07",
+      "tipo_fundo": "Cotas de FIP",
+      "ofertado": 766722000.0,
+      "captado": 0.0
+    },
+    {
+      "mes": "2025-07",
       "tipo_fundo": "Cotas de FIDC",
       "ofertado": 7026954177.02,
       "captado": 0.0
@@ -265,9 +271,9 @@
       "captado": 0.0
     },
     {
-      "mes": "2025-07",
-      "tipo_fundo": "Cotas de FIP",
-      "ofertado": 766722000.0,
+      "mes": "2025-08",
+      "tipo_fundo": "Cotas de FIDC",
+      "ofertado": 7871182858.480001,
       "captado": 0.0
     },
     {
@@ -280,12 +286,6 @@
       "mes": "2025-08",
       "tipo_fundo": "Cotas de FIP",
       "ofertado": 4624849731.9,
-      "captado": 0.0
-    },
-    {
-      "mes": "2025-08",
-      "tipo_fundo": "Cotas de FIDC",
-      "ofertado": 7871182858.480001,
       "captado": 0.0
     },
     {
@@ -326,6 +326,12 @@
     },
     {
       "mes": "2025-11",
+      "tipo_fundo": "Cotas de FIDC",
+      "ofertado": 10933016061.529999,
+      "captado": 0.0
+    },
+    {
+      "mes": "2025-11",
       "tipo_fundo": "Cotas de FII",
       "ofertado": 17714912210.660004,
       "captado": 0.0
@@ -334,18 +340,6 @@
       "mes": "2025-11",
       "tipo_fundo": "Cotas de FIP",
       "ofertado": 3457386800.0,
-      "captado": 0.0
-    },
-    {
-      "mes": "2025-11",
-      "tipo_fundo": "Cotas de FIDC",
-      "ofertado": 10933016061.529999,
-      "captado": 0.0
-    },
-    {
-      "mes": "2025-12",
-      "tipo_fundo": "Cotas de FIP",
-      "ofertado": 3020707500.19,
       "captado": 0.0
     },
     {
@@ -361,9 +355,21 @@
       "captado": 0.0
     },
     {
+      "mes": "2025-12",
+      "tipo_fundo": "Cotas de FIP",
+      "ofertado": 3020707500.19,
+      "captado": 0.0
+    },
+    {
       "mes": "2026-01",
       "tipo_fundo": "Cotas de FIP",
       "ofertado": 2414681946.02,
+      "captado": 0.0
+    },
+    {
+      "mes": "2026-01",
+      "tipo_fundo": "Cotas de FII",
+      "ofertado": 6373260663.5,
       "captado": 0.0
     },
     {
@@ -373,9 +379,9 @@
       "captado": 0.0
     },
     {
-      "mes": "2026-01",
+      "mes": "2026-02",
       "tipo_fundo": "Cotas de FII",
-      "ofertado": 6373260663.5,
+      "ofertado": 5534555697.21,
       "captado": 0.0
     },
     {
@@ -391,12 +397,6 @@
       "captado": 0.0
     },
     {
-      "mes": "2026-02",
-      "tipo_fundo": "Cotas de FII",
-      "ofertado": 5534555697.21,
-      "captado": 0.0
-    },
-    {
       "mes": "2026-03",
       "tipo_fundo": "Cotas de FII",
       "ofertado": 12059439281.559996,
@@ -404,14 +404,14 @@
     },
     {
       "mes": "2026-03",
-      "tipo_fundo": "Cotas de FIDC",
-      "ofertado": 12443597808.639997,
+      "tipo_fundo": "Cotas de FIP",
+      "ofertado": 6366229860.01,
       "captado": 0.0
     },
     {
       "mes": "2026-03",
-      "tipo_fundo": "Cotas de FIP",
-      "ofertado": 6366229860.01,
+      "tipo_fundo": "Cotas de FIDC",
+      "ofertado": 12443597808.639997,
       "captado": 0.0
     },
     {
@@ -422,20 +422,14 @@
     },
     {
       "mes": "2026-04",
-      "tipo_fundo": "Cotas de FII",
-      "ofertado": 8448070072.04,
-      "captado": 0.0
-    },
-    {
-      "mes": "2026-04",
       "tipo_fundo": "Cotas de FIP",
       "ofertado": 2969810109.73,
       "captado": 0.0
     },
     {
-      "mes": "2026-05",
+      "mes": "2026-04",
       "tipo_fundo": "Cotas de FII",
-      "ofertado": 8205979799.91,
+      "ofertado": 8448070072.04,
       "captado": 0.0
     },
     {
@@ -448,6 +442,12 @@
       "mes": "2026-05",
       "tipo_fundo": "Cotas de FIP",
       "ofertado": 7841135000.03,
+      "captado": 0.0
+    },
+    {
+      "mes": "2026-05",
+      "tipo_fundo": "Cotas de FII",
+      "ofertado": 8205979799.91,
       "captado": 0.0
     },
     {
@@ -506,14 +506,14 @@
     },
     {
       "mes": "2026-09",
-      "tipo_fundo": "Cotas de FII",
-      "ofertado": 23057556260.789997,
+      "tipo_fundo": "Cotas de FIP",
+      "ofertado": 3459343848.7300005,
       "captado": 0.0
     },
     {
       "mes": "2026-09",
-      "tipo_fundo": "Cotas de FIP",
-      "ofertado": 3459343848.7300005,
+      "tipo_fundo": "Cotas de FII",
+      "ofertado": 23057556260.789997,
       "captado": 0.0
     },
     {
@@ -524,8 +524,8 @@
     },
     {
       "mes": "2026-10",
-      "tipo_fundo": "Cotas de FIDC",
-      "ofertado": 17344336162.260002,
+      "tipo_fundo": "Cotas de FIP",
+      "ofertado": 2702774567.0099998,
       "captado": 0.0
     },
     {
@@ -536,8 +536,8 @@
     },
     {
       "mes": "2026-10",
-      "tipo_fundo": "Cotas de FIP",
-      "ofertado": 2702774567.0099998,
+      "tipo_fundo": "Cotas de FIDC",
+      "ofertado": 17344336162.260002,
       "captado": 0.0
     },
     {
@@ -548,32 +548,32 @@
     },
     {
       "mes": "2026-11",
+      "tipo_fundo": "Cotas de FIDC",
+      "ofertado": 10095695039.050003,
+      "captado": 0.0
+    },
+    {
+      "mes": "2026-11",
       "tipo_fundo": "Cotas de FIP",
       "ofertado": 890998688.3299999,
       "captado": 0.0
     },
     {
-      "mes": "2026-11",
+      "mes": "2026-12",
+      "tipo_fundo": "Cotas de FII",
+      "ofertado": 12825061125.529999,
+      "captado": 0.0
+    },
+    {
+      "mes": "2026-12",
       "tipo_fundo": "Cotas de FIDC",
-      "ofertado": 10095695039.050003,
+      "ofertado": 12937635604.7,
       "captado": 0.0
     },
     {
       "mes": "2026-12",
       "tipo_fundo": "Cotas de FIP",
       "ofertado": 2991398267.83,
-      "captado": 0.0
-    },
-    {
-      "mes": "2026-12",
-      "tipo_fundo": "Cotas de FII",
-      "ofertado": 12605061125.53,
-      "captado": 0.0
-    },
-    {
-      "mes": "2026-12",
-      "tipo_fundo": "Cotas de FIDC",
-      "ofertado": 12245480875.9,
       "captado": 0.0
     }
   ],
