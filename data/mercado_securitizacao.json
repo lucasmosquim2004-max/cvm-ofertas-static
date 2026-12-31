@@ -30,7 +30,7 @@
       "tipo_ativo": "FIDC",
       "n_ofertadas": 1400,
       "n_encerradas": 1381,
-      "vol_ofertado": 109291670124.23,
+      "vol_ofertado": 109291670124.22998,
       "vol_encerrado": 108034470129.70998,
       "taxa_encerramento": 98.6,
       "vol_distribuido_anbima": null,
@@ -41,8 +41,8 @@
       "tipo_ativo": "FII",
       "n_ofertadas": 358,
       "n_encerradas": 355,
-      "vol_ofertado": 67980934887.69,
-      "vol_encerrado": 66999777215.93001,
+      "vol_ofertado": 67980934887.689995,
+      "vol_encerrado": 66999777215.93,
       "taxa_encerramento": 99.2,
       "vol_distribuido_anbima": null,
       "n_distribuidas_anbima": null
@@ -106,43 +106,43 @@
       "ano": 2026,
       "tipo_ativo": "Debêntures",
       "n_ofertadas": 456,
-      "n_encerradas": 432,
+      "n_encerradas": 436,
       "vol_ofertado": 275303039364.36,
-      "vol_encerrado": 267866309364.36002,
-      "taxa_encerramento": 94.7,
-      "vol_distribuido_anbima": null,
-      "n_distribuidas_anbima": null
-    },
-    {
-      "ano": 2026,
-      "tipo_ativo": "FII",
-      "n_ofertadas": 485,
-      "n_encerradas": 329,
-      "vol_ofertado": 155778390994.69006,
-      "vol_encerrado": 118097363654.09003,
-      "taxa_encerramento": 67.8,
+      "vol_encerrado": 270109309364.36002,
+      "taxa_encerramento": 95.6,
       "vol_distribuido_anbima": null,
       "n_distribuidas_anbima": null
     },
     {
       "ano": 2026,
       "tipo_ativo": "FIDC",
-      "n_ofertadas": 1585,
-      "n_encerradas": 937,
-      "vol_ofertado": 155592408518.75992,
-      "vol_encerrado": 113028393326.50003,
-      "taxa_encerramento": 59.1,
+      "n_ofertadas": 1594,
+      "n_encerradas": 940,
+      "vol_ofertado": 157368111067.7799,
+      "vol_encerrado": 113183090477.30002,
+      "taxa_encerramento": 59.0,
+      "vol_distribuido_anbima": null,
+      "n_distribuidas_anbima": null
+    },
+    {
+      "ano": 2026,
+      "tipo_ativo": "FII",
+      "n_ofertadas": 486,
+      "n_encerradas": 330,
+      "vol_ofertado": 157072390994.69006,
+      "vol_encerrado": 118177363654.09003,
+      "taxa_encerramento": 67.9,
       "vol_distribuido_anbima": null,
       "n_distribuidas_anbima": null
     },
     {
       "ano": 2026,
       "tipo_ativo": "FIP",
-      "n_ofertadas": 228,
+      "n_ofertadas": 230,
       "n_encerradas": 149,
-      "vol_ofertado": 39387488109.659996,
+      "vol_ofertado": 39427488109.659996,
       "vol_encerrado": 29094974965.059998,
-      "taxa_encerramento": 65.4,
+      "taxa_encerramento": 64.8,
       "vol_distribuido_anbima": null,
       "n_distribuidas_anbima": null
     }
@@ -170,10 +170,10 @@
     },
     {
       "ano": 2026,
-      "n_ofertadas": 2754,
-      "n_encerradas": 1847,
-      "vol_ofertado": 626061326987.4698,
-      "vol_encerrado": 528087041310.0099,
+      "n_ofertadas": 2766,
+      "n_encerradas": 1855,
+      "vol_ofertado": 629171029536.4899,
+      "vol_encerrado": 530564738460.8099,
       "taxa_encerramento": 67.1,
       "vol_distribuido_anbima": null,
       "n_distribuidas_anbima": null
@@ -183,7 +183,7 @@
     {
       "ano": 2024,
       "tipo_ativo": "FIDC",
-      "vol_ofertado_cvm": 122957443526.73999,
+      "vol_ofertado_cvm": 122957443526.73997,
       "n_encerradas_cvm": 1560,
       "vol_encerrado_anbima": 82863262482.07117,
       "n_encerradas_anbima": 0
@@ -223,7 +223,7 @@
     {
       "ano": 2025,
       "tipo_ativo": "FII",
-      "vol_ofertado_cvm": 104206714371.63002,
+      "vol_ofertado_cvm": 104206714371.63,
       "n_encerradas_cvm": 402,
       "vol_encerrado_anbima": 78398465260.72786,
       "n_encerradas_anbima": 0
@@ -280,7 +280,7 @@
   "captacao_consolidado": [
     {
       "ano": 2024,
-      "vol_ofertado_cvm": 734697715216.99,
+      "vol_ofertado_cvm": 734697715216.9899,
       "n_encerradas_cvm": 3180,
       "vol_encerrado_anbima": 601284794402.6056,
       "n_encerradas_anbima": 0
