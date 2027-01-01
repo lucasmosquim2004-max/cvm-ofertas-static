@@ -1,84 +1,6 @@
 {
   "rows": [
     {
-      "mes": "2024-12",
-      "valor_mobiliario": "Certificados de Recebíveis",
-      "volume": 1084510000.0,
-      "n": 5
-    },
-    {
-      "mes": "2024-12",
-      "valor_mobiliario": "Certificados de Recebíveis Imobiliários",
-      "volume": 6801779577.0,
-      "n": 89
-    },
-    {
-      "mes": "2024-12",
-      "valor_mobiliario": "Certificados de Recebíveis do Agronegócio",
-      "volume": 3567992000.0,
-      "n": 26
-    },
-    {
-      "mes": "2024-12",
-      "valor_mobiliario": "Cotas de FIAGRO - FIDC",
-      "volume": 768500000.0,
-      "n": 10
-    },
-    {
-      "mes": "2024-12",
-      "valor_mobiliario": "Cotas de FIAGRO - FII",
-      "volume": 500000000.0,
-      "n": 1
-    },
-    {
-      "mes": "2024-12",
-      "valor_mobiliario": "Cotas de FIAGRO - FIP",
-      "volume": 150000000.0,
-      "n": 1
-    },
-    {
-      "mes": "2024-12",
-      "valor_mobiliario": "Cotas de FIDC",
-      "volume": 8293480718.219999,
-      "n": 136
-    },
-    {
-      "mes": "2024-12",
-      "valor_mobiliario": "Cotas de FIF",
-      "volume": 3470015191.18,
-      "n": 24
-    },
-    {
-      "mes": "2024-12",
-      "valor_mobiliario": "Cotas de FII",
-      "volume": 5071087510.040001,
-      "n": 36
-    },
-    {
-      "mes": "2024-12",
-      "valor_mobiliario": "Cotas de FIP",
-      "volume": 3647576830.7599998,
-      "n": 42
-    },
-    {
-      "mes": "2024-12",
-      "valor_mobiliario": "Cotas de Fundos de Infra",
-      "volume": 40000000.0,
-      "n": 2
-    },
-    {
-      "mes": "2024-12",
-      "valor_mobiliario": "Debêntures",
-      "volume": 64350850079.0,
-      "n": 78
-    },
-    {
-      "mes": "2024-12",
-      "valor_mobiliario": "Notas Comerciais",
-      "volume": 3350110000.0,
-      "n": 23
-    },
-    {
       "mes": "2025-01",
       "valor_mobiliario": "Certificados de Recebíveis Imobiliários",
       "volume": 2726225000.0,
@@ -1743,8 +1665,8 @@
     {
       "mes": "2026-12",
       "valor_mobiliario": "Certificado de Direitos Creditórios do Agronegócio",
-      "volume": 445000000.0,
-      "n": 3
+      "volume": 395000000.0,
+      "n": 1
     },
     {
       "mes": "2026-12",
@@ -1810,7 +1732,7 @@
       "mes": "2026-12",
       "valor_mobiliario": "Notas Comerciais",
       "volume": 3881601219.0,
-      "n": 31
+      "n": 32
     },
     {
       "mes": "2026-12",

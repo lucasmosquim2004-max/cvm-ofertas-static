@@ -2,53 +2,53 @@
   "sazonalidade": [
     {
       "mes_num": 1,
-      "media_por_ano": 117.8
+      "media_por_ano": 130.0
     },
     {
       "mes_num": 2,
-      "media_por_ano": 123.8
+      "media_por_ano": 142.4
     },
     {
       "mes_num": 3,
-      "media_por_ano": 153.0
+      "media_por_ano": 162.0
     },
     {
       "mes_num": 4,
-      "media_por_ano": 150.4
+      "media_por_ano": 156.8
     },
     {
       "mes_num": 5,
-      "media_por_ano": 163.0
+      "media_por_ano": 172.6
     },
     {
       "mes_num": 6,
-      "media_por_ano": 163.4
+      "media_por_ano": 175.6
     },
     {
       "mes_num": 7,
-      "media_por_ano": 147.4
+      "media_por_ano": 155.6
     },
     {
       "mes_num": 8,
-      "media_por_ano": 170.6
+      "media_por_ano": 167.8
     },
     {
       "mes_num": 9,
-      "media_por_ano": 194.0
+      "media_por_ano": 202.6
     },
     {
       "mes_num": 10,
-      "media_por_ano": 168.6
+      "media_por_ano": 180.2
     },
     {
       "mes_num": 11,
-      "media_por_ano": 172.4
+      "media_por_ano": 170.6
     },
     {
       "mes_num": 12,
-      "media_por_ano": 234.0
+      "media_por_ano": 235.0
     }
   ],
-  "ano_min": 2021,
-  "ano_max": 2025
+  "ano_min": 2022,
+  "ano_max": 2026
 }

@@ -4,60 +4,14 @@
   "anbima_data_base": "Mar/26",
   "cvm_data_base": "Mar/26",
   "anos": [
-    2024,
     2025,
     2026
   ],
   "anos_captacao": [
-    2024,
     2025,
     2026
   ],
   "por_tipo_ano": [
-    {
-      "ano": 2024,
-      "tipo_ativo": "Debêntures",
-      "n_ofertadas": 647,
-      "n_encerradas": 646,
-      "vol_ofertado": 493026195478.31995,
-      "vol_encerrado": 492936578478.31995,
-      "taxa_encerramento": 99.8,
-      "vol_distribuido_anbima": null,
-      "n_distribuidas_anbima": null
-    },
-    {
-      "ano": 2024,
-      "tipo_ativo": "FIDC",
-      "n_ofertadas": 1400,
-      "n_encerradas": 1381,
-      "vol_ofertado": 109291670124.22998,
-      "vol_encerrado": 108034470129.70998,
-      "taxa_encerramento": 98.6,
-      "vol_distribuido_anbima": null,
-      "n_distribuidas_anbima": null
-    },
-    {
-      "ano": 2024,
-      "tipo_ativo": "FII",
-      "n_ofertadas": 358,
-      "n_encerradas": 355,
-      "vol_ofertado": 67980934887.689995,
-      "vol_encerrado": 66999777215.93,
-      "taxa_encerramento": 99.2,
-      "vol_distribuido_anbima": null,
-      "n_distribuidas_anbima": null
-    },
-    {
-      "ano": 2024,
-      "tipo_ativo": "FIP",
-      "n_ofertadas": 311,
-      "n_encerradas": 301,
-      "vol_ofertado": 39064762087.38,
-      "vol_encerrado": 37499618715.08001,
-      "taxa_encerramento": 96.8,
-      "vol_distribuido_anbima": null,
-      "n_distribuidas_anbima": null
-    },
     {
       "ano": 2025,
       "tipo_ativo": "Debêntures",
@@ -106,10 +60,10 @@
       "ano": 2026,
       "tipo_ativo": "Debêntures",
       "n_ofertadas": 456,
-      "n_encerradas": 436,
+      "n_encerradas": 437,
       "vol_ofertado": 275303039364.36,
-      "vol_encerrado": 270109309364.36002,
-      "taxa_encerramento": 95.6,
+      "vol_encerrado": 270359309364.36002,
+      "taxa_encerramento": 95.8,
       "vol_distribuido_anbima": null,
       "n_distribuidas_anbima": null
     },
@@ -149,16 +103,6 @@
   ],
   "consolidado_ano": [
     {
-      "ano": 2024,
-      "n_ofertadas": 2716,
-      "n_encerradas": 2683,
-      "vol_ofertado": 709363562577.6201,
-      "vol_encerrado": 705470444539.0402,
-      "taxa_encerramento": 98.8,
-      "vol_distribuido_anbima": null,
-      "n_distribuidas_anbima": null
-    },
-    {
       "ano": 2025,
       "n_ofertadas": 3047,
       "n_encerradas": 2924,
@@ -171,9 +115,9 @@
     {
       "ano": 2026,
       "n_ofertadas": 2766,
-      "n_encerradas": 1855,
+      "n_encerradas": 1856,
       "vol_ofertado": 629171029536.4899,
-      "vol_encerrado": 530564738460.8099,
+      "vol_encerrado": 530814738460.8099,
       "taxa_encerramento": 67.1,
       "vol_distribuido_anbima": null,
       "n_distribuidas_anbima": null
@@ -181,41 +125,9 @@
   ],
   "captacao_tipo_ano": [
     {
-      "ano": 2024,
-      "tipo_ativo": "FIDC",
-      "vol_ofertado_cvm": 122957443526.73997,
-      "n_encerradas_cvm": 1560,
-      "vol_encerrado_anbima": 82863262482.07117,
-      "n_encerradas_anbima": 0
-    },
-    {
-      "ano": 2024,
-      "tipo_ativo": "FII",
-      "vol_ofertado_cvm": 67395367858.26,
-      "n_encerradas_cvm": 405,
-      "vol_encerrado_anbima": 44681242017.89687,
-      "n_encerradas_anbima": 0
-    },
-    {
-      "ano": 2024,
-      "tipo_ativo": "FIP",
-      "vol_ofertado_cvm": 68792412432.67,
-      "n_encerradas_cvm": 594,
-      "vol_encerrado_anbima": null,
-      "n_encerradas_anbima": null
-    },
-    {
-      "ano": 2024,
-      "tipo_ativo": "Debêntures",
-      "vol_ofertado_cvm": 475552491399.31995,
-      "n_encerradas_cvm": 621,
-      "vol_encerrado_anbima": 473740289902.6376,
-      "n_encerradas_anbima": 0
-    },
-    {
       "ano": 2025,
       "tipo_ativo": "FIDC",
-      "vol_ofertado_cvm": 124219104239.90004,
+      "vol_ofertado_cvm": 124219104239.90005,
       "n_encerradas_cvm": 1513,
       "vol_encerrado_anbima": 90985106092.70311,
       "n_encerradas_anbima": 0
@@ -278,13 +190,6 @@
     }
   ],
   "captacao_consolidado": [
-    {
-      "ano": 2024,
-      "vol_ofertado_cvm": 734697715216.9899,
-      "n_encerradas_cvm": 3180,
-      "vol_encerrado_anbima": 601284794402.6056,
-      "n_encerradas_anbima": 0
-    },
     {
       "ano": 2025,
       "vol_ofertado_cvm": 717793750109.6799,

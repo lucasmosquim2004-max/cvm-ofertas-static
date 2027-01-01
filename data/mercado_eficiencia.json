@@ -401,21 +401,5 @@
       "dias_medio_captacao": 450.9
     }
   ],
-  "ticket_atual": [
-    {
-      "tipo_fundo": "Cotas de FII",
-      "ticket_medio": 323.86,
-      "n": 485
-    },
-    {
-      "tipo_fundo": "Cotas de FIP",
-      "ticket_medio": 171.42,
-      "n": 230
-    },
-    {
-      "tipo_fundo": "Cotas de FIDC",
-      "ticket_medio": 99.1,
-      "n": 1588
-    }
-  ]
+  "ticket_atual": []
 }
